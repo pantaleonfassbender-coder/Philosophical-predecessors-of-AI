@@ -104,9 +104,12 @@ def collect(code_new=None):
                 weeks[wid] = read_json(RAW / "press" / f"{wid}.json") or {"week": wid, "items": {}, "hits": {}}
             rec = weeks[wid]
             k = key(it["link"])
-            if k in rec["items"]:
-                continue
             text = it["title"] + ". " + it["teaser"]
+            if k in rec["items"]:
+                old = rec["hits"].get(k)
+                if old and not old.get("k"):     # still unjudged (no key then, or a failed batch): retry
+                    new_hits.append((wid, k, old, text))
+                continue
             ai = fd.get("all_ai") or is_ai(cb, text)
             rec["items"][k] = {"s": fd["id"], "d": d.strftime("%Y-%m-%d"), "ai": bool(ai)}
             n_new += 1
