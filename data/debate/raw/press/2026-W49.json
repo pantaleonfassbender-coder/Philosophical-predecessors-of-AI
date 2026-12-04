@@ -2080,6 +2080,16 @@
       "robots replace the dwindling workforce"
      ]
     }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The emotions kill switch is reported as a proposed regulatory feature against user dependence, not as a question of controlling a servant that cannot be stopped."
+    },
+    "servants": {
+     "v": "uses",
+     "w": "Robots replacing the dwindling workforce is reported as a government policy vision, without examining artificial workers as a question."
+    }
    }
   },
   "a59f4e3a61af9e77": {
@@ -2093,6 +2103,12 @@
      "theme": [
       "superintelligence"
      ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "The teaser only distinguishes the terms AI and superintelligence by their history, without raising whether machines might become our successors."
     }
    }
   },
@@ -2108,6 +2124,12 @@
       "existential threat"
      ]
     }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "The existential threat is mentioned only in passing within a news story about state regulation and federal politics, not taken up as a question of machines succeeding humans."
+    }
    }
   },
   "f6f71d1a89245cdf": {
@@ -2121,6 +2143,12 @@
      "theme": [
       "kill switch"
      ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The 'kill switch' and options for reining in AI are presented as a policy news roundup, without taking up whether the made servant can be stopped by its makers."
     }
    }
   }

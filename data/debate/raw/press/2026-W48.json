@@ -240,6 +240,12 @@
       "hallucinate"
      ]
     }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated deals are treated as a consumer pitfall, without asking whether fluent answers amount to knowledge."
+    }
    }
   }
  }
