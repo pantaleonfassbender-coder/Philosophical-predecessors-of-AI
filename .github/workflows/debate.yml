@@ -1,0 +1,65 @@
+name: debate
+# The Debate view (#/debate): reads the press panel four times a day, the arXiv
+# weeks once a day (the last two completed weeks until they are final), runs
+# stage two if the ANTHROPIC_API_KEY secret is set, rebuilds data/debate/series.json
+# and commits. Only the morning run deploys; the others carry [skip netlify].
+on:
+  schedule:
+    - cron: "17 5 * * *"     # main run: press + arXiv + deploy
+    - cron: "47 11 * * *"    # press only
+    - cron: "37 17 * * *"    # press only
+    - cron: "27 23 * * *"    # press only
+  workflow_dispatch:
+    inputs:
+      arxiv_from:
+        description: "Re-read arXiv from this date (YYYY-MM-DD), e.g. to run stage two on past weeks"
+        required: false
+      arxiv_to:
+        description: "... up to this date (YYYY-MM-DD)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: debate
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the Anthropic SDK (stage two)
+        if: env.ANTHROPIC_API_KEY != ''
+        run: pip install --quiet anthropic
+      - name: Press panel
+        run: python tools/debate/press.py
+      - name: arXiv, last two completed weeks
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 5 * * *'
+        run: python tools/debate/arxiv.py --recent
+      - name: arXiv, re-read a range
+        if: github.event_name == 'workflow_dispatch' && inputs.arxiv_from != ''
+        run: python tools/debate/arxiv.py --from "${{ inputs.arxiv_from }}" --to "${{ inputs.arxiv_to }}" --force
+      - name: Build the series
+        run: python tools/debate/build.py
+      - name: Commit
+        run: |
+          git config user.name "debate-monitor"
+          git config user.email "debate-monitor@users.noreply.github.com"
+          git add data/debate
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event.schedule }}" = "17 5 * * *" ]; then
+            msg="Debate: data of $(date -u +%Y-%m-%d)"
+          else
+            msg="Debate: press panel $(date -u +%Y-%m-%dT%H:%M) [skip netlify]"
+          fi
+          git commit -q -m "$msg"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 10; done

@@ -1,0 +1,20 @@
+{
+  "note": "The fixed press panel of the Debate view. Only titles, links, dates and the matched phrases are stored; teasers are read at collection time and discarded. Changes to the panel are recorded in 'changes' and marked in the series.",
+  "feeds": [
+    {"id": "guardian", "name": "The Guardian · AI", "lang": "en", "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss", "all_ai": true},
+    {"id": "techreview", "name": "MIT Technology Review · AI", "lang": "en", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "all_ai": true},
+    {"id": "wired", "name": "Wired · AI", "lang": "en", "url": "https://www.wired.com/feed/tag/ai/latest/rss", "all_ai": true},
+    {"id": "verge", "name": "The Verge · AI", "lang": "en", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "all_ai": true},
+    {"id": "ars", "name": "Ars Technica · AI", "lang": "en", "url": "https://arstechnica.com/ai/feed/", "all_ai": true},
+    {"id": "nyt", "name": "The New York Times · Technology", "lang": "en", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "all_ai": false},
+    {"id": "conversation", "name": "The Conversation · AI", "lang": "en", "url": "https://theconversation.com/global/topics/artificial-intelligence-ai-90/articles.atom", "all_ai": true},
+    {"id": "zeit", "name": "Zeit Online · Digital", "lang": "de", "url": "https://newsfeed.zeit.de/digital/index", "all_ai": false},
+    {"id": "faz", "name": "FAZ · Feuilleton", "lang": "de", "url": "https://www.faz.net/rss/aktuell/feuilleton/", "all_ai": false},
+    {"id": "spiegel", "name": "Der Spiegel · Netzwelt", "lang": "de", "url": "https://www.spiegel.de/netzwelt/index.rss", "all_ai": false},
+    {"id": "sz", "name": "Süddeutsche Zeitung · Digital", "lang": "de", "url": "https://rss.sueddeutsche.de/rss/Digital", "all_ai": false},
+    {"id": "netzpolitik", "name": "netzpolitik.org", "lang": "de", "url": "https://netzpolitik.org/feed/", "all_ai": false},
+    {"id": "heise", "name": "heise online", "lang": "de", "url": "https://www.heise.de/rss/heise-atom.xml", "all_ai": false},
+    {"id": "t3n", "name": "t3n", "lang": "de", "url": "https://t3n.de/rss.xml", "all_ai": false}
+  ],
+  "changes": []
+}

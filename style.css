@@ -175,3 +175,27 @@ select {
   float: right; width: 62px; margin: 0 0 .5rem .8rem;
   border-radius: 4px; border: 1px solid var(--line); background: #fff;
 }
+
+/* -------------------------------------------------------------- debate */
+.debchart { width: 100%; min-width: 620px; display: block; }
+.debchart rect[data-w] { cursor: pointer; }
+.debchart rect[data-w]:hover { fill: var(--accbg); }
+.deblegend { display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: .82rem; color: var(--fg2); margin-top: .5rem; }
+.deblegend i { display: inline-block; width: 14px; height: 3px; margin-right: .4rem; vertical-align: middle; border-radius: 2px; }
+.debtable td { font-size: .9rem; }
+.debtable .num { white-space: nowrap; }
+.debrow { cursor: pointer; }
+.debrow:hover td, .debrow.sel td { background: var(--accbg); }
+.debgroup summary { cursor: pointer; }
+.debgroup { padding: .8rem 1.1rem; margin-bottom: .7rem; }
+.deblist { margin: .6rem 0 0; padding-left: 1.1rem; }
+.deblist li { margin-bottom: .7rem; }
+.deblist li.debdim { opacity: .55; }
+.debph { font-size: .82rem; color: var(--fg2); margin-right: .5rem; }
+.debv { font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; padding: .05rem .45rem; border-radius: 4px; border: 1px solid var(--line); }
+.debv-argues { color: var(--ok); border-color: var(--okline); }
+.debv-uses { color: var(--fg2); }
+.debv-unrelated { color: var(--fg3); border-style: dashed; }
+.debtable td:first-child { width: 56%; }
+.debtable th { font-size: .78rem; color: var(--fg3); font-weight: 500; }
+#debWeekHead { scroll-margin-top: 90px; }

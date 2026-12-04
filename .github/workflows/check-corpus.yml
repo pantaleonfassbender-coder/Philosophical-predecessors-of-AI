@@ -5,6 +5,7 @@ name: check-corpus
 on:
   push:
     branches: [main]
+    paths-ignore: ["data/debate/**"]
   pull_request:
 
 jobs:

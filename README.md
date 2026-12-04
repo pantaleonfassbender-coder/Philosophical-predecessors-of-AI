@@ -112,6 +112,34 @@ label?, txt}]}]}` — `n` a global anchor, `k` the per-section paragraph number,
 author's own article number where the original provides one (Boole), `label` the original
 marginal note where the printing carries one (Hobbes 1651).
 
+## The Debate view
+
+`#/debate` reads the present against the corpus: how often today's texts about AI name a
+figure of the corpus or use a phrase of the debate that one of its thirteen mental models
+anticipated. It measures use, not importance or influence.
+
+- **Sources.** arXiv cs.AI, cs.CL and cs.CY, every new preprint, title + abstract, from
+  January 2023 (`tools/debate/arxiv.py`, arXiv API); a fixed panel of fourteen English and
+  German press feeds (`data/debate/feeds.json`, `tools/debate/press.py`), since 4 December 2026.
+- **Stage one** is deterministic: `data/debate/codebook.json` (versioned, with a change log)
+  assigns patterns to the thirteen models and the models to the four lines; `named` patterns
+  catch figures and works, `theme` patterns catch debate phrases, `not` patterns remove
+  institutes, datasets, products and eponymous terms. `tools/debate/build.py` writes
+  `data/debate/series.json` (counts per week, line and model, and the number of texts).
+- **Stage two** (optional, `tools/debate/llm.py`): Claude reads each hit with the model it
+  matched and returns *argues* / *uses* / *unrelated* with a one-sentence reason. It judges
+  only stage-one hits and never changes the counts. Needs the repository secret
+  `ANTHROPIC_API_KEY`; without it stage one runs alone.
+- **Schedule.** `.github/workflows/debate.yml`: press four times a day, arXiv daily for the
+  last two completed weeks (a week is final four days after its Sunday), one deploying
+  commit a day. A manual run with `arxiv_from` / `arxiv_to` re-reads past weeks, e.g. to run
+  stage two on them.
+- **Stored.** Titles, links, dates and matched phrases only; press teasers are read and
+  discarded; arXiv abstracts stay in a local cache outside the repository
+  (`tools/debate/.cache`, used by `arxiv.py --rematch` after codebook changes).
+- **Hand check.** `data/debate/check.json`: a stratified sample of stage-one hits, judged by
+  hand before publication, with precision per pattern.
+
 ## Citing
 
 > Pantaleon Fassbender, *Calculemus: Philosophical Predecessors of AI*,

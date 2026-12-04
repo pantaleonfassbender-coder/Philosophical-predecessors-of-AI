@@ -1,0 +1,528 @@
+{
+  "version": "1.1",
+  "date": "2026-12-04",
+  "note": "Codebook of the Debate view. Each mental model of the corpus has two kinds of pattern: 'named' (the text names a figure or work of the corpus) and 'theme' (the text uses a phrase of today's debate that the model anticipated). Patterns are case-insensitive Python regular expressions, matched against title and abstract (arXiv) or title and teaser (press). 'not' patterns are removed from the text before matching, so that names of institutes, datasets, products and eponymous terms unrelated to the corpus do not count. The codebook is fixed; changes are versioned and recorded in 'changes'.",
+  "ai_filter": "\\b(AI|A\\.I\\.|KI|artificial intelligence|künstliche[rn]? Intelligenz|machine learning|maschinelle[sn]? Lernen|neural network|neuronale[sn]? Netz\\w*|LLMs?|large language models?|Sprachmodell\\w*|language models?|chatbots?|ChatGPT|GPT-\\d\\w*|OpenAI|Anthropic|Claude|Gemini|DeepMind|Copilot|Grok|Llama|Mistral|DeepSeek|generative|agentic|Agenten|AI agents?|robots?|Roboter\\w*|algorithm\\w*|Algorithm\\w*)\\b",
+  "models": [
+    {
+      "id": "reckoning",
+      "linie": "logic",
+      "label": "Reasoning is reckoning",
+      "claim": "Thinking is calculation: reasoning can be written as a calculus and carried out by rule (Hobbes, Llull, Kircher, Leibniz, Boole, Frege).",
+      "anchors": [
+        [
+          "hobbes",
+          "c5",
+          63
+        ],
+        [
+          "leibniz",
+          "char",
+          106
+        ],
+        [
+          "boole",
+          "c1",
+          5
+        ]
+      ],
+      "named": [
+        "\\bHobbes\\b",
+        "\\bLeibniz\\w*",
+        "\\bcalculemus\\b",
+        "characteristica universalis",
+        "\\bars combinatoria\\b",
+        "\\bars magna\\b",
+        "\\bLl?ull(ian|ism)?\\b",
+        "\\bRamon Llull\\b",
+        "\\bGeorge Boole\\b",
+        "\\bBoole['’]s\\b",
+        "laws of thought",
+        "\\bFrege\\w*",
+        "Begriffsschrift",
+        "\\bKircher\\b",
+        "al-?Khw[aā]rizm[iī]",
+        "\\bI Ching\\b|\\bYijing\\b|\\bYi Jing\\b"
+      ],
+      "theme": [
+        "reason(ing)? is (but |nothing but |merely |just |only )?(reckoning|calculation|computation)",
+        "(thinking|thought|reasoning|cognition) (is|as) (a (form|kind) of )?(calculation|computation)",
+        "computational theory of (the )?mind",
+        "(Denken|Vernunft) (ist|als) (bloßes |nur )?(Rechnen|Berechnung)",
+        "settle (disputes|disagreements|arguments) by (calculation|computation)"
+      ],
+      "not": [
+        "Leibniz[- ](Institut\\w*|Institute\\w*|Gemeinschaft|Association|Prize|Preis\\w*|Universit\\w+|Rechenzentrum|Supercomputing|Centre|Center|Zentrum|rule|notation|integral rule|formula|series)",
+        "Leibniz[- ]Universität",
+        "Gottfried Wilhelm Leibniz Universität",
+        "Hobbes[- ](and|&) Shaw",
+        "Calvin (and|&) Hobbes",
+        "Kircher[- ]?(Institut\\w*|Lab\\w*)",
+        "Boolean"
+      ]
+    },
+    {
+      "id": "coherence",
+      "linie": "logic",
+      "label": "Coherent, not true",
+      "claim": "A letter machine can produce answers that fit the question perfectly and are still not knowledge: agreement in form is not truth (Ibn Khaldūn on the zāʾirja).",
+      "anchors": [
+        [
+          "zairja",
+          "pref",
+          5
+        ],
+        [
+          "zairja",
+          "pref",
+          9
+        ]
+      ],
+      "named": [
+        "Ibn Khald[uū]n",
+        "\\bza['’ʾ]?irja\\b",
+        "\\bzairja\\b",
+        "Muqaddima\\w*"
+      ],
+      "theme": [
+        "hallucinat\\w+",
+        "Halluzin\\w+",
+        "halluzinier\\w+",
+        "confabulat\\w+",
+        "konfabul\\w+",
+        "plausible[- ](but|yet) (false|wrong|incorrect|fabricated|made[- ]up)",
+        "fluent (but|yet) (false|wrong|incorrect|unfaithful)",
+        "\\bbullshit(ting)?\\b"
+      ],
+      "not": []
+    },
+    {
+      "id": "explosion",
+      "linie": "logic",
+      "label": "The combinatorial explosion",
+      "claim": "Mechanical combination of principles grows beyond any possible enumeration: the art that generates every answer must also choose among them (Kircher on Llull).",
+      "anchors": [
+        [
+          "kircher",
+          "comb",
+          9
+        ],
+        [
+          "llull",
+          "ab",
+          3
+        ]
+      ],
+      "named": [],
+      "theme": [
+        "combinatorial explosion",
+        "kombinatorische[n]? Explosion"
+      ],
+      "not": []
+    },
+    {
+      "id": "originate",
+      "linie": "maschine",
+      "label": "The machine originates nothing",
+      "claim": "The engine can do whatever we know how to order it to perform, but has no pretensions to originate anything (Lovelace, Note G).",
+      "anchors": [
+        [
+          "lovelace",
+          "noteG",
+          123
+        ]
+      ],
+      "named": [
+        "\\bLovelace\\b",
+        "\\bBabbage\\b",
+        "Analytical Engine",
+        "Difference Engine",
+        "Note G\\b"
+      ],
+      "theme": [
+        "Lovelace[- ](test|objection)",
+        "(machine|computational|artificial|AI|LLM|model) (creativity|originality)",
+        "creativity of (AI|LLMs?|large language models|machines|generative (AI|models))",
+        "(can|could|do) (AI|machines|LLMs|computers|language models) (be|ever be) (truly |genuinely |really )?(creative|original)",
+        "(genuine|true|real) (creativity|originality)",
+        "(maschinelle|künstliche) Kreativität",
+        "(kann|können) (KI|Maschinen) (wirklich |echt )?kreativ",
+        "(only|merely|just) (do|does) what (it is|they are|we) (told|programmed|instructed)"
+      ],
+      "not": [
+        "Ada Lovelace (Institute|Institut|Center|Centre|Award|Day|Medal|Fellowship)",
+        "\\bLinda Lovelace\\b",
+        "Lovelace (Health|Medical|Hospital|Clinic|Respiratory)",
+        "Babbage['’]s (cafe|café)"
+      ]
+    },
+    {
+      "id": "logicmachine",
+      "linie": "maschine",
+      "label": "Logic by machine",
+      "claim": "Inference itself can be built into mechanism; the arithmetical machine approaches thought, and the logic machine draws conclusions (Pascal, Jevons, Peirce).",
+      "anchors": [
+        [
+          "pascal",
+          "frag",
+          3
+        ],
+        [
+          "jevons",
+          "mpl",
+          5
+        ],
+        [
+          "peirce",
+          "lm",
+          1
+        ]
+      ],
+      "named": [
+        "\\bBlaise Pascal\\b",
+        "\\bPascal['’]s\\b",
+        "\\bPascaline\\b",
+        "\\bJevons\\b",
+        "logic(al)? piano",
+        "\\bPeirce\\w*",
+        "Logical Machines"
+      ],
+      "theme": [
+        "(mechani[sz]ed|automated) (logical )?(inference|deduction|reasoning)|\\bmachine (deduction|reasoning)",
+        "logic machines?",
+        "(Logikmaschine|Denkmaschine)\\w*"
+      ],
+      "not": [
+        "Pascal[- ]?VOC",
+        "PASCAL VOC",
+        "Pascal(['’]s)? (triangle|law|principle|distribution)",
+        "Jevons(['’])? paradox",
+        "Jevons[- ]Paradox\\w*",
+        "Jevons[- ]Effekt",
+        "(NVIDIA|Nvidia) Pascal",
+        "Pascal (GPU|architecture|language|programming)",
+        "Turbo Pascal",
+        "Free Pascal",
+        "Object Pascal",
+        "Pascal (Soriot|Gauthier|Siakam|Lamy|Fung|Bornet)"
+      ]
+    },
+    {
+      "id": "languagetest",
+      "linie": "gegen",
+      "label": "The language test",
+      "claim": "A machine might utter words, but could never arrange them variously to reply to the sense of all that is said in its presence (Descartes, Discours V).",
+      "anchors": [
+        [
+          "descartes",
+          "p5",
+          9
+        ]
+      ],
+      "named": [
+        "\\bDescartes\\b",
+        "\\bCartesian (dualism|mind|ego|cogito|subject|split|doubt|theat(er|re)|soul|machine)s?",
+        "kartesisch\\w* (Dualismus|Geist|Ich|Subjekt|Zweifel)",
+        "Discourse on (the )?Method",
+        "Discours de la méthode"
+      ],
+      "theme": [
+        "stochastic parrots?",
+        "stochastische[nr]? Papagei\\w*",
+        "Chinese room",
+        "chinesische[nrs]? Zimmer",
+        "Turing[- ]?Test\\w*",
+        "(do|can|could) (LLMs|language models|large language models|machines|AI|computers|chatbots) (really |truly |genuinely |actually )?(understand|think)",
+        "machine understanding",
+        "(lack|lacks|lacking|without) (any )?(true|genuine|real) understanding",
+        "(really|truly|genuinely) understand(s)? (language|meaning|what)",
+        "(verstehen|denken) (Maschinen|Sprachmodelle|KI)"
+      ],
+      "not": [
+        "Descartes['’]? (rule of signs|folium)",
+        "René Descartes (Universit\\w+|University|Prize)",
+        "Completely Automated Public Turing test",
+        "CAPTCHA"
+      ]
+    },
+    {
+      "id": "manmachine",
+      "linie": "gegen",
+      "label": "Man a machine",
+      "claim": "Thought is a property of organised matter; the soul is an empty word, and man is a machine (La Mettrie).",
+      "anchors": [
+        [
+          "lamettrie",
+          "p4",
+          162
+        ]
+      ],
+      "named": [
+        "La Mettrie",
+        "L['’]?Homme[- ]machine",
+        "man a machine"
+      ],
+      "theme": [
+        "(the )?brain is (a|just a|merely a|nothing but a) (computer|machine)",
+        "(humans|we|people) are (just|merely|nothing but|only)? ?(biological |meat |wet )?(machines|computers|algorithms)",
+        "(machine|AI|artificial) (consciousness|sentience)",
+        "(?<![\\w-])(conscious|sentient) (AI|machines?|LLMs?|models?|chatbots?)",
+        "(AI|model) welfare",
+        "Bewusstsein (von|der|bei) (KI|Maschinen)",
+        "(bewusste|empfindungsfähige) (KI|Maschinen)",
+        "Mensch (ist|als) (eine )?Maschine"
+      ],
+      "not": []
+    },
+    {
+      "id": "flyingman",
+      "linie": "gegen",
+      "label": "A self without a body",
+      "claim": "A person created in empty air, sensing nothing, would still affirm his own self: self-awareness does not come through the body (Avicenna's flying man).",
+      "anchors": [
+        [
+          "avicenna",
+          "nm3",
+          1
+        ]
+      ],
+      "named": [
+        "\\bAvicenna\\b",
+        "Ibn S[iī]n[aā]\\b",
+        "(flying|floating) man"
+      ],
+      "theme": [
+        "embodied (cognition|mind)",
+        "disembodied (intelligence|minds?|AI|cognition|language|reasoning)",
+        "embodiment (hypothesis|problem|thesis)",
+        "(intelligence|understanding|cognition|meaning|consciousness) (requires|needs|depends on) (a )?(body|embodiment)",
+        "(verkörperte|körperlose)[rn]? (Geist|Kognition)",
+        "symbol grounding"
+      ],
+      "not": [
+        "Avicenna (Hospital|Clinic|Institute|University|Prize|Medal|Research)"
+      ]
+    },
+    {
+      "id": "hiddenhuman",
+      "linie": "gegen",
+      "label": "The hidden human",
+      "claim": "Were the machine a pure machine it would always win: the automaton that seems to think conceals a person (Poe on Maelzel's chess-player).",
+      "anchors": [
+        [
+          "poe",
+          "obs",
+          22
+        ],
+        [
+          "poe",
+          "sol",
+          17
+        ]
+      ],
+      "named": [
+        "\\bMaelzel\\w*",
+        "Mälzel\\w*",
+        "\\bKempelen\\b",
+        "chess[- ]playing (automaton|Turk)",
+        "Schachtürke\\w*",
+        "Edgar Allan Poe",
+        "\\bPoe['’]s\\b",
+        "(the )?Mechanical Turk\\b"
+      ],
+      "theme": [
+        "ghost work",
+        "hidden (human )?(labou?r|workers|workforce)",
+        "(human|humans|people|workers) (secretly |posing |pretending )(as|to be) (AI|bots?|the AI)",
+        "\\bfaked? (AI (demos?|startups?|products?)|demos?)\\b",
+        "AI[- ]washing",
+        "wizard[- ]of[- ]oz",
+        "click ?workers?",
+        "Klickarbeit\\w*",
+        "Clickworker\\w*",
+        "(data|content) (labell?ers?|annotators?|moderators?) (in|from) (Kenya|the Philippines|India|Venezuela)"
+      ],
+      "not": [
+        "Amazon(['’]s)? Mechanical Turk",
+        "\\bMTurk\\b",
+        "Mechanical Turk (workers?|crowd\\w*|platform|participants?|study|studies|survey|HITs?)",
+        "Poe['’]s (law|platform|app|bots?)",
+        "Mechanical Turk (microtask|market\\w*|crowd\\w*|labou?r)"
+      ]
+    },
+    {
+      "id": "evolution",
+      "linie": "gegen",
+      "label": "Machines evolve",
+      "claim": "Machines are gaining ground on us day by day; they may become our successors, and we their servants (Butler, Darwin among the Machines and Erewhon).",
+      "anchors": [
+        [
+          "butler",
+          "damm",
+          7
+        ],
+        [
+          "butler",
+          "damm",
+          5
+        ]
+      ],
+      "named": [
+        "Samuel Butler",
+        "\\bErewhon\\w*",
+        "Darwin among the Machines",
+        "Book of the Machines"
+      ],
+      "theme": [
+        "existential (risk|threat|catastrophe)",
+        "extinction risk",
+        "\\bx-risk\\b",
+        "super[- ]?intellig\\w+",
+        "Superintelligenz\\w*",
+        "(AI|machine) takeover",
+        "successor species",
+        "(humanity|humans) (will|could|may) be (replaced|superseded|outcompeted)",
+        "(AI|machines) (will|could|may) (replace|supersede|outcompete) (humanity|humans|the human species)",
+        "existenzielle[sn]? (Risiko|Bedrohung|Gefahr)",
+        "Auslöschung der Menschheit",
+        "natural selection (of|among|for) (AI|machines|AI systems|models)"
+      ],
+      "not": []
+    },
+    {
+      "id": "projection",
+      "linie": "gegen",
+      "label": "Tools as projected organs",
+      "claim": "Man unconsciously transfers the form and function of his own body into his tools; the instrument is an organ projected outward (Kapp).",
+      "anchors": [
+        [
+          "kapp",
+          "vorwort",
+          2
+        ],
+        [
+          "kapp",
+          "c8",
+          25
+        ]
+      ],
+      "named": [
+        "Ernst Kapp",
+        "Organ ?projection",
+        "Organprojektion"
+      ],
+      "theme": [
+        "extended (mind|cognition)",
+        "erweiterte[nrs]? (Geist|Kognition)",
+        "cognitive (offloading|prosthe\\w+)",
+        "(AI|tools?|technology) as (an )?(extension|prosthe\\w+) of (the )?(human )?(mind|body|brain|thought)",
+        "exocortex"
+      ],
+      "not": []
+    },
+    {
+      "id": "apprentice",
+      "linie": "wort",
+      "label": "The servant out of control",
+      "claim": "The animated servant does exactly what it was told and cannot be stopped by the one who set it going (the golem, the sorcerer's apprentice, the brazen head).",
+      "anchors": [
+        [
+          "zauberlehrling",
+          "b",
+          13
+        ],
+        [
+          "golem",
+          "grimm",
+          12
+        ]
+      ],
+      "named": [
+        "Zauberlehrling\\w*",
+        "sorcerer['’]?s['’]? apprentice",
+        "apprenti sorcier",
+        "\\bgolem\\w*",
+        "brazen head",
+        "Bacon['’]s (brazen )?head"
+      ],
+      "theme": [
+        "(loss of|losing) control",
+        "Kontrollverlust\\w*",
+        "(\\bAI|the AI) control problem|control problem (of|for|posed by) (AI|superintelligen\\w+|advanced AI|machines)|\\bAI control\\b",
+        "\\b(the|AI|value|AI's) alignment problem",
+        "(AI|value) alignment",
+        "align\\w* (AI|LLMs?|models?|systems?|agents?) with human (values|intent\\w*|preferences)",
+        "misaligned (AI|models?|agents?|systems?)",
+        "(rogue|runaway|out[- ]of[- ]control) (AI|agents?|systems?|models?)",
+        "kill switch",
+        "(shutdown|off[- ]switch) (problem|resistance)",
+        "resist(s|ed|ing)? (being )?shut ?down",
+        "paperclip maximi[sz]er",
+        "corrigib\\w+",
+        "außer Kontrolle"
+      ],
+      "not": [
+        "Golem\\.de",
+        "\\bgolem\\.de\\b",
+        "Golem Network",
+        "GOLEM (detector|experiment|telescope)",
+        "Golem[- ](Verlag|Media)",
+        "AI[- ]control (framework|plane|loop|module|unit|system)s? (for|across|in|of) \\w*\\s?(networks?|fiber|wireless|traffic|power|grids?|6G|5G)"
+      ]
+    },
+    {
+      "id": "servants",
+      "linie": "wort",
+      "label": "Artificial workers",
+      "claim": "If every tool could do its own work at command, masters would need no servants; the robots were made as workers, and then they were not (Homer, Aristotle, Čapek's R.U.R.).",
+      "anchors": [
+        [
+          "automata",
+          "pol",
+          3
+        ],
+        [
+          "capek",
+          "pred",
+          1
+        ]
+      ],
+      "named": [
+        "R\\.U\\.R\\.?",
+        "\\bRossum\\w*",
+        "Karel [ČC]apek",
+        "\\b[ČC]apek['’]?s?\\b",
+        "\\bTalos\\b",
+        "Aristotle['’]?s? (shuttles?|automat\\w*|self-moving)",
+        "Yan Shi",
+        "\\bLiezi\\b|\\bLieh-tzu\\b"
+      ],
+      "theme": [
+        "(AI|automation|robots?|machines) (will |could |may |is going to |are going to )?(replace|take|eliminate|destroy|wipe out|kill) (\\w+ ){0,3}(jobs|workers|labou?r|workforce|employment)",
+        "technological unemployment",
+        "job (losses|displacement|destruction) (from|due to|caused by|driven by) (AI|automation)",
+        "(KI|Roboter|Automatisierung) (ersetzt|ersetzen|vernichtet|vernichten|kostet|kosten) (\\w+ ){0,3}(Jobs|Arbeitsplätze|Stellen|Arbeitskräfte)",
+        "(the )?word ['‘\"“]?robot['’\"”]? (comes|derives|came)",
+        "artificial (workers|labou?r|servants)",
+        "(digital|virtual) (workers|employees|coworkers)|\\bAI (employees|coworkers)"
+      ],
+      "not": [
+        "Cisco Talos",
+        "Talos (Intelligence|Linux|Principle|II|Energy|Security)",
+        "Capek (Institute|Prize)"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-04",
+      "version": "1.0",
+      "note": "Before first publication, after a test week (2026-W48): research-field names removed from the theme patterns (embodied agents and embodied AI in robotics, control problems in control theory, 'combinatorially large'), 'man-machine' dropped as an HCI term, the CAPTCHA expansion excluded from the Turing test."
+    },
+    {
+      "date": "2026-12-04",
+      "version": "1.1",
+      "note": "After hand-check round 1 (81 of 98 correct): generic 'Cartesian' replaced by Cartesian + doctrine noun; 'lack understanding' requires true/genuine/real; hyphenated compounds excluded before conscious/sentient; Mechanical Turk microtask/market excluded; 'evolution of AI' and 'AI evolution' dropped (technical development, 5 of 5 false), 'natural selection of AI' added; 'alignment problem' requires the/AI/value before it; 'AI control' excluded where it controls networks; Hephaestus dropped from named patterns (system name); 'AI workforce' dropped; 'machine inference' dropped. See data/debate/check.json."
+    }
+  ]
+}

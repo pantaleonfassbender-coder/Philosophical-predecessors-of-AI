@@ -683,6 +683,15 @@ function viewMethod() {
       the site's one server function; the exact data path is on the
       <a href="#/privacy">privacy page</a>, and the editorial position it answers to is in the
       <a href="#/coda">coda</a>.</p>
+      <p class="readable"><strong>The Debate.</strong> The <a href="#/debate">Debate</a> view reads the
+      present against the corpus. Every week a scheduled job outside the site (GitHub Actions) collects the
+      new arXiv preprints in cs.AI, cs.CL and cs.CY and the items about AI in a fixed panel of fourteen
+      press feeds, and counts the texts that name a figure of the corpus or use a phrase of today's debate
+      that one of its thirteen mental models anticipated, by a fixed and versioned codebook. Where an API
+      key is configured, Claude then reads each hit and says whether it takes up the model's question,
+      only uses the term, or is a false match. The counts measure use, not importance or influence; their
+      limits, and a hand check of the patterns, are stated on the view itself. The reader's browser only
+      fetches the resulting JSON files from this site.</p>
     </div>
 
     <div class="panel"><h2>The programme</h2>
@@ -1019,6 +1028,13 @@ function viewPrivacy() {
         <li>do not paste personal data into the question field; where the GDPR applies, the legal
           basis for the processing you trigger by sending a question is Article 6(1)(b)/(f).</li>
       </ul></div>
+    <div class="panel"><h2>The Debate view</h2>
+      <p class="readable">The <a href="#/debate">Debate</a> view sends nothing. Its weekly figures are
+      compiled outside the site by a scheduled job on GitHub (GitHub, Inc., USA), which reads public arXiv
+      metadata and public press feeds and, where configured, passes those public texts — never anything
+      from readers — to Anthropic's Claude API for coding. Your browser loads only the resulting files
+      from this site. The stored records contain titles, links, dates and matched phrases of published
+      texts, and no data about readers.</p></div>
     <div class="panel"><h2>Server logs</h2>
       <p class="readable">The site is hosted by Netlify. Like any web host, Netlify's infrastructure
       records the requests it serves — typically IP address, timestamp, requested URL, HTTP status,
@@ -1631,10 +1647,268 @@ function viewImprint() {
   </div>`));
 }
 
+/* ============================================================== DEBATE */
+/* A weekly reading of today's AI texts against the corpus. Data: data/debate/ (built by
+   tools/debate/, GitHub Actions). Deterministic stage one (codebook), optional stage two
+   (Claude's verdict per hit). No request leaves the browser except for these JSON files. */
+const DEB = { cb: null, series: null, weekCache: {} };
+const VERDICT = { argues: "takes up the question", uses: "uses the term", unrelated: "false match" };
+
+async function debLoad() {
+  if (!DEB.cb) {
+    [DEB.cb, DEB.series] = await Promise.all([
+      fetch("data/debate/codebook.json").then(r => r.json()),
+      fetch("data/debate/series.json", { cache: "no-cache" }).then(r => r.json()),
+    ]);
+  }
+}
+async function debWeek(src, wid) {
+  const k = `${src}/${wid}`;
+  if (!DEB.weekCache[k])
+    DEB.weekCache[k] = await fetch(`data/debate/raw/${src}/${wid}.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+  return DEB.weekCache[k];
+}
+function debAnchor(a) {
+  const [wid, sid, n] = a, t = D.texts[wid];
+  const sec = t && t.sections.find(s => s.id === sid);
+  const u = sec && sec.units.find(x => x.n === n);
+  if (!u) return "";
+  return `<a class="cite" href="#/works/${wid}/${sid}@${n}">${esc(citeOf(wid, sec, u))}</a>`;
+}
+function weekLabel(wid) {
+  const [y, w] = wid.split("-W").map(Number);
+  const jan4 = new Date(Date.UTC(y, 0, 4)), mon = new Date(jan4);
+  mon.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + (w - 1) * 7);
+  const sun = new Date(mon); sun.setUTCDate(mon.getUTCDate() + 6);
+  const f = d => d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+  return `${f(mon)} – ${f(sun)} ${sun.getUTCFullYear()}`;
+}
+
+function debChart(weeks, measure, smooth) {
+  /* weeks: [{w, n, L:{line:[named,theme,any]}}]; measure 0/1/2; values per 1,000 texts */
+  const W = 960, H = 300, P = { l: 46, r: 14, t: 14, b: 30 };
+  const lines = Object.keys(LINIE);
+  const val = (i, l) => {
+    let c = 0, n = 0;
+    for (let j = Math.max(0, i - smooth + 1); j <= i; j++) { c += weeks[j].L[l][measure]; n += weeks[j].n; }
+    return n ? 1000 * c / n : 0;
+  };
+  const S = Object.fromEntries(lines.map(l => [l, weeks.map((_, i) => val(i, l))]));
+  const max = Math.max(1, ...lines.flatMap(l => S[l]));
+  const step = [1, 2, 5, 10, 20, 25, 50, 100].find(s => max / s <= 6) || 200;
+  const top = Math.ceil(max / step) * step;
+  const x = i => P.l + (W - P.l - P.r) * (weeks.length < 2 ? .5 : i / (weeks.length - 1));
+  const y = v => H - P.b - (H - P.t - P.b) * v / top;
+  let grid = "";
+  for (let v = 0; v <= top; v += step)
+    grid += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>
+      <text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--fg3)">${v}</text>`;
+  let ticks = "", lastY = null;
+  weeks.forEach((wk, i) => {
+    const yr = wk.w.slice(0, 4), q = Number(wk.w.slice(6));
+    if (yr !== lastY) { lastY = yr;
+      ticks += `<line x1="${x(i)}" x2="${x(i)}" y1="${P.t}" y2="${H - P.b}" stroke="var(--line)" stroke-dasharray="2 4"/>
+        <text x="${x(i) + 4}" y="${H - 10}" font-size="11" fill="var(--fg3)">${yr}</text>`; }
+  });
+  const paths = lines.map(l => {
+    const d = S[l].map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(" ");
+    const dots = weeks.length <= 40 ? S[l].map((v, i) =>
+      `<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${LCOLOR[l]}"><title>${esc(LINIE[l])}, ${weeks[i].w}: ${v.toFixed(1)}</title></circle>`).join("") : "";
+    return `<path d="${d}" fill="none" stroke="${LCOLOR[l]}" stroke-width="2.2"><title>${esc(LINIE[l])}</title></path>${dots}`;
+  }).join("");
+  const hover = weeks.map((wk, i) => {
+    const x0 = i ? (x(i - 1) + x(i)) / 2 : P.l, x1 = i < weeks.length - 1 ? (x(i) + x(i + 1)) / 2 : W - P.r;
+    const tip = `${wk.w} (${weekLabel(wk.w)}): ${wk.n} texts\n` +
+      lines.map(l => `${LINIE[l]}: ${S[l][i].toFixed(1)}`).join("\n");
+    return `<rect x="${x0}" y="${P.t}" width="${Math.max(1, x1 - x0)}" height="${H - P.t - P.b}" fill="transparent" data-w="${wk.w}"><title>${esc(tip)}</title></rect>`;
+  }).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" class="debchart" role="img" aria-label="Weekly rate per 1,000 texts by line">
+    ${grid}${ticks}${paths}${hover}
+    <text x="${P.l}" y="${P.t - 2}" font-size="11" fill="var(--fg3)">per 1,000 texts</text></svg>`;
+}
+
+async function viewDebate() {
+  view.append(el(`<div><p class="fine">Loading the weekly series…</p></div>`));
+  try { await debLoad(); } catch (e) {
+    view.innerHTML = `<div class="panel"><p>The series could not be loaded.</p></div>`; return; }
+  const cb = DEB.cb, S = DEB.series;
+  const models = cb.models, mById = Object.fromEntries(models.map(m => [m.id, m]));
+  const st = { src: "arxiv", measure: 2, smooth: 4, week: null, model: null };
+  view.innerHTML = "";
+  const root = el(`<div>
+    <div class="viewhead">
+      <span class="tag">Instrument</span>
+      <h1>The debate, week by week</h1>
+      <p class="lede">How often do today's texts about AI reach for the figures and arguments of this
+      corpus? Every week this page reads the new preprints in three arXiv categories and a fixed panel of
+      newspapers and magazines, and counts the texts that <em>name</em> a figure of the corpus (Leibniz,
+      Lovelace, the golem…) or <em>use a phrase</em> of today's debate that one of its thirteen mental
+      models anticipated (stochastic parrots, hallucination, loss of control…). Each hit links back to the
+      passage it answers to.</p>
+      <p class="fine">What this measures is use, not importance: how often the debate speaks in these
+      terms, never whether it should. How the counting works, what it misses and how well it hits are
+      set out at the foot of the page.</p>
+    </div>
+    <div class="toolbar" id="debSrc"></div>
+    <div class="toolbar" id="debMeasure"></div>
+    <div class="panel"><div id="debChart"></div><div class="deblegend" id="debLegend"></div>
+      <p class="fine" id="debChartNote"></p></div>
+    <h2>The thirteen models</h2>
+    <div class="panel"><div id="debTable"></div></div>
+    <h2 id="debWeekHead">The week</h2>
+    <div class="toolbar"><select id="debWeekSel"></select><span class="fine" id="debWeekInfo"></span></div>
+    <div id="debList"></div>
+    <h2>How it works</h2>
+    <div class="panel readable" id="debMethod"></div>
+  </div>`);
+  view.append(root);
+  const $ = id => root.querySelector("#" + id);
+
+  const weeksOf = src => src === "arxiv" ? S.arxiv.weeks : S.press.weeks;
+  const usable = src => src === "arxiv" ? S.arxiv.weeks : S.press.weeks.filter(w => w.complete);
+
+  function chips() {
+    $("debSrc").innerHTML = [["arxiv", "Preprints (arXiv)"], ["press", "Press"]].map(([k, t]) =>
+      `<button class="chip ${st.src === k ? "on" : ""}" data-src="${k}">${t}</button>`).join("") +
+      `<span class="fine" style="margin-left:.6rem">${st.src === "arxiv"
+        ? "cs.AI, cs.CL, cs.CY, every new preprint, from January 2023"
+        : `fourteen feeds, English and German, since ${esc((S.press.started || "").slice(0, 10))}`}</span>`;
+    $("debMeasure").innerHTML = [[0, "Names a figure"], [1, "Uses a debate phrase"], [2, "Either"]].map(([k, t]) =>
+      `<button class="chip ${st.measure === k ? "on" : ""}" data-m="${k}">${t}</button>`).join("") +
+      (st.src === "arxiv" ? `<span style="margin-left:.6rem"></span>` + [[1, "weekly"], [4, "4-week mean"], [13, "quarter"]].map(([k, t]) =>
+        `<button class="chip ${st.smooth === k ? "on" : ""}" data-s="${k}">${t}</button>`).join("") : "");
+    root.querySelectorAll("[data-src]").forEach(b => b.onclick = () => { st.src = b.dataset.src; st.week = null; st.model = null; draw(); });
+    root.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { st.measure = +b.dataset.m; draw(); });
+    root.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { st.smooth = +b.dataset.s; draw(); });
+  }
+
+  function chart() {
+    const wk = usable(st.src);
+    $("debLegend").innerHTML = Object.keys(LINIE).map(l =>
+      `<span><i style="background:${LCOLOR[l]}"></i>${esc(LINIE[l])}</span>`).join("");
+    if (wk.length < 2) {
+      $("debChart").innerHTML = `<p class="readable">The press panel began on ${esc((S.press.started || "").slice(0, 10))}.
+        The curve starts once two complete weeks are in; until then the table and the list below show the
+        running week.</p>`;
+      $("debChartNote").textContent = ""; return;
+    }
+    $("debChart").innerHTML = `<div class="tlwrap">${debChart(wk, st.measure, st.src === "arxiv" ? st.smooth : 1)}</div>`;
+    const n = wk.reduce((a, b) => a + b.n, 0);
+    $("debChartNote").textContent = `${wk.length} weeks, ${n.toLocaleString("en")} texts. A text counts once per line, however many patterns it matches. ` +
+      (st.src === "arxiv" ? "The newest week is provisional until four days after its Sunday (late submissions)." : "Only complete weeks are drawn.");
+    $("debChart").querySelectorAll("rect[data-w]").forEach(r => r.onclick = () => { st.week = r.dataset.w; list(); $("debWeekHead").scrollIntoView(); });
+  }
+
+  function table() {
+    const wk = usable(st.src).length ? usable(st.src) : weeksOf(st.src);
+    if (!wk.length) { $("debTable").innerHTML = `<p class="fine">No weeks yet.</p>`; return; }
+    const sum = (arr, f) => arr.reduce((a, w) => a + f(w), 0);
+    const rate = (arr, mid) => { const n = sum(arr, w => w.n); return n ? 1000 * sum(arr, w => (w.M[mid] || [0, 0, 0])[st.measure]) / n : 0; };
+    const last = wk[wk.length - 1], last13 = wk.slice(-13), prev13 = wk.slice(-26, -13);
+    const coded = wk.some(w => w.KM);
+    const rows = Object.keys(LINIE).map(l => {
+      const ms = models.filter(m => m.linie === l);
+      return `<tr><th colspan="6" style="color:${LCOLOR[l]};padding-top:.9rem">${esc(LINIE[l])}</th></tr>` + ms.map(m => {
+        const r13 = rate(last13, m.id), rp = prev13.length ? rate(prev13, m.id) : null;
+        const trend = rp === null ? "" : r13 > rp * 1.2 + .05 ? "↑" : r13 < rp * .8 - .05 ? "↓" : "→";
+        const k = coded ? last13.reduce((a, w) => { const x = (w.KM || {})[m.id]; if (x) x.forEach((v, i) => a[i] += v); return a; }, [0, 0, 0]) : null;
+        return `<tr class="debrow ${st.model === m.id ? "sel" : ""}" data-model="${m.id}">
+          <td><strong>${esc(m.label)}</strong><br><span class="fine">${esc(m.claim)}</span><br>${m.anchors.map(debAnchor).join(" ")}</td>
+          <td class="num">${(last.M[m.id] || [0, 0, 0])[st.measure]}</td>
+          <td class="num">${r13.toFixed(1)}</td><td class="num">${trend}</td>
+          <td class="num">${rate(wk, m.id).toFixed(1)}</td>
+          <td class="num">${k ? `${k[0]} / ${k[1]} / ${k[2]}` : "–"}</td></tr>`;
+      }).join("");
+    }).join("");
+    $("debTable").innerHTML = `<div class="tlwrap"><table class="debtable"><thead><tr><th>Model</th>
+      <th class="num">texts, ${esc(last.w)}</th><th class="num">per 1,000, last 13 wks</th><th class="num">vs. 13 before</th>
+      <th class="num">per 1,000, all weeks</th><th class="num" title="Stage two over the last 13 weeks: takes up the question / uses the term / false match">read by Claude</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+      <p class="fine">Click a model to filter the week below. The last column appears once stage two has read the hits:
+      how many take up the question, use the term, or were false matches.</p>`;
+    root.querySelectorAll(".debrow").forEach(r => r.onclick = e => {
+      if (e.target.closest("a")) return;
+      st.model = st.model === r.dataset.model ? null : r.dataset.model; table(); list(); });
+  }
+
+  async function list() {
+    const all = weeksOf(st.src);
+    if (!all.length) { $("debList").innerHTML = ""; return; }
+    if (!st.week || !all.some(w => w.w === st.week)) st.week = all[all.length - 1].w;
+    $("debWeekSel").innerHTML = [...all].reverse().map(w =>
+      `<option value="${w.w}" ${w.w === st.week ? "selected" : ""}>${w.w} · ${weekLabel(w.w)}${w.running ? " (running)" : ""}</option>`).join("");
+    $("debWeekSel").onchange = e => { st.week = e.target.value; list(); };
+    const row = all.find(w => w.w === st.week);
+    $("debWeekInfo").textContent = `${row.n.toLocaleString("en")} texts about AI, ${row.h} with a match` +
+      (st.model ? ` · filtered: ${mById[st.model].label}` : "");
+    $("debList").innerHTML = `<p class="fine">Loading…</p>`;
+    const rec = await debWeek(st.src, st.week);
+    if (!rec) { $("debList").innerHTML = `<p class="fine">This week's file is missing.</p>`; return; }
+    const hits = st.src === "arxiv" ? rec.hits.map(h => ({ ...h, u: `https://arxiv.org/abs/${h.id}`, s: "arXiv" }))
+      : Object.values(rec.hits);
+    const feeds = {};
+    const groups = models.filter(m => !st.model || m.id === st.model).map(m => {
+      const hs = hits.filter(h => h.m[m.id]);
+      if (!hs.length) return "";
+      const items = hs.map(h => {
+        const mm = h.m[m.id], k = h.k && h.k[m.id];
+        const ph = [...(mm.named || []).map(x => ["named", x]), ...(mm.theme || []).map(x => ["phrase", x])]
+          .map(([t, x]) => `<span class="debph"><span class="fine">${t}:</span> ${esc(x)}</span>`).join(" ");
+        return `<li class="${k && k.v === "unrelated" ? "debdim" : ""}">
+          <a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a>
+          <span class="fine">· ${esc(h.s)} · ${esc(h.d)}</span><br>${ph}
+          ${k ? `<br><span class="debv debv-${k.v}">${esc(VERDICT[k.v] || k.v)}</span> <span class="fine">${esc(k.w)}</span>` : ""}</li>`;
+      }).join("");
+      return `<details class="panel debgroup linie-${m.linie}" ${st.model || hs.length <= 6 ? "open" : ""}>
+        <summary><strong>${esc(m.label)}</strong> <span class="fine">· ${hs.length} text${hs.length > 1 ? "s" : ""} · see ${m.anchors.map(debAnchor).join(" ")}</span></summary>
+        <ul class="deblist">${items}</ul></details>`;
+    }).join("");
+    $("debList").innerHTML = groups || `<p class="fine">No matches this week${st.model ? " for this model" : ""}.</p>`;
+  }
+
+  function method() {
+    const cbv = esc(cb.version), feedsNote = "The Guardian, MIT Technology Review, Wired, The Verge, Ars Technica, The New York Times (technology), The Conversation; Zeit Online, FAZ (Feuilleton), Der Spiegel (Netzwelt), Süddeutsche Zeitung (Digital), netzpolitik.org, heise online, t3n";
+    $("debMethod").innerHTML = `
+      <p><strong>Sources.</strong> Preprints: every paper first submitted in a week to arXiv's cs.AI,
+      cs.CL or cs.CY (cross-lists included, each paper once), read through the arXiv API, title and
+      abstract; back to January 2023. Press: a fixed panel of fourteen feeds — ${feedsNote} — read
+      several times a day since ${esc((S.press.started || "").slice(0, 10))}; for general feeds only items
+      about AI are kept (a fixed keyword filter), for AI sections every item. Only titles, links, dates
+      and the matched phrases are stored; teasers are read and discarded.</p>
+      <p><strong>Stage one: the codebook.</strong> A fixed list of patterns
+      (<a href="data/debate/codebook.json" target="_blank" rel="noopener">codebook v${cbv}</a>) assigns
+      each of the corpus's thirteen mental models to one of the four lines. <em>Named</em> patterns catch
+      the figures and works (with exclusions for institutes, datasets, products and eponymous terms that
+      are not about them: the Leibniz institutes, golem.de, Amazon Mechanical Turk, the Jevons paradox,
+      Boolean logic). <em>Phrase</em> patterns catch expressions of today's debate that a model
+      anticipated. The counts are reproducible: the same texts and the same codebook give the same
+      numbers. Changes to the codebook are versioned and logged in the file.</p>
+      <p><strong>Stage two: a reader.</strong> Where it has run, Claude (Anthropic) reads each hit with
+      the model it matched and says whether the text takes up the model's question, only uses the term,
+      or is a false match, with a one-sentence reason. Claude judges only what stage one found; it adds
+      nothing to the counts, which stay those of stage one.</p>
+      <p><strong>What it is not.</strong> A count of how often the debate speaks in these terms, not of
+      whether the corpus matters to it, and not a measure of influence: a paper on hallucination
+      need never have heard of Ibn Khaldūn. Phrase patterns favour English and the vocabulary of the
+      moment; arguments made in other words are missed. arXiv volume has grown fast, so the curves are
+      rates per 1,000 texts, not totals. The press panel is small and its feeds differ in size.</p>
+      <p><strong>Checked by hand.</strong> Before publication a stratified sample of hits was read and
+      judged; the result, pattern by pattern, is in
+      <a href="data/debate/check.json" target="_blank" rel="noopener">check.json</a>, and patterns that
+      failed were narrowed or dropped. Code: <span class="mono">tools/debate/</span> in the
+      <a href="https://github.com/pantaleonfassbender-coder/Philosophical-predecessors-of-AI" target="_blank" rel="noopener">repository</a>.
+      Last run: ${esc((S.generated || "").replace("T", " ").slice(0, 16))} UTC.</p>`;
+  }
+
+  function draw() { chips(); chart(); table(); list(); }
+  method(); draw();
+}
+
 Object.assign(ROUTES, {
   overview: viewOverview, introduction: viewIntroduction, works: viewWorks,
   concordance: viewConcordance, atlas: viewAtlas, timeline: viewTimeline,
   paths: viewPaths, method: viewMethod,
   dialogue: viewDialogue, coda: viewCoda, privacy: viewPrivacy, imprint: viewImprint,
+  debate: viewDebate,
 });
 boot();
