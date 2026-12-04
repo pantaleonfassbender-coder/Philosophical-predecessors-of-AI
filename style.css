@@ -180,7 +180,14 @@ select {
 .debchart { width: 100%; min-width: 620px; display: block; }
 .debchart rect[data-w] { cursor: pointer; }
 .debchart rect[data-w]:hover { fill: var(--accbg); }
-.deblegend { display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: .82rem; color: var(--fg2); margin-top: .5rem; }
+.deblegend { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; font-size: .82rem; color: var(--fg2); margin-top: .5rem; }
+.debkey { font: inherit; color: inherit; background: none; border: 1px solid var(--line); border-radius: 999px;
+  padding: .2rem .7rem; cursor: pointer; user-select: none; }
+.debkey:hover { border-color: var(--fg3); }
+.debkey.off { opacity: .45; text-decoration: line-through; }
+.debkey.off i { background: var(--fg3) !important; }
+.debkey-all { font-style: italic; }
+.debkey-hint { margin-left: .4rem; }
 .deblegend i { display: inline-block; width: 14px; height: 3px; margin-right: .4rem; vertical-align: middle; border-radius: 2px; }
 .debtable td { font-size: .9rem; }
 .debtable .num { white-space: nowrap; }

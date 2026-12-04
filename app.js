@@ -1684,10 +1684,11 @@ function weekLabel(wid) {
   return `${f(mon)} – ${f(sun)} ${sun.getUTCFullYear()}`;
 }
 
-function debChart(weeks, measure, smooth) {
-  /* weeks: [{w, n, L:{line:[named,theme,any]}}]; measure 0/1/2; values per 1,000 texts */
+function debChart(weeks, measure, smooth, hidden = new Set()) {
+  /* weeks: [{w, n, L:{line:[named,theme,any]}}]; measure 0/1/2; values per 1,000 texts;
+     hidden lines are left out, and the scale fits the lines shown */
   const W = 960, H = 300, P = { l: 46, r: 14, t: 14, b: 30 };
-  const lines = Object.keys(LINIE);
+  const lines = Object.keys(LINIE).filter(l => !hidden.has(l));
   const val = (i, l) => {
     let c = 0, n = 0;
     for (let j = Math.max(0, i - smooth + 1); j <= i; j++) { c += weeks[j].L[l][measure]; n += weeks[j].n; }
@@ -1695,14 +1696,14 @@ function debChart(weeks, measure, smooth) {
   };
   const S = Object.fromEntries(lines.map(l => [l, weeks.map((_, i) => val(i, l))]));
   const max = Math.max(1, ...lines.flatMap(l => S[l]));
-  const step = [1, 2, 5, 10, 20, 25, 50, 100].find(s => max / s <= 6) || 200;
+  const step = [.5, 1, 2, 5, 10, 20, 25, 50, 100].find(s => max / s <= 6) || 200;
   const top = Math.ceil(max / step) * step;
   const x = i => P.l + (W - P.l - P.r) * (weeks.length < 2 ? .5 : i / (weeks.length - 1));
   const y = v => H - P.b - (H - P.t - P.b) * v / top;
   let grid = "";
   for (let v = 0; v <= top; v += step)
     grid += `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>
-      <text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--fg3)">${v}</text>`;
+      <text x="${P.l - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="var(--fg3)">${+v.toFixed(1)}</text>`;
   let ticks = "", lastY = null;
   weeks.forEach((wk, i) => {
     const yr = wk.w.slice(0, 4), q = Number(wk.w.slice(6));
@@ -1733,7 +1734,7 @@ async function viewDebate() {
     view.innerHTML = `<div class="panel"><p>The series could not be loaded.</p></div>`; return; }
   const cb = DEB.cb, S = DEB.series;
   const models = cb.models, mById = Object.fromEntries(models.map(m => [m.id, m]));
-  const st = { src: "arxiv", measure: 2, smooth: 4, week: null, model: null };
+  const st = { src: "arxiv", measure: 2, smooth: 4, week: null, model: null, hidden: new Set() };
   view.innerHTML = "";
   const root = el(`<div>
     <div class="viewhead">
@@ -1784,15 +1785,37 @@ async function viewDebate() {
 
   function chart() {
     const wk = usable(st.src);
-    $("debLegend").innerHTML = Object.keys(LINIE).map(l =>
-      `<span><i style="background:${LCOLOR[l]}"></i>${esc(LINIE[l])}</span>`).join("");
+    const all = Object.keys(LINIE);
+    $("debLegend").innerHTML = all.map(l =>
+      `<button type="button" class="debkey ${st.hidden.has(l) ? "off" : ""}" data-line="${l}"
+        aria-pressed="${!st.hidden.has(l)}" title="Click to hide or show; double-click to show this line alone"><i style="background:${LCOLOR[l]}"></i>${esc(LINIE[l])}</button>`).join("") +
+      (st.hidden.size ? `<button type="button" class="debkey debkey-all" data-line="*">Show all</button>` : "") +
+      `<span class="fine debkey-hint">Click a line to hide or show it, double-click to show it alone. The scale follows the lines shown.</span>`;
+    let clickT = null;
+    $("debLegend").querySelectorAll("[data-line]").forEach(b => {
+      const l = b.dataset.line;
+      b.onclick = () => {
+        if (l === "*") { st.hidden.clear(); chart(); return; }
+        clearTimeout(clickT);
+        clickT = setTimeout(() => {          // wait: a double-click must not toggle first
+          if (st.hidden.has(l)) st.hidden.delete(l);
+          else if (st.hidden.size < all.length - 1) st.hidden.add(l);   // never hide the last line
+          chart();
+        }, 220);
+      };
+      if (l !== "*") b.ondblclick = () => {
+        clearTimeout(clickT);
+        st.hidden = new Set(all.filter(x => x !== l));
+        chart();
+      };
+    });
     if (wk.length < 2) {
       $("debChart").innerHTML = `<p class="readable">The press panel began on ${esc((S.press.started || "").slice(0, 10))}.
         The curve starts once two complete weeks are in; until then the table and the list below show the
         running week.</p>`;
       $("debChartNote").textContent = ""; return;
     }
-    $("debChart").innerHTML = `<div class="tlwrap">${debChart(wk, st.measure, st.src === "arxiv" ? st.smooth : 1)}</div>`;
+    $("debChart").innerHTML = `<div class="tlwrap">${debChart(wk, st.measure, st.src === "arxiv" ? st.smooth : 1, st.hidden)}</div>`;
     const n = wk.reduce((a, b) => a + b.n, 0);
     $("debChartNote").textContent = `${wk.length} weeks, ${n.toLocaleString("en")} texts. A text counts once per line, however many patterns it matches. ` +
       (st.src === "arxiv" ? "The newest week is provisional until four days after its Sunday (late submissions)." : "Only complete weeks are drawn.");
