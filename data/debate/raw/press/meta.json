@@ -1,20 +1,20 @@
 {
  "started": "2026-12-04T12:51:22+00:00",
- "last_run": "2026-12-04T16:11:48+00:00",
+ "last_run": "2026-12-04T17:11:09+00:00",
  "last_report": {
-  "guardian": "20 in feed, 5 new",
+  "guardian": "20 in feed, 1 new",
   "techreview": "10 in feed, 0 new",
   "wired": "10 in feed, 0 new",
-  "verge": "10 in feed, 1 new",
+  "verge": "10 in feed, 0 new",
   "ars": "20 in feed, 0 new",
-  "nyt": "33 in feed, 2 new",
+  "nyt": "33 in feed, 0 new",
   "conversation": "25 in feed, 0 new",
   "zeit": "15 in feed, 0 new",
-  "faz": "46 in feed, 4 new",
+  "faz": "46 in feed, 2 new",
   "spiegel": "20 in feed, 0 new",
-  "sz": "15 in feed, 1 new",
-  "netzpolitik": "25 in feed, 2 new",
-  "heise": "150 in feed, 8 new",
-  "t3n": "20 in feed, 3 new"
+  "sz": "15 in feed, 0 new",
+  "netzpolitik": "25 in feed, 0 new",
+  "heise": "150 in feed, 5 new",
+  "t3n": "20 in feed, 0 new"
  }
 }
