@@ -1,0 +1,344 @@
+{
+ "week": "2023-W42",
+ "from": "2023-10-16",
+ "to": "2023-10-22",
+ "fetched": "2026-12-04T14:53:17+00:00",
+ "final": true,
+ "total": 860,
+ "api_total": 860,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2310.10059",
+   "t": "Flow Dynamics Correction for Action Recognition",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rate our corrected flow dynamics into popular models through a simple hallucination step by selecting only the best performing optical flow features, and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10701",
+   "t": "Theory of Mind for Multi-Agent Collaboration via Large Language Models",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tion due to systematic failures in managing long-horizon contexts and hallucination about the task state. We explore the use of explicit belief state rep…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10322",
+   "t": "Evaluating the Reversal Curse in Model Editing",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…sal Curse in Model Editing. Large language models (LLMs) are prone to hallucinate unintended text due to false or outdated knowledge. Since retraining…",
+      "…t lacks continuity, is limited by the input length, and may introduce hallucinations. Therefore, combining the advantages of ICL and other editing methods…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10482",
+   "t": "xCOMET: Transparent Machine Translation Evaluation through Fine-grained Error Detection",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…COMET is largely capable of identifying localized critical errors and hallucinations."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10495",
+   "t": "Metric Ensembles For Hallucination Detection",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Metric Ensembles For Hallucination Detection. Abstractive text summarization has garnered increased inte…",
+      "…related to generation of abstractive summaries is the need to reduce \"hallucinations,\" information that was not included in the document being summarized,…",
+      "…with each other and with human evaluation scores in the wiki_bio_gpt3_hallucination dataset. We then compare these evaluations to models made from a simp…",
+      "…find that LLM-based methods outperform other unsupervised metrics for hallucination detection. We also find that ensemble methods can improve these score…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10567",
+   "t": "RegaVAE: A Retrieval-Augmented Gaussian Mixture Variational Auto-Encoder for Language Modeling",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…odels show promise in addressing issues like outdated information and hallucinations in language models (LMs). However, current research faces two main pr…",
+      "…s demonstrate significant improvements in text generation quality and hallucination removal."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10583",
+   "t": "Who Are All The Stochastic Parrots Imitating? They Should Tell Us!",
+   "d": "2023-10-16",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Who Are All The Stochastic Parrots Imitating? They Should Tell Us!. Both standalone language models (LMs…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10627",
+   "t": "Factored Verification: Detecting and Reducing Hallucination in Summaries of Academic Papers",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Factored Verification: Detecting and Reducing Hallucination in Summaries of Academic Papers. Hallucination plagues even frontier…",
+      "…Detecting and Reducing Hallucination in Summaries of Academic Papers. Hallucination plagues even frontier LLMs--but how bad is it really for summarizing…",
+      "…aluate Factored Verification, a simple automated method for detecting hallucinations in abstractive summaries. This method sets a new SotA on hallucinatio…",
+      "…llucinations in abstractive summaries. This method sets a new SotA on hallucination detection in the summarization task of the HaluEval benchmark, achiev…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.10760",
+   "t": "Towards reducing hallucination in extracting information from financial reports using Large Language Models",
+   "d": "2023-10-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Towards reducing hallucination in extracting information from financial reports using Large Language…",
+      "…high accuracy transforming the extraction process as well as reducing hallucination by combining retrieval-augmented generation technique as well as meta…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.11053",
+   "t": "Denevil: Towards Deciphering and Navigating the Ethical Values of Large Language Models via Instruction Learning",
+   "d": "2023-10-17",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…most models are essentially misaligned, necessitating further ethical value alignment. In response, we develop VILMO, an in-context alignment method that s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.11158",
+   "t": "Probing the Creativity of Large Language Models: Can models produce divergent semantic association?",
+   "d": "2023-10-17",
+   "m": {
+    "originate": {
+     "theme": [
+      "Probing the Creativity of Large Language Models: Can models produce divergent semantic association?. Large language m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.11430",
+   "t": "An Empirical Study of Translation Hypothesis Ensembling with Large Language Models",
+   "d": "2023-10-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…dels (LLMs) are becoming a one-fits-many solution, but they sometimes hallucinate or produce unreliable output. In this paper, we investigate how hypot…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.11877",
+   "t": "The Curious Case of Hallucinatory (Un)answerability: Finding Truths in the Hidden States of Over-Confident Large Language Models",
+   "d": "2023-10-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "The Curious Case of Hallucinatory (Un)answerability: Finding Truths in the Hidden States of Over-Confid…",
+      "…management of (un)answerable queries by LLMs, which often results in hallucinatory behavior due to overconfidence. In this paper, we explore the behavio…",
+      "…resent the fact that the question is (un)answerable when generating a hallucinatory answer? Our results show strong indications that such models encode t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12086",
+   "t": "FactCHD: Benchmarking Fact-Conflicting Hallucination Detection",
+   "d": "2023-10-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "FactCHD: Benchmarking Fact-Conflicting Hallucination Detection. Despite their impressive generative capabilities, LLMs are…",
+      "…essive generative capabilities, LLMs are hindered by fact-conflicting hallucinations in real-world applications. The accurate identification of hallucinat…",
+      "…ucinations in real-world applications. The accurate identification of hallucinations in texts generated by LLMs, especially in complex inferential scenari…",
+      "…a dedicated benchmark designed for the detection of fact-conflicting hallucinations from LLMs. FactCHD features a diverse dataset that spans various fact…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12234",
+   "t": "An Eager Satisfiability Modulo Theories Solver for Algebraic Datatypes",
+   "d": "2023-10-18",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ular programming languages, like Python, have added support for ADTs. Automated reasoning about ADTs can be done using satisfiability modulo theories (SMT) sol…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12425",
+   "t": "Automated Repair of Declarative Software Specifications in the Era of Large Language Models",
+   "d": "2023-10-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d relational arity mismatches. Additionally, we observed instances of hallucinations in ChatGPT-generated repairs and inconsistency in its results. Our st…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12426",
+   "t": "MAF: Multi-Aspect Feedback for Improving Reasoning in Large Language Models",
+   "d": "2023-10-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…omes to natural language reasoning, LMs still face challenges such as hallucination, generating incorrect intermediate reasoning steps, and making mathem…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12443",
+   "t": "Know Where to Go: Make LLM a Relevant, Responsible, and Trustworthy Searcher",
+   "d": "2023-10-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…mitations of traditional information retrieval algorithms and the LLM hallucination problem. Aiming to create a \"PageRank\" for the LLM era, we strive to…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12516",
+   "t": "ReEval: Automatic Hallucination Evaluation for Retrieval-Augmented Large Language Models via Transferable Adversarial Attacks",
+   "d": "2023-10-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "ReEval: Automatic Hallucination Evaluation for Retrieval-Augmented Large Language Models via Transfer…",
+      "…le Adversarial Attacks. Despite remarkable advancements in mitigating hallucinations in large language models (LLMs) by retrieval augmentation, it remains…",
+      "…use the provided evidence for responding, which is essential to avoid hallucination when the required knowledge is new or private. Inspired by adversaria…",
+      "…settings. Our generated data is human-readable and useful to trigger hallucination in LLM. Accurate models on static data are observed to produce unsupp…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.12773",
+   "t": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+   "d": "2023-10-19",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…Learning from Human Feedback (Safe RLHF), a novel algorithm for human value alignment. Safe RLHF explicitly decouples human preferences regarding helpfulne…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.13189",
+   "t": "Fast and Accurate Factual Inconsistency Detection Over Long Documents",
+   "d": "2023-10-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ocuments. Generative AI models exhibit remarkable potential; however, hallucinations across various tasks present a significant challenge, particularly fo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.13192",
+   "t": "The Opaque Law of Artificial Intelligence",
+   "d": "2023-10-19",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…ach by which, applying the proposed conversational methodology of the Turing Test, we expect to evaluate the performance of one of the best existing NL…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.13639",
+   "t": "Contrastive Preference Learning: Learning from Human Feedback without RL",
+   "d": "2023-10-20",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ning from Human Feedback (RLHF) has emerged as a popular paradigm for aligning models with human intent. Typically RLHF algorithms operate in two phases: first, use human pr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.13678",
+   "t": "Long-Form Speech Translation through Segmentation with Finite-State Decoding Constraints on Large Language Models",
+   "d": "2023-10-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…maximize the overall translation quality. We overcome the tendency of hallucination in LLMs by incorporating finite-state constraints during decoding; th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18344",
+   "t": "Chainpoll: A high efficacy method for LLM hallucination detection",
+   "d": "2023-10-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Chainpoll: A high efficacy method for LLM hallucination detection. Large language models (LLMs) have experienced notable adva…",
+      "…in generating coherent and contextually relevant responses. However, hallucinations - incorrect or unfounded claims - are still prevalent, prompting the…",
+      "…puts. Our contributions include: introducing ChainPoll, an innovative hallucination detection method that excels compared to its counterparts, and unveil…",
+      "…eiling RealHall, a refined collection of benchmark datasets to assess hallucination detection metrics from recent studies. While creating RealHall, we as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.14393",
+   "t": "Merging Generated and Retrieved Knowledge for Open-Domain QA",
+   "d": "2023-10-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nowledge has been shown to improve QA performance. Yet, LLMs tend to \"hallucinate\" content that conflicts with the retrieved knowledge. Based on the in…"
+     ]
+    }
+   }
+  }
+ ]
+}

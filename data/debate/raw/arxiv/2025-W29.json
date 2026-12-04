@@ -1,0 +1,505 @@
+{
+ "week": "2025-W29",
+ "from": "2025-07-14",
+ "to": "2025-07-20",
+ "fetched": "2026-12-04T13:51:56+00:00",
+ "final": true,
+ "total": 1009,
+ "api_total": 1009,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2507.14189",
+   "t": "DeepWriter: A Fact-Grounded Multimodal Writing Assistant Based On Offline Knowledge Base",
+   "d": "2025-07-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ampered by a lack of deep domain-specific knowledge and a tendency to hallucinate. Existing solutions, such as Retrieval-Augmented Generation (RAG), ca…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.10630",
+   "t": "Enhancing the Capabilities of Large Language Models for API calls through Knowledge Graphs",
+   "d": "2025-07-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ate API call accuracy across three metrics: name recognition failure, hallucination failure, and call correctness. KG2data achieves superior performance…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.10073",
+   "t": "Cultural Bias in Large Language Models: Evaluating AI Agents through Moral Questionnaires",
+   "d": "2025-07-14",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…al science research and highlight a fundamental limitation in current AI alignment approaches. Without data-driven alignment beyond prompting, these sys…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11502",
+   "t": "HKGAI-V1: Towards Regional Sovereign Large Language Model for Hong Kong",
+   "d": "2025-07-14",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…in the design and implementation of a comprehensive, region-specific AI alignment and safety framework, demonstrated through two key achievements: 1) T…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.10812",
+   "t": "React to This (RTT): A Nonverbal Turing Test for Embodied AI",
+   "d": "2025-07-14",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "React to This (RTT): A Nonverbal Turing Test for Embodied AI. We propose an approach to test embodied AI agents fo…",
+      "…ame as a way to explore the question: \"Can machines think?\" The Total Turing Test later expanded this concept beyond purely verbal communication, incor…",
+      "…ring introduced the Imitation Game as a way to explore the question: \"Can machines think?\" The Total Turing Test later expanded this concept beyond purely ver…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11568",
+   "t": "La Última Frontera de La Filosofía: Hacia una Síntesis de La Ética del Futuro a Largo Plazo, el Riesgo Existencial y la Ontología Posthumana",
+   "d": "2025-07-14",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…umana. Humanity's unprecedented technological capacity and concurrent existential risks reveal a critical lacuna in the philosophical tradition: the absence…",
+      "…Derek Parfit with the analytical framework of Nick Bostrom's work on existential risk and longtermism. The analysis further addresses the ontological chall…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11052",
+   "t": "LLM-Augmented Symptom Analysis for Cardiovascular Disease Risk Prediction: A Clinical NLP",
+   "d": "2025-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…appa = 0.82) assessed by cardiologists. Challenges such as contextual hallucination, which occurs when plausible information contracts with provided sour…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11135",
+   "t": "Collaborative Trustworthiness for Good Decision Making in Autonomous Systems",
+   "d": "2025-07-15",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…the BDDs and allow efficient computation structures for collaborative automated reasoning."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11222",
+   "t": "An Agentic Flow for Finite State Machine Extraction using Prompt Chaining",
+   "d": "2025-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ates that FlowFSM achieves high extraction precision while minimizing hallucinated transitions, showing promising results. Our findings highlight the po…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11316",
+   "t": "Internal Value Alignment in Large Language Models through Controlled Value Vector Activation",
+   "d": "2025-07-15",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Internal Value Alignment in Large Language Models through Controlled Value Vector Activation.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11352",
+   "t": "Foundation Models for Logistics: Toward Certifiable, Conversational Planning Interfaces",
+   "d": "2025-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nto executable plans, yet they remain prone to misinterpretations and hallucinations that jeopardize safety and cost. We introduce a Vision-Language Logis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13383",
+   "t": "Whose View of Safety? A Deep DIVE Dataset for Pluralistic Alignment of Text-to-Image Models",
+   "d": "2025-07-15",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…odels often fail to account for diverse human experiences, leading to misaligned systems. We advocate for pluralistic alignment, where an AI understands and i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.11742",
+   "t": "CRABS: A syntactic-semantic pincer strategy for bounding LLM interpretation of Python notebooks",
+   "d": "2025-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…observe that they fail to understand some realistic notebooks due to hallucinations and long-context challenges. To address these issues, we propose a no…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.12039",
+   "t": "A Comparative Approach to Assessing Linguistic Creativity of Large Language Models and Humans",
+   "d": "2025-07-16",
+   "m": {
+    "originate": {
+     "theme": [
+      "A Comparative Approach to Assessing Linguistic Creativity of Large Language Models and Humans. The following paper introduces a general linguistic creat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.12104",
+   "t": "From Static to Intelligent: Evolving SaaS Pricing with LLMs",
+   "d": "2025-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d elements across all steps. However, challenges remain in addressing hallucinations, complex structures, and dynamic content. This work highlights the po…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14221",
+   "t": "Fair Representation in Parliamentary Summaries: Measuring and Mitigating Inclusion Bias",
+   "d": "2025-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e decomposed to distinguish inclusion bias (systematic omission) from hallucination bias (systematic misrepresentation), and explore the effect of differ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.12443",
+   "t": "LLM-Based Config Synthesis requires Disambiguation",
+   "d": "2025-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "LLM-Based Config Synthesis requires Disambiguation. Beyond hallucinations, another problem in program synthesis using LLMs is ambiguity in user…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.12872",
+   "t": "Manipulation Attacks by Misaligned AI: Risk Analysis and Safety Case Framework",
+   "d": "2025-07-17",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Manipulation Attacks by Misaligned AI: Risk Analysis and Safety Case Framework. Frontier AI systems are rap…",
+      "…ts. Humans are often the weakest link in cybersecurity systems, and a misaligned AI system deployed internally within a frontier company may seek to unde…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13411",
+   "t": "Aligning Knowledge Graphs and Language Models for Factual Accuracy",
+   "d": "2025-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…generation, summarization, and so forth; yet their susceptibility to hallucination stands as one of the major challenges. Among numerous approaches to o…",
+      "…ish between similar entities improving factual grounding and reducing hallucination. We tested our approach on three popular questions-answering benchmar…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.15875",
+   "t": "Differential Multimodal Transformers",
+   "d": "2025-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…aluate its ability to mitigate noisy information retrieval and reduce hallucinations. To this end, we fine-tuned the PaliGemma 3B model using LoRA, incorp…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14239",
+   "t": "CCL-XCoT: An Efficient Cross-Lingual Knowledge Transfer Method for Mitigating Hallucination Generation",
+   "d": "2025-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…: An Efficient Cross-Lingual Knowledge Transfer Method for Mitigating Hallucination Generation. Multilingual Large Language Models(MLLMs) demonstrate str…",
+      "…rate strong generalization across languages, yet they remain prone to hallucinations, especially in low-resource languages, due to training data imbalance…",
+      "…lly in low-resource languages, due to training data imbalances. These hallucinations, which include inaccurate or fabricated outputs, are particularly pro…",
+      "…l Chain-of-Thought), a two-stage fine-tuning framework for mitigating hallucination in MLLMs. Our approach first enhances cross-lingual semantic alignmen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13175",
+   "t": "Black Box Deployed -- Functional Criteria for Artificial Moral Agents in the LLM Era",
+   "d": "2025-07-17",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…integrity, metaethical awareness, system resilience, trustworthiness, corrigibility, partial transparency, functional autonomy, and moral imagination. Th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13550",
+   "t": "GOFAI meets Generative AI: Development of Expert Systems by means of Large Language Models",
+   "d": "2025-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…herent information. Yet, those models have several disadvantages like hallucinations or confident generation of incorrect or unverifiable facts. In this p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13651",
+   "t": "Buggy rule diagnosis for combined steps through final answer evaluation in stepwise tasks",
+   "d": "2025-07-18",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…possible paths connecting consecutive inputs may be very large. This combinatorial explosion makes error diagnosis hard. Using a final answer to diagnose a combin…",
+      "…ng a final answer to diagnose a combination of steps can mitigate the combinatorial explosion, because there are generally fewer possible (erroneous) final answers…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.15880",
+   "t": "The Recursive Coherence Principle: A Formal Constraint on Scalable Intelligence, Alignment, and Reasoning Architecture",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…akdown as it scales, arguing that common AI issues like misalignment, hallucination, and instability are symptoms of this structural coherence loss. Unli…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…g semantic coherence under recursion. This work significantly impacts AI alignment, advocating a shift from behavioral constraints to structural coheren…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13822",
+   "t": "RAG-based Architectures for Drug Side Effect Retrieval in LLMs",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ons, including reliance on black-box training data, susceptibility to hallucinations, and lack of domain-specific knowledge, hinder their reliability in s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13868",
+   "t": "When Seeing Overrides Knowing: Disentangling Knowledge Conflicts in Vision-Language Models",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…etween their internal knowledge and external visual input can lead to hallucinations and unreliable predictions. In this work, we investigate the mechanis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.22910",
+   "t": "Large Language Models in the Travel Domain: An Industrial Experience",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…to generate consistent and homogeneous descriptions while minimizing hallucinations. Mixtral 8x7B outperformed Mistral 7B in terms of completeness (99.6%…",
+      "…terms of completeness (99.6% vs. 93%), precision (98.8% vs. 96%), and hallucination rate (1.2% vs. 4%), producing shorter yet more concise content (249 v…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13933",
+   "t": "Preprint: Poster: Did I Just Browse A Website Written by LLMs?",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…input. We call this \"LLM-dominant\" content. Since LLMs plagiarize and hallucinate, LLM-dominant content can be unreliable and unethical. Yet, websites…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.13966",
+   "t": "Bottom-up Domain-specific Superintelligence: A Reliable Knowledge Graph is What We Need",
+   "d": "2025-07-18",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Bottom-up Domain-specific Superintelligence: A Reliable Knowledge Graph is What We Need. Language models traditio…",
+      "…n the resultant KG-grounded curriculum to demonstrate domain-specific superintelligence. While broadly applicable, we validate our approach in medicine, wher…",
+      "…this curriculum to obtain QwQ-Med-3 that takes a step towards medical superintelligence. We also introduce ICD-Bench, an evaluation suite to quantify reasoni…",
+      "…emerges from the composable interaction of efficient domain-specific superintelligent agents."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14339",
+   "t": "Fiduciary AI for the Future of Brain-Technology Interactions",
+   "d": "2025-07-18",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…hnical design. Drawing on legal traditions and recent advancements in AI alignment techniques, we outline implementable architectural and governance mec…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14372",
+   "t": "Text-to-SQL for Enterprise Data Analytics",
+   "d": "2025-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…from the knowledge graph, writes a query, and automatically corrects hallucinations and syntax errors. Third, we build an interactive chatbot that suppor…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14520",
+   "t": "What if Othello-Playing Language Models Could See?",
+   "d": "2025-07-19",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…Language Models Could See?. Language models are often said to face a symbol grounding problem. While some have argued the problem can be solved without res…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14649",
+   "t": "Cleanse: Uncertainty Estimation Approach Using Clustering-based Semantic Consistency in LLMs",
+   "d": "2025-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…performance of large language models (LLMs) across various NLP tasks, hallucinations in LLMs--where LLMs generate inaccurate responses--remains as a criti…",
+      "…nd reliable LLMs. Uncertainty estimation is primarily used to measure hallucination levels in LLM responses so that correct and incorrect answers can be…",
+      "…, by employing clustering. The effectiveness of Cleanse for detecting hallucination is validated using four off-the-shelf models, LLaMA-7B, LLaMA-13B, LL…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.22913",
+   "t": "A Hybrid Framework for Subject Analysis: Integrating Embedding-Based Regression Models with Large Language Models",
+   "d": "2025-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…h unseen cases. LLMs offer an alternative but often over-generate and hallucinate. Therefore, we propose a hybrid framework that integrates embedding-b…",
+      "…(2) post-edit the predicted terms with actual LCSH terms to mitigate hallucinations. We experimented with LLMs and the hybrid framework to predict the su…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14681",
+   "t": "Large Language Models as Medical Codes Selectors: a benchmark using the International Classification of Primary Care",
+   "d": "2025-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Most models returned valid codes in the expected format, with reduced hallucinations. Smaller models (<3B) struggled with formatting and input length. Con…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14760",
+   "t": "QUTCC: Quantile Uncertainty Training and Conformal Calibration for Imaging Inverse Problems",
+   "d": "2025-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…emendous promise for scientific and medical imaging, any failures and hallucinations (predictions that do not coincide with reality) are hard to pinpoint…",
+      "…tasks, and in some cases, high-uncertainty regions can help us locate hallucinations in a model's prediction."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.14928",
+   "t": "Byzantine-Robust Decentralized Coordination of LLM Agents",
+   "d": "2025-07-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ach to overcome inherent limitations of single-agent systems, such as hallucinations and single points of failure. As LLM agents are increasingly deployed…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2507.22915",
+   "t": "Theoretical Foundations and Mitigation of Hallucination in Large Language Models",
+   "d": "2025-07-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Theoretical Foundations and Mitigation of Hallucination in Large Language Models. Hallucination in Large Language Models (LLM…",
+      "…Foundations and Mitigation of Hallucination in Large Language Models. Hallucination in Large Language Models (LLMs) refers to the generation of content t…",
+      "…or the real-world facts. This paper provides a rigorous treatment of hallucination in LLMs, including formal definitions and theoretical analyses. We di…",
+      "…theoretical analyses. We distinguish between intrinsic and extrinsic hallucinations, and define a \\textit{hallucination risk} for models. We derive bound…"
+     ]
+    }
+   }
+  }
+ ]
+}

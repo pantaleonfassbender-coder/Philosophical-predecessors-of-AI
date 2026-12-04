@@ -1,0 +1,465 @@
+{
+ "week": "2023-W43",
+ "from": "2023-10-23",
+ "to": "2023-10-29",
+ "fetched": "2026-12-04T14:53:53+00:00",
+ "final": true,
+ "total": 947,
+ "api_total": 947,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2310.14486",
+   "t": "Text Fact Transfer",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erve the specificity and phrasing of the source text, and tendency to hallucinate errors. To address these issues, we design ModQGA, a framework that m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.14564",
+   "t": "Language Models Hallucinate, but May Excel at Fact Verification",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Language Models Hallucinate, but May Excel at Fact Verification. Recent progress in natural langu…",
+      "…ances in large language models (LLMs). Nevertheless, LLMs frequently \"hallucinate,\" resulting in non-factual outputs. Our carefully-designed human eval…",
+      "…ts. Our carefully-designed human evaluation substantiates the serious hallucination issue, revealing that even GPT-3.5 produces factual outputs less than…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.14566",
+   "t": "HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language Models. We introduce Hal…",
+      "…is not only highlights the observed failure modes, including language hallucination and visual illusion, but also deepens an understanding of these pitfa…",
+      "…ve case studies within HallusionBench shed light on the challenges of hallucination and illusion in LVLMs. Based on these insights, we suggest potential…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.14981",
+   "t": "Fidelity-Enriched Contrastive Search: Reconciling the Faithfulness-Diversity Trade-Off in Text Generation",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Diversity Trade-Off in Text Generation. In this paper, we address the hallucination problem commonly found in natural language generation tasks. Language…",
+      "…ated text. We demonstrate its effectiveness across two tasks prone to hallucination: abstractive summarization and dialogue generation. Results show that…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.00710",
+   "t": "Interactive AI Alignment: Specification, Process, and Evaluation Alignment",
+   "d": "2023-10-23",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Interactive AI Alignment: Specification, Process, and Evaluation Alignment. Modern AI enables…",
+      "…ht of this declarative style of interaction, and connects concepts in AI alignment to define three objectives for interactive alignment of AI: specifica…",
+      "…xisting systems as examples, we show how these user-centered views of AI alignment can be used descriptively, prescriptively, and as an evaluative aid."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15274",
+   "t": "From the Pursuit of Universal AGI Architecture to Systematic Approach to Heterogenous AGI: Addressing Alignment, Energy, & AGI Grand Challenges",
+   "d": "2023-10-23",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…elligence (AI) faces a trifecta of grand challenges: the Energy Wall, the Alignment Problem and the Leap from Narrow AI to AGI. We present SAGI, a Systematic App…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15319",
+   "t": "Hallucination Detection for Grounded Instruction Generation",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Detection for Grounded Instruction Generation. We investigate the pro…",
+      "…ulated residential environments. A major issue with current models is hallucination: they generate references to actions or objects that are inconsistent…",
+      "…unter along the described path. We develop a model that detects these hallucinated references by adopting a model pre-trained on a large corpus of image…",
+      "…parates correct instructions from instructions containing synthesized hallucinations. Our final model outperforms several baselines, including using word…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15326",
+   "t": "Specialist or Generalist? Instruction Tuning for Specific NLP Tasks",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…er, for tasks requiring factual knowledge, generalist data containing hallucinatory information may negatively affect the model's performance. Overall, o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15355",
+   "t": "Why LLMs Hallucinate, and How to Get (Evidential) Closure: Perceptual, Intensional, and Extensional Learning for Faithful Natural Language Generation",
+   "d": "2023-10-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Why LLMs Hallucinate, and How to Get (Evidential) Closure: Perceptual, Intensional, and Ex…",
+      "…Learning for Faithful Natural Language Generation. We show that LLMs hallucinate because their output is not constrained to be synonymous with claims…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15469",
+   "t": "The Janus Interface: How Fine-Tuning in Large Language Models Amplifies the Privacy Risks",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d prompts. However, these attacks suffer from the model's tendency to hallucinate and catastrophic forgetting (CF) in the pre-training stage, rendering…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15511",
+   "t": "KITAB: Evaluating LLMs on Constraint Satisfaction for Information Retrieval",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…action. Motivated by rising concerns around factual incorrectness and hallucinations of LLMs, we present KITAB, a new dataset for measuring constraint sat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.10737",
+   "t": "AI-enhanced Auto-correction of Programming Exercises: How Effective is GPT-3.5?",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uding localization of errors that were not the actual errors, or even hallucinated errors. Implications and potential new usage scenarios are discussed."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.15904",
+   "t": "Do Stochastic Parrots have Feelings Too? Improving Neural Detection of Synthetic Text via Emotion Recognition",
+   "d": "2023-10-24",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Do Stochastic Parrots have Feelings Too? Improving Neural Detection of Synthetic Text via E…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16045",
+   "t": "Woodpecker: Hallucination Correction for Multimodal Large Language Models",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Woodpecker: Hallucination Correction for Multimodal Large Language Models. Hallucination is a b…",
+      "…ecker: Hallucination Correction for Multimodal Large Language Models. Hallucination is a big shadow hanging over the rapidly evolving Multimodal Large La…",
+      "…ted text is inconsistent with the image content. In order to mitigate hallucinations, existing studies mainly resort to an instruction-tuning manner that…",
+      "…Woodpecker. Like a woodpecker heals trees, it picks out and corrects hallucinations from the generated text. Concretely, Woodpecker consists of five stag…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16048",
+   "t": "AI Alignment and Social Choice: Fundamental Limitations and Policy Implications",
+   "d": "2023-10-24",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "AI Alignment and Social Choice: Fundamental Limitations and Policy Implications. A…",
+      "…rning with human feedback (RLHF) has emerged as the key framework for AI alignment. RLHF uses feedback from human reinforcers to fine-tune outputs; all…",
+      "…ain private ethical preferences of an individual user i.e., universal AI alignment using RLHF is impossible. We discuss policy implications for the gove…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16135",
+   "t": "Can You Follow Me? Testing Situational Understanding in ChatGPT",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ugh it can access the full dialogue history) and it is susceptible to hallucinated updates -- including updates that artificially inflate accuracies. Ou…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16176",
+   "t": "Correction with Backtracking Reduces Hallucination in Summarization",
+   "d": "2023-10-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Correction with Backtracking Reduces Hallucination in Summarization. Abstractive summarization aims at generating natura…",
+      "…nces, neural text summarization models are known to be susceptible to hallucinating (or more correctly confabulating), that is to produce summaries with…",
+      "…paper, we introduce a simple yet efficient technique, CoBa, to reduce hallucination in abstractive summarization. The approach is based on two steps: hal…",
+      "…ion in abstractive summarization. The approach is based on two steps: hallucination detection and mitigation. We show that the former can be achieved thr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16964",
+   "t": "Critic-Driven Decoding for Mitigating Hallucinations in Data-to-text Generation",
+   "d": "2023-10-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Critic-Driven Decoding for Mitigating Hallucinations in Data-to-text Generation. Hallucination of text ungrounded in the i…",
+      "…en Decoding for Mitigating Hallucinations in Data-to-text Generation. Hallucination of text ungrounded in the input is a well-known problem in neural dat…",
+      "…to an existing model. In this paper, we explore a new way to mitigate hallucinations by combining the probabilistic output of a generator language model (…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.16995",
+   "t": "TOP-Training: Target-Oriented Pretraining for Medical Extractive Question Answering",
+   "d": "2023-10-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ring style, which restricts most autoregressive LLMs due to potential hallucinations. To handle those challenges, we propose TOP-Training, a target-orient…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17119",
+   "t": "FLEEK: Factual Error Detection and Correction with Evidence Retrieved from External Knowledge",
+   "d": "2023-10-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…to attribute their claims to external knowledge and their tendency to hallucinate makes it difficult to rely on their responses. Humans, too, are prone…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17143",
+   "t": "Techniques for supercharging academic writing with generative AI",
+   "d": "2023-10-26",
+   "m": {
+    "projection": {
+     "theme": [
+      "…ng-term reasons for engagement and their underlying mechanisms (e.g., cognitive offloading and imaginative stimulation). It reveals the role of AI throughout th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17407",
+   "t": "Meaning and understanding in large language models",
+   "d": "2023-10-26",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…ve led to the belief that traditional philosophical assumptions about machine understanding of language need to be revised. This article critically evaluates the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17451",
+   "t": "Generating by Understanding: Neural Visual Generation with Logical Symbol Groundings",
+   "d": "2023-10-26",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "Generating by Understanding: Neural Visual Generation with Logical Symbol Groundings. Making neural visual generative models controllable by logical reas…",
+      "…n) approach to build such logic-integrated models. A vector-quantized symbol grounding mechanism and the corresponding disentanglement training method are i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17488",
+   "t": "LightLM: A Lightweight Deep and Narrow Language Model for Generative Recommendation",
+   "d": "2023-10-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rge-scale language models for recommendation. Besides, to address the hallucination problem of generating items as output, we propose the constrained gen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17551",
+   "t": "Unpacking the Ethical Value Alignment in Big Models",
+   "d": "2023-10-26",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Unpacking the Ethical Value Alignment in Big Models. Big models have greatly advanced AI's ability to under…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.17567",
+   "t": "Skill-Mix: a Flexible and Expandable Family of Evaluations for AI models",
+   "d": "2023-10-26",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…PT-4's reasonable performance on $k=5$ is suggestive of going beyond \"stochastic parrot\" behavior (Bender et al., 2021), i.e., it combines skills in ways tha…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18021",
+   "t": "FormalGeo: An Extensible Formalized Framework for Olympiad Geometric Problem Solving",
+   "d": "2023-10-27",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…al bridge between IMO-level plane geometry challenges and readable AI automated reasoning. Within this formal framework, we have been able to seamlessly integr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18038",
+   "t": "On General Language Understanding",
+   "d": "2023-10-27",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…self into essentialist debates on issues of meaning and measurement (\"Do Large Language Models Understand Language, And If So, How Much?\"). This is not by accident: Here, as e…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18235",
+   "t": "Davidsonian Scene Graph: Improving Reliability in Fine-grained Evaluation for Text-to-Image Generation",
+   "d": "2023-10-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…sting QG/A work: (a) QG questions should respect the prompt (avoiding hallucinations, duplications, and omissions) and (b) VQA answers should be consisten…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18244",
+   "t": "A Review of the Evidence for Existential Risk from AI via Misaligned Power-Seeking",
+   "d": "2023-10-27",
+   "m": {
+    "evolution": {
+     "theme": [
+      "A Review of the Evidence for Existential Risk from AI via Misaligned Power-Seeking. Rapid advancements in artificia…",
+      "…regarding the potential for increasingly advanced AI systems to pose existential risks. This paper reviews the evidence for existential risks from AI via m…",
+      "…ystems to pose existential risks. This paper reviews the evidence for existential risks from AI via misalignment, where AI systems develop goals misaligned…",
+      "…nce for power-seeking make it difficult to dismiss the possibility of existential risk from misaligned power-seeking. On the other hand, to date there are n…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…develop goals misaligned with human values, and power-seeking, where misaligned AIs actively seek power. The review examines empirical findings, concept…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18435",
+   "t": "Expanding the Set of Pragmatic Considerations in Conversational AI",
+   "d": "2023-10-27",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…e, but have clear pragmatic deficiencies. We label our complaints as \"Turing Test Triggers\" (TTTs) as they indicate where current conversational AI sys…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18481",
+   "t": "MOSEL: Inference Serving Using Dynamic Modality Selection",
+   "d": "2023-10-27",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ce inputs while maintaining the model quality. We introduce MOSEL, an automated inference serving system for multi-modal ML models that carefully picks input m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18679",
+   "t": "N-Critics: Self-Refinement of Large Language Models with Ensemble of Critics",
+   "d": "2023-10-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e Language Models (LLMs) to mitigate issues such as toxicity and fact hallucination. This method involves refining model outputs through an ensemble of c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.18794",
+   "t": "Sequence-Level Certainty Reduces Hallucination In Knowledge-Grounded Dialogue Generation",
+   "d": "2023-10-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Sequence-Level Certainty Reduces Hallucination In Knowledge-Grounded Dialogue Generation. In this work, we propose s…",
+      "…this work, we propose sequence-level certainty as a common theme over hallucination in Knowledge Grounded Dialogue Generation (KGDG). We explore the corr…",
+      "…ue Generation (KGDG). We explore the correlation between the level of hallucination in model responses and two types of sequence-level certainty: probabi…",
+      "…s of certainty in model responses are correlated with lower levels of hallucination. We further propose Certainty-based Response Ranking (CRR), a decodin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.19123",
+   "t": "Three Dogmas, a Puzzle and its Solution",
+   "d": "2023-10-29",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…s, a Puzzle and its Solution. Modern Logics, as formulated notably by Frege, Russell and Tarski involved basic assumptions about Natural Language…"
+     ]
+    }
+   }
+  }
+ ]
+}

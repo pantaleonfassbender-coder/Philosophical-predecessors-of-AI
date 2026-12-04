@@ -1,0 +1,97 @@
+{
+ "week": "2023-W04",
+ "from": "2023-01-23",
+ "to": "2023-01-29",
+ "fetched": "2026-12-04T14:38:43+00:00",
+ "final": true,
+ "total": 427,
+ "api_total": 427,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2301.09412",
+   "t": "Deep Learning Mental Health Dialogue System",
+   "d": "2023-01-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ualitatively empathetic and engaging manner, occasionally it displays hallucination and long-term incoherence. Overall, we demonstrate that a deep learni…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.10079",
+   "t": "Reformulation Techniques for Automated Planning: A Systematic Review",
+   "d": "2023-01-24",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…dependent planning is the separation between planning logic, i.e. the automated reasoning side, and the knowledge model, that encodes a formal representation o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.11259",
+   "t": "Domain-Agnostic Molecular Generation with Chemical Feedback",
+   "d": "2023-01-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…, our chemical feedback paradigm steers the model away from molecular hallucinations, ensuring alignment between the model's estimated probabilities and r…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.11596",
+   "t": "ThoughtSource: A central hub for large language model reasoning data",
+   "d": "2023-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…x reasoning, their reasoning processes are opaque, they are prone to 'hallucinate' facts, and there are concerns about their underlying biases. Letting…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.11857",
+   "t": "Policy-Value Alignment and Robustness in Search-based Multi-Agent Learning",
+   "d": "2023-01-27",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Policy-Value Alignment and Robustness in Search-based Multi-Agent Learning. Large-scale AI s…",
+      "…hese insights we derive VISA-VIS: a novel method that improves policy-value alignment and value robustness in AlphaZero. Experimentally, we show that our m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.12307",
+   "t": "MQAG: Multiple-choice Question Answering and Generation for Assessing Information Consistency in Summarization",
+   "d": "2023-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…experiments on four summary evaluation datasets: QAG-CNNDM/XSum, XSum-Hallucination, Podcast Assessment, and SummEval. Experiments show that MQAG, using…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.12473",
+   "t": "Large Language Models for Biomedical Knowledge Graph Construction: Information extraction from EMR notes",
+   "d": "2023-01-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…such as the ability to generate structured outputs or the tendency to hallucinate. The results illustrate that in contrast to encoder-only and encoder-…"
+     ]
+    }
+   }
+  }
+ ]
+}

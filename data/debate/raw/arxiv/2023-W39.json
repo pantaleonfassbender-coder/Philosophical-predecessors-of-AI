@@ -1,0 +1,318 @@
+{
+ "week": "2023-W39",
+ "from": "2023-09-25",
+ "to": "2023-10-01",
+ "fetched": "2026-12-04T14:52:08+00:00",
+ "final": true,
+ "total": 692,
+ "api_total": 692,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2309.15129",
+   "t": "Evaluating Cognitive Maps and Planning in Large Language Models with CogEval",
+   "d": "2023-09-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…valuation reveals striking failure modes in planning tasks, including hallucinations of invalid trajectories and getting trapped in loops. These findings…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.14402",
+   "t": "Physics of Language Models: Part 3.2, Knowledge Manipulation",
+   "d": "2023-09-25",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…rn pretrained language models such as GPT-4, thus giving rise to many Turing tests to distinguish Humans from contemporary AIs."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.14525",
+   "t": "Aligning Large Multimodal Models with Factually Augmented RLHF",
+   "d": "2023-09-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…modalities and the misalignment between two modalities can result in \"hallucination\", generating textual outputs that are not grounded by the multimodal…",
+      "…n annotators are asked to compare two responses and pinpoint the more hallucinated one, and the vision-language model is trained to maximize the simulat…",
+      "…w evaluation benchmark MMHAL-BENCH with a special focus on penalizing hallucinations. As the first LMM trained with RLHF, our approach achieves remarkable…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.14805",
+   "t": "Fine-tuning and aligning question answering models for complex information extraction tasks",
+   "d": "2023-09-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…portunities for several business use cases, their current tendency to hallucinate fake content strongly limits their applicability to document analysis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.15025",
+   "t": "Large Language Model Alignment: A Survey",
+   "d": "2023-09-26",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…h the extant capability research in this domain. Adopting the lens of AI alignment, we categorize the prevailing methods and emergent proposals for the…",
+      "…nterests in this realm. We also envision bridging the gap between the AI alignment research community and the researchers engrossed in the capability ex…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.15217",
+   "t": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+   "d": "2023-09-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uage layer between a user and textual databases, reducing the risk of hallucinations. Evaluating RAG architectures is, however, challenging because there…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.15237",
+   "t": "User Experience Design Professionals' Perceptions of Generative Artificial Intelligence",
+   "d": "2023-09-26",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ors of \"enjoyment\" and \"agency\", where humans remain the arbiters of \"AI alignment\". However, skill degradation, job replacement, and creativity exhaust…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.01463",
+   "t": "Creating Trustworthy LLMs: Dealing with Hallucinations in Healthcare AI",
+   "d": "2023-09-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Creating Trustworthy LLMs: Dealing with Hallucinations in Healthcare AI. Large language models have proliferated across mult…",
+      "…ards their adoption because of issues like factuality, coherence, and hallucinations. Give the high stakes nature of healthcare, many researchers have eve…",
+      "…fically we focus on the quantification, validation, and mitigation of hallucinations in the context in healthcare. Lastly, we discuss how the future of LL…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.15806",
+   "t": "Lyra: Orchestrating Dual Correction in Automated Theorem Proving",
+   "d": "2023-09-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…less, their full potential, particularly concerning the mitigation of hallucinations and refinement through prover error messages, remains an area that ha…",
+      "…orrect tools. Tool Correction significantly contributes to mitigating hallucinations, thereby improving the overall accuracy of the proof. In addition, we…",
+      "…problems solved by Lyra. We believe Tool Correction (post-process for hallucination mitigation) and Conjecture Correction (subgoal adjustment from intera…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.15942",
+   "t": "Towards Efficient and Reliable AI Through Neuromorphic Principles",
+   "d": "2023-09-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…inty in their decisions -- for example, large language models tend to hallucinate incorrect outputs with high confidence. This article argues that achi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16166",
+   "t": "CoinRun: Solving Goal Misgeneralisation",
+   "d": "2023-09-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…Goal Misgeneralisation. Goal misgeneralisation is a key challenge in AI alignment -- the task of getting powerful Artificial Intelligences to align the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16240",
+   "t": "Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints",
+   "d": "2023-09-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…erns, such as potential misuse of AI systems, necessitating effective AI alignment. Reinforcement Learning from Human Feedback (RLHF) has emerged as a p…",
+      "…from Human Feedback (RLHF) has emerged as a promising pathway towards AI alignment but brings forth challenges due to its complexity and dependence on a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16283",
+   "t": "Self-supervised Cross-view Representation Reconstruction for Change Captioning",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g to improve the quality of caption. This module reversely models a ``hallucination'' representation with the caption and ``before'' representation. By p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16436",
+   "t": "Neuro Symbolic Reasoning for Planning: Counterexample Guided Inductive Synthesis using Large Language Models and Satisfiability Solving",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…despite their syntactic coherence - a phenomenon often referred to as hallucination. This limitation makes it difficult to use these models to synthesize…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16459",
+   "t": "Augmenting LLMs with Knowledge: A survey on hallucination prevention",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Augmenting LLMs with Knowledge: A survey on hallucination prevention. Large pre-trained language models have demonstrated their…",
+      "…the potential to address prevalent issues in traditional LMs, such as hallucinations, un-grounded responses, and scalability challenges."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16540",
+   "t": "Unsupervised Pretraining for Fact Verification by Language Model Distillation",
+   "d": "2023-09-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…h the source information. In contrast to previous work, which tackled the alignment problem by learning over annotated corpora of claims and their corresponding…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16595",
+   "t": "Can LLMs Effectively Leverage Graph Structural Information through Prompts, and Why?",
+   "d": "2023-09-28",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…cribing the graph structure in natural language, we ask the question: do LLMs understand the graph structure in accordance with the intent of the prompt desig…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16639",
+   "t": "MindShift: Leveraging Large Language Models for Mental-States-Based Problematic Smartphone Use Intervention",
+   "d": "2023-09-28",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…d on users' physical contexts and mental states. We first conducted a Wizard-of-Oz study (N=12) and an interview study (N=10) to summarize the mental st…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16668",
+   "t": "RealFill: Reference-Driven Generation for Authentic Image Completion",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e image content in unknown regions. However, the content these models hallucinate is necessarily inauthentic, since they are unaware of the true scene.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16777",
+   "t": "How many words does ChatGPT know? The answer is ChatWords",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…with impressive results. However, ChatGPT has limitations and suffers hallucinations, for example producing answers that look plausible but they are compl…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.16781",
+   "t": "Hallucination Reduction in Long Input Text Summarization",
+   "d": "2023-09-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Reduction in Long Input Text Summarization. Hallucination in text sum…",
+      "Hallucination Reduction in Long Input Text Summarization. Hallucination in text summarization refers to the phenomenon where the model genera…",
+      "…rates information that is not supported by the input source document. Hallucination poses significant obstacles to the accuracy and reliability of the ge…",
+      "…liability of the generated summaries. In this paper, we aim to reduce hallucinated outputs or hallucinations in summaries of long-form text documents. W…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.00259",
+   "t": "AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models",
+   "d": "2023-09-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "AutoHall: Automated Factuality Hallucination Dataset Generation for Large Language Models. Large language models (…",
+      "…ned broad applications across various domains but still struggle with hallucinations. Currently, hallucinations occur frequently in the generation of fact…",
+      "…ss various domains but still struggle with hallucinations. Currently, hallucinations occur frequently in the generation of factual content and pose a grea…",
+      "…tual content and pose a great challenge to trustworthy LLMs. However, hallucination detection is hindered by the laborious and expensive manual annotatio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.00280",
+   "t": "Corex: Pushing the Boundaries of Complex Reasoning through Multi-Model Collaboration",
+   "d": "2023-09-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hes that enable LLMs to ''think outside the box,'' thereby overcoming hallucinations and providing better solutions. Through extensive experiments across…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.00754",
+   "t": "Analyzing and Mitigating Object Hallucination in Large Vision-Language Models",
+   "d": "2023-10-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Analyzing and Mitigating Object Hallucination in Large Vision-Language Models. Large vision-language models (LVLMs)…",
+      "…rmation with human languages. However, LVLMs still suffer from object hallucination, which is the problem of generating descriptions that include objects…",
+      "…address this issue, we propose a simple yet powerful algorithm, LVLM Hallucination Revisor (LURE), to post-hoc rectify object hallucination in LVLMs by…",
+      "…orithm, LVLM Hallucination Revisor (LURE), to post-hoc rectify object hallucination in LVLMs by reconstructing less hallucinatory descriptions. LURE is g…"
+     ]
+    }
+   }
+  }
+ ]
+}

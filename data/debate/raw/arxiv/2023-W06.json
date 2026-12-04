@@ -1,0 +1,89 @@
+{
+ "week": "2023-W06",
+ "from": "2023-02-06",
+ "to": "2023-02-12",
+ "fetched": "2026-12-04T14:39:20+00:00",
+ "final": true,
+ "total": 478,
+ "api_total": 478,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2302.03338",
+   "t": "Learning Manner of Execution from Partial Corrections",
+   "d": "2023-02-07",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…hat through the the semantics of coherence, our agent can perform the symbol grounding that's necessary for exploiting the teacher's feedback so as to solve…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.04023",
+   "t": "A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity",
+   "d": "2023-02-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ltitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity. This paper proposes a framework for quantitativel…",
+      "…e, better at deductive than inductive reasoning. ChatGPT suffers from hallucination problems like other LLMs and it generates more extrinsic hallucinatio…",
+      "…allucination problems like other LLMs and it generates more extrinsic hallucinations from its parametric memory as it does not have access to an external…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.05406",
+   "t": "Adversarial Transformer Language Models for Contextual Commonsense Inference",
+   "d": "2023-02-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…facts; lack of commonsense knowledge during training; and, possibly, hallucinated or false facts. In this work, we utilize a transformer model for this…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.05454",
+   "t": "Distillation of encoder-decoder transformers for sequence labelling",
+   "d": "2023-02-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…anner. Having this goal in mind, we build on recent work to propose a hallucination-free framework for sequence tagging that is especially suited for dis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.05578",
+   "t": "Characterizing Attribution and Fluency Tradeoffs for Retrieval-Augmented Large Language Models",
+   "d": "2023-02-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s. Despite recent progress, it has been difficult to prevent semantic hallucinations in generative Large Language Models. One common solution to this is a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.05852",
+   "t": "\"Why is this misleading?\": Detecting News Headline Hallucinations with Explanations",
+   "d": "2023-02-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "\"Why is this misleading?\": Detecting News Headline Hallucinations with Explanations. Automatic headline generation enables users to com…",
+      "…With the growing need for news headline generation, we argue that the hallucination issue, namely the generated headlines being not supported by the orig…",
+      "…his feature in web-scale systems Meanwhile, due to the infrequency of hallucination cases and the requirement of careful reading for raters to reach the…",
+      "…ficult to acquire a large dataset for training a model to detect such hallucinations through human curation. In this work, we present a new framework name…"
+     ]
+    }
+   }
+  }
+ ]
+}

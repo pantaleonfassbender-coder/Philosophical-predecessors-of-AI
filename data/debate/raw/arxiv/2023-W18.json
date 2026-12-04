@@ -1,0 +1,97 @@
+{
+ "week": "2023-W18",
+ "from": "2023-05-01",
+ "to": "2023-05-07",
+ "fetched": "2026-12-04T14:43:19+00:00",
+ "final": true,
+ "total": 605,
+ "api_total": 605,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2305.03143",
+   "t": "Towards Invertible Semantic-Preserving Embeddings of Logical Formulae",
+   "d": "2023-05-03",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ngs of Logical Formulae. Logic is the main formal language to perform automated reasoning, and it is further a human-interpretable language, at least for small…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.02626",
+   "t": "\"Oops, Did I Just Say That?\" Testing and Repairing Unethical Suggestions of Large Language Models with Suggest-Critique-Reflect Process",
+   "d": "2023-05-04",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…siderable amount of unethical ones, paving the way for more ethically conscious LLMs."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.02748",
+   "t": "A computational framework for human values",
+   "d": "2023-05-04",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ligence ``provably aligned with human values''. This challenge -- the value alignment problem -- with others including an AI's learning of human values, aggregatin…",
+      "…ligence ``provably aligned with human values''. This challenge -- the value alignment problem -- with others including an AI's learning of human values, ag…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.03461",
+   "t": "Interactive Acquisition of Fine-grained Visual Concepts by Exploiting Semantics of Generic Characterizations in Discourse",
+   "d": "2023-05-05",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…eseen concepts are introduced. In this work, we explore a challenging symbol grounding task--discriminating among object classes that look very similar--wit…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.03660",
+   "t": "Retrieval Augmented Chest X-Ray Report Generation using OpenAI GPT models",
+   "d": "2023-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tion using the relevant radiology text retrieved. This approach keeps hallucinated generations under check and provides capabilities to generate report…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.04118",
+   "t": "Exploring Human-Like Translation Strategy with Large Language Models",
+   "d": "2023-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…translation process, MAPS reduces various translation errors such as hallucination, ambiguity, mistranslation, awkward style, untranslated text, and omi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.04312",
+   "t": "The Human-or-Machine Matter: Turing-Inspired Reflections on an Everyday Issue",
+   "d": "2023-05-07",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…game'' as part of exploring the concept of machine intelligence. The Turing Test has since been the subject of much analysis, debate, refinement and e…"
+     ]
+    }
+   }
+  }
+ ]
+}

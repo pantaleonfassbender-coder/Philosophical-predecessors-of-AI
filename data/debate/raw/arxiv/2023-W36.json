@@ -1,0 +1,178 @@
+{
+ "week": "2023-W36",
+ "from": "2023-09-04",
+ "to": "2023-09-10",
+ "fetched": "2026-12-04T14:51:12+00:00",
+ "final": true,
+ "total": 541,
+ "api_total": 541,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2309.01431",
+   "t": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+   "d": "2023-09-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Augmented Generation (RAG) is a promising approach for mitigating the hallucination of large language models (LLMs). However, existing research lacks rig…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.01717",
+   "t": "Interdisciplinary Fairness in Imbalanced Research Proposal Topic Inference: A Hierarchical Transformer-based Method with Selective Interpolation",
+   "d": "2023-09-04",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…non-interdisciplinary ones, leading to an unjust phenomenon where the automated inference system categorizes interdisciplinary proposals as non-interdisciplina…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.02077",
+   "t": "An Automatic Evaluation Framework for Multi-turn Medical Consultations Capabilities of Large Language Models",
+   "d": "2023-09-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ver, recent studies have revealed that these models often suffer from hallucinations, leading to overly confident but incorrect judgments. This limits the…",
+      "…experiments show that fine-tuning with the training set can alleviate hallucinations and improve LLMs' performance on the proposed benchmark. Extensive ex…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.02654",
+   "t": "Zero-Resource Hallucination Prevention for Large Language Models",
+   "d": "2023-09-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Zero-Resource Hallucination Prevention for Large Language Models. The prevalent use of large lang…",
+      "…models (LLMs) in various domains has drawn attention to the issue of \"hallucination,\" which refers to instances where LLMs generate factually inaccurate…",
+      "…ctually inaccurate or ungrounded information. Existing techniques for hallucination detection in language assistants rely on intricate fuzzy, specific fr…",
+      "…from interpretability issues. Additionally, the methods that identify hallucinations post-generation could not prevent their occurrence and suffer from in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.03118",
+   "t": "Knowledge Solver: Teaching LLMs to Search for Domain Knowledge from Knowledge Graphs",
+   "d": "2023-09-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ck domain-specific knowledge to perform tasks, which would also cause hallucination during inference. In some previous works, additional modules like gra…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.03340",
+   "t": "Parameter Efficient Audio Captioning With Faithful Guidance Using Audio-text Shared Latent Representation",
+   "d": "2023-09-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ents, such models are frequently overparameterized, hence suffer from hallucination and large memory footprint making them challenging to deploy on edge…",
+      "…oning. First, we propose a data augmentation technique for generating hallucinated audio captions and show that similarity based on an audio-text shared…",
+      "…based on an audio-text shared latent space is suitable for detecting hallucination. Then, we propose a parameter efficient inference time faithful decod…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.03613",
+   "t": "Evaluating ChatGPT as a Recommender System: A Rigorous Approach",
+   "d": "2023-09-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…eculiarities of generative models. Often, evaluations do not consider hallucinations, duplications, and out-of-the-closed domain recommendations and solel…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.03883",
+   "t": "DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models",
+   "d": "2023-09-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ir impressive capabilities, large language models (LLMs) are prone to hallucinations, i.e., generating content that deviates from facts seen during pretra…",
+      "…uring pretraining. We propose a simple decoding strategy for reducing hallucinations with pretrained LLMs that does not require conditioning on retrieved…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.04019",
+   "t": "Evaluation of large language models for discovery of gene set function",
+   "d": "2023-09-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…), which independent review indicated were largely verifiable and not hallucinations. The ability to rapidly synthesize common gene functions positions LL…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.04175",
+   "t": "Knowledge-tuning Large Language Models with Structured Medical Knowledge Bases for Reliable Response Generation in Chinese",
+   "d": "2023-09-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…general domains. However, LLMs sometimes generate responses with the hallucination about medical facts due to limited domain knowledge. Such shortcoming…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.06384",
+   "t": "Towards Reliable and Fluent Large Language Models: Incorporating Feedback Learning Loops in QA Systems",
+   "d": "2023-09-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e incorporation of erroneous references (citation), the generation of hallucinated information (correctness), and the inclusion of superfluous or omissi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.04550",
+   "t": "Retrieving Evidence from EHRs with LLMs: Possibilities and Challenges",
+   "d": "2023-09-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rfaces to EHR, but also highlight the outstanding challenge posed by \"hallucinations\". In this setting, however, we show that model confidence in outputs…",
+      "…rrelates with faithful summaries, offering a practical means to limit confabulations."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05030",
+   "t": "Decolonial AI Alignment: Openness, Viśe\\d{s}a-Dharma, and Including Excluded Knowledges",
+   "d": "2023-09-10",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Decolonial AI Alignment: Openness, Viśe\\d{s}a-Dharma, and Including Excluded Knowledges. Prio…",
+      "…LLM alignment practices and technologies. Furthermore, I suggest that AI alignment be decolonialized using three forms of openness: openness of models,…",
+      "…penness to excluded knowledges. This suggested approach to decolonial AI alignment uses ideas from the argumentative moral philosophical tradition of Hi…"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "week": "2025-W02",
+ "from": "2025-01-06",
+ "to": "2025-01-12",
+ "fetched": "2026-12-04T12:50:40+00:00",
+ "final": true,
+ "total": 697,
+ "api_total": 697,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2501.02699",
+   "t": "EAGLE: Enhanced Visual Grounding Minimizes Hallucinations in Instructional Multimodal Models",
+   "d": "2025-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "EAGLE: Enhanced Visual Grounding Minimizes Hallucinations in Instructional Multimodal Models. Large language models and vision…",
+      "…the ground truth in the image data. These failure cases are known as hallucinations. Current methods for mitigating hallucinations generally focus on reg…",
+      "…ure cases are known as hallucinations. Current methods for mitigating hallucinations generally focus on regularizing the language component, improving the…",
+      "…oders to improve visual representation. In this paper, we address the hallucination issue by directly enhancing the capabilities of the visual component.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02702",
+   "t": "QuIM-RAG: Advancing Retrieval-Augmented Generation with Inverted Question Matching for Enhanced QA Performance",
+   "d": "2025-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…itional RAG still encounters challenges like information dilution and hallucinations when handling vast amounts of data. Our approach addresses these chal…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02725",
+   "t": "Advances in Artificial Intelligence: A Review for the Creative Industries",
+   "d": "2025-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…oversight remains essential for creative direction and mitigating AI hallucinations. Finally, we identify emerging challenges including copyright concern…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02964",
+   "t": "Socratic Questioning: Learn to Self-guide Multimodal Reasoning in the Wild",
+   "d": "2025-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…thodologies for greater success remains unexplored. Also, issues like hallucinations and high training cost still need to be addressed. In this work, we d…",
+      "…LMs to focus on visual clues relevant to the target problem, reducing hallucinations and enhancing the model's ability to describe fine-grained image deta…",
+      "…valuation, our proposed SQ method leads to a 31.2% improvement in the hallucination score. Our extensive experiments on various benchmarks demonstrate SQ…",
+      "…ilities in heuristic self-questioning, zero-shot visual reasoning and hallucination mitigation. Our model and code will be publicly available."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02997",
+   "t": "CALM: Curiosity-Driven Auditing for Large Language Models",
+   "d": "2025-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rget LLM responds to with a toxic output or an input that induces the hallucinative response from the target LLM containing politically sensitive individ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.03151",
+   "t": "Large language models for artificial general intelligence (AGI): A survey of foundational principles and approaches",
+   "d": "2025-01-06",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…ralist capabilities. A number of foundational problems -- embodiment, symbol grounding, causality and memory -- are required to be addressed for LLMs to att…",
+      "…s in LLMs. Specifically, we discuss how the principles of embodiment, symbol grounding, causality and memory can be leveraged toward the attainment of artif…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04064",
+   "t": "Examining Popular Arguments Against AI Existential Risk: A Philosophical Analysis",
+   "d": "2025-01-07",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Examining Popular Arguments Against AI Existential Risk: A Philosophical Analysis. Concerns about artificial intelligence (AI…",
+      "…alysis. Concerns about artificial intelligence (AI) and its potential existential risks have garnered significant attention, with figures like Geoffrey Hint…",
+      "…exploring the long-term impacts of superintelligent AI. However, this existential risk narrative faces criticism, particularly in popular media, where schol…",
+      "…rrent issues. Despite extensive media coverage, skepticism toward the existential risk discourse has received limited rigorous treatment in academic literat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.03952",
+   "t": "Localizing AI: Evaluating Open-Weight Language Models for Languages of Baltic States",
+   "d": "2025-01-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…state-of-the-art translation performance, are still prone to lexical hallucinations with errors in at least 1 in 20 words for all open-weight multilingua…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04303",
+   "t": "Graph-Based Multimodal Contrastive Learning for Chart Question Answering",
+   "d": "2025-01-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…al large language models (MLLMs) in zero-s ot scenarios by mitigating hallucinations. Extensive evaluations on benchmarks including ChartQA, OpenCQA, and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04568",
+   "t": "Feedback-Driven Vision-Language Alignment with Minimal Human Supervision",
+   "d": "2025-01-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reas: captioning, referring, visual question answering, multitasking, hallucination control, and object recall. Results demonstrate significant improveme…",
+      "…asks, up to 12 % increase in object recall, and significantly reduced hallucinations, while maintaining question-answering capabilities. Using SVP, a smal…",
+      "…ning question-answering capabilities. Using SVP, a small VLM achieves hallucination reductions similar to a model five times larger, while a VLM with ini…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04614",
+   "t": "XGeM: A Multi-Prompt Foundation Model for Multimodal Medical Data Generation",
+   "d": "2025-01-08",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…ray and radiological report generation. Secondly, we perform a Visual Turing Test with expert radiologists to assess the realism and clinical relevance…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04635",
+   "t": "Knowledge Retrieval Based on Generative AI",
+   "d": "2025-01-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…r, the system retrieves and reorders highly relevant results, reduces hallucinations, and dynamically accesses authorized or public knowledge sources. (2)…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04652",
+   "t": "Multi-task retriever fine-tuning for domain-specific and efficient RAG",
+   "d": "2025-01-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…dels (LLMs), as it can address typical limitations such as generating hallucinated or outdated information. However, when building real-world RAG applic…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.04899",
+   "t": "SUGAR: Leveraging Contextual Confidence for Smarter Retrieval",
+   "d": "2025-01-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…external knowledge has served as an approach to mitigate the issue of hallucinations to a certain extent. However, uniformly retrieving supporting context…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.05058",
+   "t": "Simultaneous emulation and downscaling with physically-consistent deep learning-based regional ocean emulators",
+   "d": "2025-01-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tal biases in deep learning-based frameworks, such as instability and hallucinations. In this paper, we develop a deep learning-based framework to autoreg…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.05360",
+   "t": "On Corrigibility and Alignment in Multi Agent Games",
+   "d": "2025-01-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "On Corrigibility and Alignment in Multi Agent Games. Corrigibility of autonomous agent…",
+      "On Corrigibility and Alignment in Multi Agent Games. Corrigibility of autonomous agents is an under explored part of system design, with…",
+      "…d that uncertainty over the human preferences acts to keep the agents corrigible, even in the face of human irrationality. We present a general framew…",
+      "…of human irrationality. We present a general framework for modelling corrigibility in a multi-agent setting as a 2 player game in which the agents alway…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00016",
+   "t": "Large Language Models for Education: ChemTAsk -- An Open-Source Paradigm for Automated Q&A in the Graduate Classroom",
+   "d": "2025-01-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…level education, but are limited by their training data and potential confabulations. We developed ChemTAsk, an open-source pipeline that combines LLMs wi…",
+      "…put prompt and excelled in self-assessment to safeguard for potential confabulations. Taken together, ChemTAsk demonstrates the potential of integrating L…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.05948",
+   "t": "Universal-2-TF: Robust All-Neural Text Formatting for ASR",
+   "d": "2025-01-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…seq2seq) model. This design minimizes computational costs and reduces hallucinations while ensuring flexibility and robustness across diverse linguistic e…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.05981",
+   "t": "Hermit Kingdom Through the Lens of Multiple Perspectives: A Case Study of LLM Hallucination on North Korea",
+   "d": "2025-01-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ingdom Through the Lens of Multiple Perspectives: A Case Study of LLM Hallucination on North Korea. Hallucination in large language models (LLMs) remains…",
+      "…tiple Perspectives: A Case Study of LLM Hallucination on North Korea. Hallucination in large language models (LLMs) remains a significant challenge for t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.06465",
+   "t": "MedCT: A Clinical Terminology Graph for Generative AI Applications in Healthcare",
+   "d": "2025-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…MedCT knowledge graph provides a principled mechanism to minimize the hallucination problem of large language models (LLMs), therefore achieving signific…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.06468",
+   "t": "First Token Probability Guided RAG for Telecom Question Answering",
+   "d": "2025-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…unications, particularly in terms of retrieval quality and mitigating hallucinations. To tackle these challenges, we propose a novel first token probabili…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.06521",
+   "t": "Fine-tuning Large Language Models for Improving Factuality in Legal Question Answering",
+   "d": "2025-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Language Models for Improving Factuality in Legal Question Answering. Hallucination, or the generation of incorrect or fabricated information, remains a…",
+      "…mains such as legal question answering (QA). In order to mitigate the hallucination rate in legal QA, we first introduce a benchmark called LegalHalBench…",
+      "…lled LegalHalBench and three automatic metrics to evaluate the common hallucinations when LLMs answer legal questions. We then propose a hallucination mit…",
+      "…on hallucinations when LLMs answer legal questions. We then propose a hallucination mitigation method that integrates behavior cloning and a novel Hard S…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.06642",
+   "t": "Common Sense Is All You Need",
+   "d": "2025-01-11",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…on and Reasoning Corpus (ARC), and conversational benchmarks like the Turing Test, often lack the ability to adapt to new situations without extensive…",
+      "…requirements. While scaling AI models and passing benchmarks like the Turing Test have brought significant advancements in applications that do not req…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.06948",
+   "t": "The Einstein Test: Towards a Practical Test of a Machine's Ability to Exhibit Superintelligence",
+   "d": "2025-01-12",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…tein Test: Towards a Practical Test of a Machine's Ability to Exhibit Superintelligence. Creative and disruptive insights (CDIs), such as the development of…",
+      "…to create CDIs should be regarded as a significant feature of machine superintelligence (SI).To this end, we propose a practical test to evaluate whether an…"
+     ]
+    }
+   }
+  }
+ ]
+}

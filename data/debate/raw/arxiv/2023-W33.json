@@ -1,0 +1,121 @@
+{
+ "week": "2023-W33",
+ "from": "2023-08-14",
+ "to": "2023-08-20",
+ "fetched": "2026-12-04T14:50:20+00:00",
+ "final": true,
+ "total": 545,
+ "api_total": 545,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2308.07791",
+   "t": "Informed Named Entity Recognition Decoding for Generative Language Models",
+   "d": "2023-08-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ed text generation, improving performance and eliminating any risk of hallucinations. We coarse-tune our model on a merged named entity corpus to strength…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.08708",
+   "t": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+   "d": "2023-08-17",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…for, and exemplifies, a rigorous and empirically grounded approach to AI consciousness: assessing existing AI systems in detail, in light of our best-suppor…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.08998",
+   "t": "Reinforced Self-Training (ReST) for Language Modeling",
+   "d": "2023-08-17",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…igning them with human preferences. We propose a simple algorithm for aligning LLMs with human preferences inspired by growing batch reinforcement learning (RL), which we call…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.09729",
+   "t": "MindMap: Knowledge Graph Prompting Sparks Graph of Thoughts in Large Language Models",
+   "d": "2023-08-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tations such as difficulty in incorporating new knowledge, generating hallucinations, and explaining their reasoning process. To address these challenges,…",
+      "…show significant improvements over baselines. We also introduce a new hallucination evaluation benchmark and analyze the effects of different components…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.09175",
+   "t": "Diversifying AI: Towards Creative Chess with AlphaZero",
+   "d": "2023-08-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s. However, AI systems, like humans, make mistakes, have blind spots, hallucinate, and struggle to generalize to new situations. This work explores whe…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.09568",
+   "t": "PUMGPT: A Large Vision-Language Model for Product Understanding",
+   "d": "2023-08-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…AliExpress, filtering out non-inferable attributes using a universal hallucination detection framework, resulting in 663k high-quality data samples. Pum…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.13539",
+   "t": "Redefining Computer Science Education: Code-Centric to Natural Language Programming with AI-Based No-Code Platforms",
+   "d": "2023-08-19",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…en a dialogue where humans meticulously crafted communication to suit machine understanding, shaping the trajectory of computer science education. However, the a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.10168",
+   "t": "Head-to-Tail: How Knowledgeable are Large Language Models (LLMs)? A.K.A. Will LLMs Replace Knowledge Graphs?",
+   "d": "2023-08-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…LMs), there have been interleaved discussions regarding how to reduce hallucinations from LLM responses, how to increase the factuality of LLMs, and wheth…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.10173",
+   "t": "FoodGPT: A Large Language Model in Food Testing Domain with Incremental Pre-training and Knowledge Graph Prompt",
+   "d": "2023-08-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ments in incremental pre-training. To overcome the problem of machine hallucination, we constructe a knowledge graph to serve as an external knowledge ba…"
+     ]
+    }
+   }
+  }
+ ]
+}

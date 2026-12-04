@@ -1,0 +1,279 @@
+{
+ "week": "2023-W37",
+ "from": "2023-09-11",
+ "to": "2023-09-17",
+ "fetched": "2026-12-04T14:51:28+00:00",
+ "final": true,
+ "total": 602,
+ "api_total": 602,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2309.05217",
+   "t": "Quantifying and Attributing the Hallucination of Large Language Models via Association Analysis",
+   "d": "2023-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Quantifying and Attributing the Hallucination of Large Language Models via Association Analysis. Although demonstra…",
+      "…various NLP tasks, large language models (LLMs) still suffer from the hallucination problem, which threatens the reliability of LLMs. To measure the leve…",
+      "…lem, which threatens the reliability of LLMs. To measure the level of hallucination of LLMs, previous works first categorize the hallucination according…",
+      "…e level of hallucination of LLMs, previous works first categorize the hallucination according to the phenomenon similarity, then quantify the proportion…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05272",
+   "t": "Minuteman: Machine and Human Joining Forces in Meeting Summarization",
+   "d": "2023-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…en transcribing named entities while the summarization models tend to hallucinate and misinterpret the transcript. We propose a novel tool -- Minuteman…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05447",
+   "t": "DoG-Instruct: Towards Premium Instruction-Tuning Data via Text-Grounded Instruction Wrapping",
+   "d": "2023-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…llect the pairs suffer from either unaffordable labor costs or severe hallucinations in the self-generation of LLM. To tackle these challenges, this paper…",
+      "…t only exploits the advantages of human-written documents in reducing hallucinations but also utilizes an LLM to wrap the expression of documents, which e…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05463",
+   "t": "Textbooks Are All You Need II: phi-1.5 technical report",
+   "d": "2023-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…or perform some rudimentary in-context learning -- and bad, including hallucinations and the potential for toxic and biased generations -- encouragingly t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05833",
+   "t": "PACE-LM: Prompting and Augmentation for Calibrated Confidence Estimation with GPT-4 in Cloud Incident Root Cause Analysis",
+   "d": "2023-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nsic difficulty of the task, a propensity for LLM-based approaches to hallucinate, and difficulties in distinguishing these well-disguised hallucinatio…",
+      "…hallucinate, and difficulties in distinguishing these well-disguised hallucinations. To address this challenge, we propose to perform confidence estimati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.05922",
+   "t": "A Survey of Hallucination in Large Foundation Models",
+   "d": "2023-09-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "A Survey of Hallucination in Large Foundation Models. Hallucination in a foundation model (FM)…",
+      "A Survey of Hallucination in Large Foundation Models. Hallucination in a foundation model (FM) refers to the generation of content that s…",
+      "…nt efforts that aim to identify, elucidate, and tackle the problem of hallucination, with a particular focus on ``Large'' Foundation Models (LFMs). The p…",
+      "…rge'' Foundation Models (LFMs). The paper classifies various types of hallucination phenomena that are specific to LFMs and establishes evaluation criter…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.06365",
+   "t": "Cited Text Spans for Citation Text Generation",
+   "d": "2023-09-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nd its outputs to the content of the cited paper to avoid non-factual hallucinations. Due to the length of scientific documents, existing abstractive appr…",
+      "…for citation generation and that models trained in this way learn to hallucinate. We propose to condition instead on the cited text span (CTS) as an a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.06794",
+   "t": "Cognitive Mirage: A Review of Hallucinations in Large Language Models",
+   "d": "2023-09-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Cognitive Mirage: A Review of Hallucinations in Large Language Models. As large language models continue to develo…",
+      "…generation systems are susceptible to a worrisome phenomenon known as hallucination. In this study, we summarize recent compelling insights into hallucin…",
+      "…cination. In this study, we summarize recent compelling insights into hallucinations in LLMs. We present a novel taxonomy of hallucinations from various t…",
+      "…insights into hallucinations in LLMs. We present a novel taxonomy of hallucinations from various text generation tasks, thus provide theoretical insights…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.07098",
+   "t": "Mitigating Hallucinations and Off-target Machine Translation with Source-Contrastive and Language-Contrastive Decoding",
+   "d": "2023-09-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Mitigating Hallucinations and Off-target Machine Translation with Source-Contrastive and Langua…",
+      "…ranslation with Source-Contrastive and Language-Contrastive Decoding. Hallucinations and off-target translation remain unsolved problems in MT, especially…",
+      "…models M2M-100 (418M) and SMaLL-100 show that these methods suppress hallucinations and off-target translations, reducing the number of translations with…",
+      "…by 67-83% on average, and the number of translations with oscillatory hallucinations by 75-92% on average, across 57 tested translation directions. In a p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.07510",
+   "t": "Learning Environment-Aware Affordance for 3D Articulated Object Manipulation under Occlusions",
+   "d": "2023-09-14",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…roaches, learning environment-aware affordance faces the challenge of combinatorial explosion due to the complexity of various occlusions, characterized by their q…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.07915",
+   "t": "MMICL: Empowering Vision-language Model with Multi-Modal In-Context Learning",
+   "d": "2023-09-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…es language bias in VLMs, a common issue for VLMs that often leads to hallucination when faced with extensive textual context. Our code, dataset, dataset…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.07974",
+   "t": "A Data Source for Reasoning Embodied Agents",
+   "d": "2023-09-14",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…further pursue these advances, we introduce a new data generator for machine reasoning that integrates with an embodied agent. The generated data consists o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08047",
+   "t": "Bias in News Summarization: Measures, Pitfalls and Corpora",
+   "d": "2023-09-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…document summarization to be largely unaffected by gender bias, while hallucinations exhibit evidence of bias. To demonstrate the generality of our approa…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08345",
+   "t": "Data Distribution Bottlenecks in Grounding Language Models to Knowledge Bases",
+   "d": "2023-09-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ea, affecting applications such as semantic parsing and indulging in \"hallucinated\" information. This paper is an experimental investigation aimed at un…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08380",
+   "t": "Unleashing Potential of Evidence in Knowledge-Intensive Dialogue Generation",
+   "d": "2023-09-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ant content often adversely impacts reply quality and easily leads to hallucinated responses. Prior work on evidence retrieval and integration in dialog…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08594",
+   "t": "\"Merge Conflicts!\" Exploring the Impacts of External Distractors to Parametric Knowledge Graphs",
+   "d": "2023-09-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…racted by unrelated information. These findings highlight the risk of hallucination when integrating external knowledge, even indirectly, during interact…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08913",
+   "t": "A Statistical Turing Test for Generative Models",
+   "d": "2023-09-16",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "A Statistical Turing Test for Generative Models. The emergence of human-like abilities of AI sy…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08963",
+   "t": "Struc-Bench: Are Large Language Models Really Good at Generating Complex Structured Data?",
+   "d": "2023-09-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ns -- coverage, formatting, reasoning, comprehension, pragmatics, and hallucination -- highlight areas for future enhancements and suggest forthcoming re…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.09150",
+   "t": "Can Large Language Models Understand Real-World Complex Instructions?",
+   "d": "2023-09-17",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Can Large Language Models Understand Real-World Complex Instructions?. Large language models (LLMs) can un…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.09400",
+   "t": "CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",
+   "d": "2023-09-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…raining data has thus hampered research on attributing and addressing hallucination and bias issues in LLMs, hindering replication efforts and further ad…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.09401",
+   "t": "ChatGPT Hallucinates when Attributing Answers",
+   "d": "2023-09-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "ChatGPT Hallucinates when Attributing Answers. Can ChatGPT provide evidence to support its…"
+     ]
+    }
+   }
+  }
+ ]
+}

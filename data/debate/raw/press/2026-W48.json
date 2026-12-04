@@ -1,0 +1,246 @@
+{
+ "week": "2026-W48",
+ "items": {
+  "148a75b422c2ea8b": {
+   "s": "ars",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "e97fae54855e27b5": {
+   "s": "ars",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "30d256445c7cbe36": {
+   "s": "ars",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "11c9e9b6eedcb890": {
+   "s": "ars",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "34b536284971b1a8": {
+   "s": "ars",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "2f75382e1552daaa": {
+   "s": "ars",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "21c67f84759f6dc5": {
+   "s": "ars",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "afbf4ed7c77ae2c8": {
+   "s": "ars",
+   "d": "2026-11-23",
+   "ai": true
+  },
+  "e09aa9a8dd804800": {
+   "s": "ars",
+   "d": "2026-11-23",
+   "ai": true
+  },
+  "70a4447641e06e31": {
+   "s": "ars",
+   "d": "2026-11-23",
+   "ai": true
+  },
+  "568961b1378b56d0": {
+   "s": "conversation",
+   "d": "2026-11-29",
+   "ai": true
+  },
+  "d393b8c9c973359c": {
+   "s": "conversation",
+   "d": "2026-11-26",
+   "ai": true
+  },
+  "47b4cf1a79577df9": {
+   "s": "conversation",
+   "d": "2026-11-26",
+   "ai": true
+  },
+  "a3894a1164fefbce": {
+   "s": "conversation",
+   "d": "2026-11-26",
+   "ai": true
+  },
+  "80d81796f4ff56f3": {
+   "s": "conversation",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "771a87981cab784b": {
+   "s": "conversation",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "9ffec8e4fb9cee64": {
+   "s": "conversation",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "b3129fc6ac125de6": {
+   "s": "faz",
+   "d": "2026-11-29",
+   "ai": false
+  },
+  "fb5ef713c6bcb1eb": {
+   "s": "faz",
+   "d": "2026-11-28",
+   "ai": true
+  },
+  "c96a943722734763": {
+   "s": "spiegel",
+   "d": "2026-11-29",
+   "ai": false
+  },
+  "14c370f40c956f1b": {
+   "s": "spiegel",
+   "d": "2026-11-28",
+   "ai": false
+  },
+  "6ff8003d5fc93f6d": {
+   "s": "spiegel",
+   "d": "2026-11-27",
+   "ai": true
+  },
+  "c91b388ec6a6af7f": {
+   "s": "spiegel",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "f587a86a9c9edd98": {
+   "s": "spiegel",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "da180f8f192c3bb0": {
+   "s": "spiegel",
+   "d": "2026-11-26",
+   "ai": true
+  },
+  "38108a97cf919d25": {
+   "s": "spiegel",
+   "d": "2026-11-26",
+   "ai": false
+  },
+  "d80bdfce21977390": {
+   "s": "spiegel",
+   "d": "2026-11-25",
+   "ai": false
+  },
+  "c672698b99a7aa01": {
+   "s": "spiegel",
+   "d": "2026-11-25",
+   "ai": false
+  },
+  "699d98b65103df38": {
+   "s": "spiegel",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "f80fe6d8d87bc7ec": {
+   "s": "spiegel",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "bc6f449880df6049": {
+   "s": "sz",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "2137259fe73739cd": {
+   "s": "sz",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "94969ff18ec01082": {
+   "s": "sz",
+   "d": "2026-11-26",
+   "ai": false
+  },
+  "3745fbf8a6435293": {
+   "s": "sz",
+   "d": "2026-11-25",
+   "ai": true
+  },
+  "0d120b0cacbdbd52": {
+   "s": "sz",
+   "d": "2026-11-25",
+   "ai": false
+  },
+  "c1446091103921e7": {
+   "s": "sz",
+   "d": "2026-11-24",
+   "ai": true
+  },
+  "779453794a609781": {
+   "s": "sz",
+   "d": "2026-11-23",
+   "ai": false
+  },
+  "a80be3d396c38f2c": {
+   "s": "netzpolitik",
+   "d": "2026-11-29",
+   "ai": false
+  },
+  "a699d16c818d0210": {
+   "s": "netzpolitik",
+   "d": "2026-11-28",
+   "ai": false
+  },
+  "29b89b5d14f2826c": {
+   "s": "netzpolitik",
+   "d": "2026-11-28",
+   "ai": true
+  },
+  "f577b0c63025f77b": {
+   "s": "netzpolitik",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "8eafac15878628c8": {
+   "s": "netzpolitik",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "7366179e0a7d1ec0": {
+   "s": "netzpolitik",
+   "d": "2026-11-27",
+   "ai": false
+  },
+  "c180fddae0a15765": {
+   "s": "netzpolitik",
+   "d": "2026-11-26",
+   "ai": true
+  },
+  "ee00c2a5369b1001": {
+   "s": "netzpolitik",
+   "d": "2026-11-26",
+   "ai": false
+  }
+ },
+ "hits": {
+  "a3894a1164fefbce": {
+   "s": "conversation",
+   "d": "2026-11-26",
+   "t": "Using AI to hunt for Black Friday bargains? That ‘great deal’ might not exist",
+   "u": "https://theconversation.com/using-ai-to-hunt-for-black-friday-bargains-that-great-deal-might-not-exist-297299",
+   "l": "en",
+   "m": {
+    "coherence": {
+     "theme": [
+      "hallucinate"
+     ]
+    }
+   }
+  }
+ }
+}

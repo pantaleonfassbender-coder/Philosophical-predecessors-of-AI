@@ -1,0 +1,111 @@
+{
+ "week": "2023-W24",
+ "from": "2023-06-12",
+ "to": "2023-06-18",
+ "fetched": "2026-12-04T14:47:28+00:00",
+ "final": true,
+ "total": 654,
+ "api_total": 654,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2306.07500",
+   "t": "Adding guardrails to advanced chatbots",
+   "d": "2023-06-13",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…questions to creating music and art. There are already concerns that humans may be replaced by chatbots for a variety of jobs. Because of the wide spectrum of da…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.07799",
+   "t": "ChatGPT vs Human-authored Text: Insights into Controllable Text Summarization and Sentence Style Transfer",
+   "d": "2023-06-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ver, we observe that ChatGPT sometimes incorporates factual errors or hallucinations when adapting the text to suit a specific style."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.07934",
+   "t": "BoardgameQA: A Dataset for Natural Language Reasoning with Contradictory Information",
+   "d": "2023-06-13",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ataset for Natural Language Reasoning with Contradictory Information. Automated reasoning with unstructured natural text is a key requirement for many potentia…",
+      "…acities even without any finetuning. However, existing evaluation for automated reasoning assumes access to a consistent and coherent set of information over w…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.09265",
+   "t": "LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models",
+   "d": "2023-06-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ed LVLM with moderate instruction-following data may result in object hallucination issues (i.e., generate objects that are inconsistent with target imag…",
+      "…-turn reasoning evaluation framework can mitigate the issue of object hallucination, shedding light on developing an effective pipeline for LVLM evaluati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.09525",
+   "t": "Explaining Legal Concepts with Augmented Large Language Models (GPT-4)",
+   "d": "2023-06-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tion leads to improved quality, and appears to eliminate the issue of hallucination, where models invent incorrect statements. These findings open the do…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.09719",
+   "t": "Pushing the Limits of ChatGPT on NLP Tasks",
+   "d": "2023-06-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…f ChatGPT and NLP tasks; (3) intrinsic pitfalls of LLMs models, e.g., hallucination, overly focus on certain keywords, etc. In this work, we propose a co…",
+      "…pecific complexity; (5) the self-verification strategy to address the hallucination issue of LLMs; (6) the paraphrase strategy to improve the robustness…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.09841",
+   "t": "Are Large Language Models Really Good Logical Reasoners? A Comprehensive Evaluation and Beyond",
+   "d": "2023-06-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rous}, \\emph{Self-aware}, \\emph{Active}, \\emph{Oriented} and \\emph{No hallucination}). It reflects the pros and cons of LLMs and gives guiding directions…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.10193",
+   "t": "Conformal Language Modeling",
+   "d": "2023-06-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…sentences -- that are each independently correct (e.g., that are not \"hallucinations\"), again with statistical guarantees. We demonstrate the promise of o…"
+     ]
+    }
+   }
+  }
+ ]
+}

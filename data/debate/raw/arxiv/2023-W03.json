@@ -1,0 +1,66 @@
+{
+ "week": "2023-W03",
+ "from": "2023-01-16",
+ "to": "2023-01-22",
+ "fetched": "2026-12-04T14:38:29+00:00",
+ "final": true,
+ "total": 303,
+ "api_total": 303,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2301.06400",
+   "t": "Opening up Minds with Argumentative Dialogues",
+   "d": "2023-01-16",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…exit and COVID-19 vaccination. The dialogues were collected using the Wizard of Oz approach, where wizards leverage a knowledge-base of arguments to con…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.06421",
+   "t": "AI Alignment Dialogues: An Interactive Approach to AI Alignment in Support Agents",
+   "d": "2023-01-16",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "AI Alignment Dialogues: An Interactive Approach to AI Alignment in Support Agents.…",
+      "AI Alignment Dialogues: An Interactive Approach to AI Alignment in Support Agents. AI alignment is about ensuring AI systems only pur…",
+      "…Dialogues: An Interactive Approach to AI Alignment in Support Agents. AI alignment is about ensuring AI systems only pursue goals and activities that ar…",
+      "…vities that are beneficial to humans. Most of the current approach to AI alignment is to learn what humans value from their behavioural data. This paper…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.07779",
+   "t": "Understanding and Detecting Hallucinations in Neural Machine Translation via Model Introspection",
+   "d": "2023-01-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Understanding and Detecting Hallucinations in Neural Machine Translation via Model Introspection. Neural sequenc…",
+      "…Model Introspection. Neural sequence generation models are known to \"hallucinate\", by producing outputs that are unrelated to the source text. These h…",
+      "…e\", by producing outputs that are unrelated to the source text. These hallucinations are potentially harmful, yet it remains unclear in what conditions th…",
+      "…ir impact. In this work, we first identify internal model symptoms of hallucinations by analyzing the relative token contributions to the generation in co…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.08745",
+   "t": "Is ChatGPT A Good Translator? Yes With GPT-4 As The Engine",
+   "d": "2023-01-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…and ChatGPT suggests that ChatGPT with GPT-3.5 tends to generate more hallucinations and mis-translation errors while that with GPT-4 makes the least erro…"
+     ]
+    }
+   }
+  }
+ ]
+}

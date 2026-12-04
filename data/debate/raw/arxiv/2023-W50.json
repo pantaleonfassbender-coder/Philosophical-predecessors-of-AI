@@ -1,0 +1,256 @@
+{
+ "week": "2023-W50",
+ "from": "2023-12-11",
+ "to": "2023-12-17",
+ "fetched": "2026-12-04T14:58:29+00:00",
+ "final": true,
+ "total": 790,
+ "api_total": 790,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2312.06149",
+   "t": "Unlocking Anticipatory Text Generation: A Constrained Approach for Large Language Models Decoding",
+   "d": "2023-12-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n-sized models. Additionally, undesired behaviors such as toxicity or hallucinations can manifest. While much larger models (e.g., ChatGPT) may demonstrat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.06185",
+   "t": "KnowGPT: Knowledge Graph based Prompting for Large Language Models",
+   "d": "2023-12-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Nonetheless, LLMs are often criticized for their tendency to produce hallucinations, wherein the models fabricate incorrect statements on tasks beyond th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07592",
+   "t": "Evaluating ChatGPT as a Question Answering System: A Comprehensive Analysis and Comparison with Existing Models",
+   "d": "2023-12-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…thout a surrounding passage. Multiple experiments, exploring response hallucination and considering question complexity, were conducted on ChatGPT. Evalu…",
+      "…w\" and \"why\" question types. The evaluation highlights occurrences of hallucinations, where ChatGPT provides responses to questions without available answ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.06731",
+   "t": "Genixer: Empowering Multimodal Large Language Models as a Powerful Data Generator",
+   "d": "2023-12-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…formance across various multimodal benchmarks and help mitigate model hallucinations. The data, code, and models can be found at https://github.com/zhaohe…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.06490",
+   "t": "Automated Planning Techniques for Elementary Proofs in Abstract Algebra",
+   "d": "2023-12-11",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…automated planning to automated theorem proving, which is a branch of automated reasoning concerned with the development of algorithms and computer programs to…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.06643",
+   "t": "Gaze Detection and Analysis for Initiating Joint Activity in Industrial Human-Robot Collaboration",
+   "d": "2023-12-11",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…nspired by the literature on human-human interactions, we conducted a wizard-of-oz study to examine whether a gaze towards the cobot can serve as a trig…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07049",
+   "t": "Improving Factual Error Correction by Learning to Inject Factual Errors",
+   "d": "2023-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ul to the provided evidence. This task is crucial for alleviating the hallucination problem encountered by large language models. Given the lack of paire…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07069",
+   "t": "Context Matters: Data-Efficient Augmentation of Large Language Models for Scientific Applications",
+   "d": "2023-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Language Models (LLMs) like GPT-4, particularly their propensity for hallucinations, logic mistakes, and incorrect conclusions when tasked with answering…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07368",
+   "t": "Sequential Planning in Large Partially Observable Environments guided by LLMs",
+   "d": "2023-12-12",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…large state space and action space quickly becomes intractable due to combinatorial explosion of the search space. Heuristic methods, like monte-carlo tree search,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07399",
+   "t": "Large Language Models are Clinical Reasoners: Reasoning-Aware Diagnosis Framework with Prompt-Generated Rationales",
+   "d": "2023-12-12",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…Reasoning-Aware Diagnosis Framework with Prompt-Generated Rationales. Machine reasoning has made great progress in recent years owing to large language model…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07848",
+   "t": "Finetuning an LLM on Contextual Knowledge of Classics for Q&A",
+   "d": "2023-12-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ceeded expectations for a 355M parameter model, though its occasional hallucinations (especially when set with a high temperature), particularly in its as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.11522",
+   "t": "Assessing SATNet's Ability to Solve the Symbol Grounding Problem",
+   "d": "2023-12-13",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "Assessing SATNet's Ability to Solve the Symbol Grounding Problem. SATNet is an award-winning MAXSAT solver that can be used to…",
+      "…to learn to assign symbols to perceptual phenomena, also known as the symbol grounding problem, which has long been thought to be a prerequisite for intelli…",
+      "…reasoning. We propose an MNIST based test as an easy instance of the symbol grounding problem that can serve as a sanity check for differentiable symbolic…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.08039",
+   "t": "Safeguarding the safeguards: How best to promote AI alignment in the public interest",
+   "d": "2023-12-13",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Safeguarding the safeguards: How best to promote AI alignment in the public interest. AI alignment work is important from both a co…",
+      "…safeguards: How best to promote AI alignment in the public interest. AI alignment work is important from both a commercial and a safety lens. With this…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.09075",
+   "t": "Towards Verifiable Text Generation with Evolving Memory and Self-Reflection",
+   "d": "2023-12-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…suffer from producing factually incorrect information, also known as hallucination. A promising solution to this issue is verifiable text generation, wh…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.09699",
+   "t": "Social, Legal, Ethical, Empathetic, and Cultural Rules: Compilation and Reasoning (Extended Version)",
+   "d": "2023-12-15",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…slate these rules systematically into a formal language that supports automated reasoning. In this study, we first conduct a linguistic analysis of the SLEEC r…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.09801",
+   "t": "ProCoT: Stimulating Critical Thinking and Writing of Students through Engagement with Large Language Models (LLMs)",
+   "d": "2023-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…any have resorted to banning their use. These LLMs are also known for hallucinations. We conduct studies with ProCoT in two different courses with 65 stud…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.10007",
+   "t": "Faithful Persona-based Conversational Dataset Generation with Large Language Models",
+   "d": "2023-12-15",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…the losing rate of Synthetic-Persona-Chat against Persona-Chat during Turing test decreases from 17.2% to 8.8% over three iterations."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.11539",
+   "t": "KGLens: Towards Efficient and Effective Knowledge Probing of Large Language Models with Knowledge Graphs",
+   "d": "2023-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uage Models with Knowledge Graphs. Large Language Models (LLMs) might hallucinate facts, while curated Knowledge Graph (KGs) are typically factually re…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.10417",
+   "t": "M^2ConceptBase: A Fine-Grained Aligned Concept-Centric Multimodal Knowledge Base",
+   "d": "2023-12-16",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…detailed textual descriptions. We propose a context-aware multimodal symbol grounding approach to align concept-image and concept-description pairs using c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.10665",
+   "t": "Silkie: Preference Distillation for Large Visual Language Models",
+   "d": "2023-12-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ognition capabilities, respectively. Silkie also demonstrates reduced hallucination by setting a new state-of-the-art score of 3.02 on the MMHal-Bench be…"
+     ]
+    }
+   }
+  }
+ ]
+}

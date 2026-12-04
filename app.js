@@ -1892,10 +1892,12 @@ async function viewDebate() {
       need never have heard of Ibn Khaldūn. Phrase patterns favour English and the vocabulary of the
       moment; arguments made in other words are missed. arXiv volume has grown fast, so the curves are
       rates per 1,000 texts, not totals. The press panel is small and its feeds differ in size.</p>
-      <p><strong>Checked by hand.</strong> Before publication a stratified sample of hits was read and
-      judged; the result, pattern by pattern, is in
-      <a href="data/debate/check.json" target="_blank" rel="noopener">check.json</a>, and patterns that
-      failed were narrowed or dropped. Code: <span class="mono">tools/debate/</span> in the
+      <p><strong>Checked by hand.</strong> Before publication stratified samples of hits were read and
+      judged in three rounds (81 of 98, 221 of 267, then 29 of 33 matches correct); after each round the
+      patterns that failed were narrowed or dropped, and the changed ones checked again. Phrase patterns
+      held up well; names did not, because figures lend their names to software, GPUs and models
+      (GPT-3's Babbage and Ada, NVIDIA's Ada Lovelace). Every judgment is in
+      <a href="data/debate/check.json" target="_blank" rel="noopener">check.json</a>. Code: <span class="mono">tools/debate/</span> in the
       <a href="https://github.com/pantaleonfassbender-coder/Philosophical-predecessors-of-AI" target="_blank" rel="noopener">repository</a>.
       Last run: ${esc((S.generated || "").replace("T", " ").slice(0, 16))} UTC.</p>`;
   }

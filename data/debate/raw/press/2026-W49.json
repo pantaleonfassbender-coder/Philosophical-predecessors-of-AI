@@ -1,0 +1,2088 @@
+{
+ "week": "2026-W49",
+ "items": {
+  "4f5bd0c1e5526ea4": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "1e601d858bddd349": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "968c691917a982bd": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "1b3e322726c4bc12": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a2738ba648550ddf": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "a07b9a342cf3a642": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "b6047bdd306d93f2": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "150f6f9db0e75f40": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "f2b6507cdbe8e15d": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "e95f45a35f235595": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "c41e1c3165cba506": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "195cac2c7272d43f": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "3e8eca412edc3d1a": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "5d473ef9de72c480": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "127e0fb0d27606e8": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "f2c45dcad1fdba03": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "8372b7d4be987838": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "6e7f8aaa24a6f460": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "bec0b31d3104793f": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "6e50bde3818874d4": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "67e1399c1f67df60": {
+   "s": "techreview",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "9f8537e6809ccea1": {
+   "s": "techreview",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "a3190c09669c7c83": {
+   "s": "techreview",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "a599c67566d2e729": {
+   "s": "techreview",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "9a96ec1d45358487": {
+   "s": "techreview",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "bd0ad0ab08848bc1": {
+   "s": "techreview",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "dc902ab0ee5aa6a8": {
+   "s": "techreview",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "707585796694a31e": {
+   "s": "techreview",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "08654c12bf15e2a9": {
+   "s": "techreview",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "764b97b04e88b895": {
+   "s": "techreview",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "aa025cafc9a44e3d": {
+   "s": "wired",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "7901b19618404e2b": {
+   "s": "wired",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "d574763301c716dd": {
+   "s": "wired",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "7348eee2ff8a5058": {
+   "s": "wired",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "376037a3eed9b92d": {
+   "s": "wired",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "a5fd687388c613d0": {
+   "s": "wired",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "5587135a0d71e23b": {
+   "s": "wired",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "4c6ba66dbff23b5b": {
+   "s": "wired",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "83fd611255bfe4e4": {
+   "s": "wired",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "f3352da593e78347": {
+   "s": "wired",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "d344f882119e59bc": {
+   "s": "verge",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a9a9d5e638d8397e": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "dd6541651691b1f1": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "868471174bd55a9d": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "fedddc22261c7bf3": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "016489a39aedccde": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "09a2823483dfb1f7": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "20e06bbc9ff73c86": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "79ba6ee54a20a2fa": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "d56b770f5c7f53ad": {
+   "s": "verge",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "179f3baca03445f7": {
+   "s": "ars",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "a2402cbd719b3d56": {
+   "s": "ars",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "291160505e8d71b9": {
+   "s": "ars",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "181ebe261a02b9b2": {
+   "s": "ars",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "5088db579484b243": {
+   "s": "ars",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "ad98d0887e322fbe": {
+   "s": "ars",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "1b819ce6dafb5de9": {
+   "s": "ars",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "f0510b51d3edb8ef": {
+   "s": "ars",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "eaa5641d53afb2e6": {
+   "s": "ars",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "ce24d7b64cc4af28": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "75c02d635f720c1a": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "97d92961235ea657": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "b452e40772de32a6": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "4754675668c539cd": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "cbaac858a5806a05": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "7a60c726d017902f": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "c51ea973c5c6a971": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "09aaba6cdff3a947": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "82af9b42415c5758": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5f608a09d0fea4d9": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "8c828a4521aedf66": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "27e0de23bccdc397": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "690b30ac6c387e00": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "fb53723ba3aab464": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "8470e659f52b5796": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "812f09f5e313c049": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "4aa1ea88d9d894ed": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "00fcc77de5bf4cd4": {
+   "s": "nyt",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "28785e7863994c92": {
+   "s": "nyt",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "caf96b779d3b18a1": {
+   "s": "nyt",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f33408d9c432287c": {
+   "s": "nyt",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3014f41de3ac9cc8": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "622b48d6bf8cdbe4": {
+   "s": "nyt",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "39c1487b34cc5fc0": {
+   "s": "nyt",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "48d1f073f3c90015": {
+   "s": "nyt",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "b4253bec739ebb3e": {
+   "s": "nyt",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "b1f0317478cb5748": {
+   "s": "nyt",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "674a160b6ee3bd4c": {
+   "s": "nyt",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "3888b3c78a88695f": {
+   "s": "nyt",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "531096178826a795": {
+   "s": "nyt",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "069d96cc6704c755": {
+   "s": "nyt",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "a9b9f87f6f42816f": {
+   "s": "conversation",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "90f45effc57607bf": {
+   "s": "conversation",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "ff2bb6b82c854622": {
+   "s": "conversation",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "7bcbd933aac0a0ed": {
+   "s": "conversation",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "d92d5774455f8364": {
+   "s": "conversation",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "1bc38800e6d6e97e": {
+   "s": "conversation",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "2d1690090441cd0f": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "ffa5e4810f028439": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "a59f4e3a61af9e77": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "d4ab523293633ff4": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "cf6282c9be7be3da": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "f6fa0fd789e565f6": {
+   "s": "conversation",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "2891446f3633c205": {
+   "s": "conversation",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "a1cb4cf4f626382c": {
+   "s": "conversation",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "8505dd2a1087bcb3": {
+   "s": "conversation",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "5711af9ab8a6be4a": {
+   "s": "conversation",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "d4dc96f361ec577d": {
+   "s": "conversation",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "fedbc0abc55d7fec": {
+   "s": "conversation",
+   "d": "2026-11-30",
+   "ai": true
+  },
+  "75d58ce8ed9bb98a": {
+   "s": "zeit",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "fd39c746a4e2b08d": {
+   "s": "zeit",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "061b25685f5cac6a": {
+   "s": "zeit",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "54beab07b1020eac": {
+   "s": "zeit",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "8f73874b7fc53ff4": {
+   "s": "zeit",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "06078ae59349fb99": {
+   "s": "zeit",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "8f36ca62990df4e7": {
+   "s": "zeit",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "07ea12c872ddbcdc": {
+   "s": "zeit",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "68335c0a07af1109": {
+   "s": "zeit",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "c5df4800874c8660": {
+   "s": "zeit",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "1f339cf6c6c59720": {
+   "s": "zeit",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "63c13747711348f0": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "011738165a3fb990": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5fd6ef324536b9af": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "7a7e8341d4c33ca8": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "c9298a95121ed2ed": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "3028eddca396987b": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "65e6fb9e3a6d24c7": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "611e83de7d3f6db6": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "7ede4e4d31796e73": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "f7a182acb2bff1a0": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "fc31669a8da3e591": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "21b9d693ca775a73": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "27a339ef937394c2": {
+   "s": "faz",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "255e9b52a4d6f304": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "08bf68a72e7cd44c": {
+   "s": "faz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "7cc1b343b2843d1d": {
+   "s": "faz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "177fb26b32033145": {
+   "s": "faz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "342bf39c1204ddc7": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "eee8c68ccd7c8039": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "ca58b5af2f852da8": {
+   "s": "faz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "d12b16ce78417ae9": {
+   "s": "faz",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "04463b5660ffae2c": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "f4006a486dd4d48a": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "135bc76f99de6b28": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "4ff6261a61364721": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "9f7f588a1f634af1": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "69585466c7c82723": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "66e104a9bef316d8": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "97e60b0647f3b0e5": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "5f595c0ef4288eea": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "7ca1a6993e9f4439": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a2c671977c674af0": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a4cd26b09faab87b": {
+   "s": "faz",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "37c8b0ef1eaf9b9f": {
+   "s": "faz",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "2b36d395c18ce28e": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "ba97b21ad05c6da6": {
+   "s": "faz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "9a65e0cf5eb2d422": {
+   "s": "faz",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "1ba608f34729f20c": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "dcaf01a593e8d66c": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "7d155db4a207b34f": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "d2470b9971e89317": {
+   "s": "faz",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "ac96f7307ab959af": {
+   "s": "spiegel",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "722daf395407993d": {
+   "s": "spiegel",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "ea4e553fa292fc5b": {
+   "s": "spiegel",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "ef45f5dcdb2043b5": {
+   "s": "spiegel",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "cd8e3c05e08c3cd3": {
+   "s": "spiegel",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "f9106a5dff31c828": {
+   "s": "spiegel",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "9062e6a2af781558": {
+   "s": "spiegel",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "e0e3441593a822eb": {
+   "s": "spiegel",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "ff8637244570aca5": {
+   "s": "spiegel",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "7197876d62b33239": {
+   "s": "sz",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "7cbe6a773092d04a": {
+   "s": "sz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "be3aa831b5354f2f": {
+   "s": "sz",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f465aa1e07865ee4": {
+   "s": "sz",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "0c7825b63cdaa65c": {
+   "s": "netzpolitik",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "efe7d648c1731eae": {
+   "s": "netzpolitik",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "7688029edee69279": {
+   "s": "netzpolitik",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "d2037f98817390e1": {
+   "s": "netzpolitik",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "d81db88f0e637c51": {
+   "s": "netzpolitik",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "5b43102310bf5f6b": {
+   "s": "netzpolitik",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "cf46d5bd1f588da0": {
+   "s": "netzpolitik",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "33e739217f4e8c82": {
+   "s": "netzpolitik",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "e2bd5b1a8888a9dd": {
+   "s": "netzpolitik",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "aea8db2f65b489de": {
+   "s": "netzpolitik",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "0d84816facef721c": {
+   "s": "netzpolitik",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "e30b996680953f6b": {
+   "s": "netzpolitik",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "3dde04a9b9a4f765": {
+   "s": "netzpolitik",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "2185c2a8f2683a93": {
+   "s": "netzpolitik",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "3c480212e164623b": {
+   "s": "netzpolitik",
+   "d": "2026-12-01",
+   "ai": false
+  },
+  "f1631a10351206fc": {
+   "s": "netzpolitik",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "9a82bae1d68b615a": {
+   "s": "netzpolitik",
+   "d": "2026-11-30",
+   "ai": false
+  },
+  "aa5012e2c04a97ff": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "aeb68cc820e69d6e": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "3700b7c731cd52c9": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "1d1404decd89dbc4": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "274b6791527bcd82": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "902ae4d02ad93848": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "392c16b74e434a80": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "61787ea86eda65e5": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "9f4aac575ad90d0c": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "a48d9f77eef663c3": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "01132919c23f06bf": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "678794ae360cf1e6": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "78cb5b788405d5ee": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "0cd170d1af7efb6b": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "ed0cb83fa13dec09": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "b2c13cdba0f07e80": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "6fc7e7fb2b99c6d3": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "4ea07f8960111813": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a56b094b89228603": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "85900a2368b057d5": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "548c5c47e10dc1bc": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "a69abe5912e98a11": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "0ffc164571a64775": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "f9f924646e16e44a": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "dafb646f38bf5138": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "274f25ec4ab75045": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "b32675739075b818": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "2f96fe5180bcb7eb": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "777a1b29e86da7e5": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "1b2c96c683097e13": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5ca9c1747d20c80b": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "e27e265357232de2": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "540ee447f0b36ab6": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "b055cf8319f34677": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "32d17116f36f35ee": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "ee12d8e9e24bc839": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "019ebd3a901d5587": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "d29ad109b571703c": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a18ec52cf8571090": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "199c386582777380": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "b9a8a248bf5739d3": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "dc87f32aa0dab399": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "8d9fd8d39166f090": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "f42f1c333c78c51a": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "595c6fa21e7af8dc": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "dbbb2e900335b006": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "d75dc26d58f28956": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "64bfa37792171688": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "813092e63c688c63": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "787d4b0458d39cc1": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "fe5f0705e55d9a44": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3fe8bf597963e80e": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "da4f9468eaaf32b2": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3cd637de66901fc4": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3db0e7ab7519f4f8": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "87f74465a4ebbd19": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "d1b5a3ecc5bc59a2": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "5bde57c8e368364d": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "76879d2c5194de5f": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "8e3ce1aeb0278932": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "01922644d4aea143": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "c740ae72278198da": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "82dba47a86cb1276": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a4966063dd795180": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "f8f7e380de829f0d": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "4dc9ebbbbbf878f8": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "5a2c3ec4812c239a": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "82d0f03374aedced": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "1869e8721bd6760c": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "84c20f98347b5971": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "a2ec2b7af7b91d52": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "513800824c7c935f": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "0416c4926cf3f907": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "dd2065f094398fb4": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "1c48c567c7cec70b": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "8b17428f710a7222": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "282504b81b3ffe76": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "d3acd48525e5f21c": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "4c368790ef3e83cd": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "790c63bf0f6e3ab1": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "bbd3347a21841a56": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "b431d24a79c57c80": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "5be4173414ef1630": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a8c0d48613a306d6": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "8a72acbd817131c1": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "bc422c898cd16c69": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "176b03dcc2d81790": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a8b8e84c50651d85": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "b119b3baad8a6a36": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "171ee3c4454a6ca0": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "007dd6622835a1fe": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "e1d974191d375085": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "bcd7d0723a5a3035": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "46eb97e54dabdad4": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "e7d75af200e24f1c": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "854af5742e124520": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "f555a07db9805632": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "682befbd32af67b2": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3834d1bf449514f9": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "7e28ea6bec3c4814": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "b633d1f43941f41d": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "66ef6c849486ccd3": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "2c54693b73ca6b63": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "1eaeb097d1b0bed2": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "7a647d18a30be384": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "2340ba4d79ab1c58": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "994dfe75440d93e0": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "0fe26b1984b025b9": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "f8544d411db73765": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "3b5c9f930068fdae": {
+   "s": "heise",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "e8eef29efb0e4018": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "d3d41a0d08e508e7": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "a08b8eb7edd28c27": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "72039950a629a609": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "acf80576d144d2bd": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "a2e5571b7e523f59": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "8e26602260b151a3": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "59188629b3705732": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "0ab18a9bd65be733": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "39ece487810640f3": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "db1bc1eeb6f802a4": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "399efb0dda80f316": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "4ca75f437c16cf23": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "d402dad1ca8652de": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f4d77f5c66aa5d74": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "5b8e808cac335f68": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "400bafb6dd3f7c8b": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "aa7de514feede950": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "da86056d20644ba3": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "2ed836f05c589523": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "08574236d8fef0e1": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "cef57bae9394f465": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "9e0a2023ea964a8d": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "deca7d80c6c9feb6": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "30997f59ed9f44ae": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f44bf29cdb8fcdf8": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "ceb49a64a3f77f5a": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "14584c051b195e23": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "d63ced4cc9fb885a": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "dd9e107bb748979d": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "33aba24cca57d310": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "e5bc36796062727f": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "84317a09a13d77b4": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "5706175a30a01cd1": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "ff77454e58967478": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "2f33ac32c0688ad4": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "5511b9c7ab3fc4e3": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "0162d0993a0b497e": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "08a2c68b2cb9645b": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f7053176078345c3": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "e3ff5ad5353dce9a": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f964ebe996b9a142": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "a02046343459086c": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": true
+  },
+  "8c0c8bfa2923cc60": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "37dcebe6789ecc9d": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "250fe512954e4794": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "f770011b71d22e59": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "1bf331d89f35be57": {
+   "s": "heise",
+   "d": "2026-12-02",
+   "ai": false
+  },
+  "d9d9a8390bd308c5": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "80003a83d3bea2b9": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "e5cb580955514f1a": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "937fafb458383f0c": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "52d948eee212a51d": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "0ae99ccc7413c7ba": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "9854fa351eb9292a": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "421cd3592103f550": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "cea1ca8f2ceda9b9": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a81285cac0bb3ddf": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "1b7c0f9a0b2974b8": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "8debfc45a3e1e937": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "568f5ee56e668678": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "957af62b04e81d84": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": true
+  },
+  "e69ba5dffede01a4": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "a7555173596e9924": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "287a7d432575eb7a": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "07e541f815f92a5a": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "252e5f08b5f4862a": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "55456a60bef38b8e": {
+   "s": "t3n",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "46c796f098363dee": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "1a6840b7b1155bbe": {
+   "s": "zeit",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "19604160effe2ec6": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5376113da7cfdbbc": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "a0581d133f7d51f6": {
+   "s": "sz",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "aa44cff97b5064c9": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "9b4386aafd0d5301": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "c81c682cb5199e58": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "25f6e68a918784ac": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "f6f71d1a89245cdf": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "06e59bac2b226d56": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "8cf5b5a2e6812351": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "2b258c92e68304da": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "16be707787b9f9a2": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "3acae8b22898041e": {
+   "s": "verge",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "4dea2566f7709578": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "dcee3352f1db797c": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "221f4fc643ecdaa3": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "f6e3dee9d2c6a5db": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "b09c0fae156e5176": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "023b527dc8460309": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "ad963df4a4838c6e": {
+   "s": "sz",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "4944679455f55576": {
+   "s": "netzpolitik",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "4a1344bd860121ba": {
+   "s": "netzpolitik",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "1a098bb972b5a056": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "2fc58b755ea28052": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "bebac6dbdab4675b": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5f23cdc5b023d308": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "01cdc44e7a7e8bae": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "a50edd536bac8c31": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "3b80a486ef88697d": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "da9aa9440ad2f149": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "66477c45ace4d2da": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "8c6c285ad7f1d57b": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "ac6eccbbbc539e78": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": false
+  }
+ },
+ "hits": {
+  "c41e1c3165cba506": {
+   "s": "guardian",
+   "d": "2026-12-03",
+   "t": "China proposes ‘emotions kill switch’ for robot companions",
+   "u": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "kill switch"
+     ]
+    },
+    "servants": {
+     "theme": [
+      "robots replace the dwindling workforce"
+     ]
+    }
+   }
+  },
+  "a59f4e3a61af9e77": {
+   "s": "conversation",
+   "d": "2026-12-02",
+   "t": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+   "u": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "superintelligence"
+     ]
+    }
+   }
+  },
+  "46c796f098363dee": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "t": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+   "u": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "existential threat"
+     ]
+    }
+   }
+  },
+  "f6f71d1a89245cdf": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "t": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "kill switch"
+     ]
+    }
+   }
+  }
+ }
+}

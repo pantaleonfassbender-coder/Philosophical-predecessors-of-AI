@@ -1,0 +1,97 @@
+{
+ "week": "2023-W16",
+ "from": "2023-04-17",
+ "to": "2023-04-23",
+ "fetched": "2026-12-04T14:42:10+00:00",
+ "final": true,
+ "total": 519,
+ "api_total": 519,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2304.08968",
+   "t": "Stochastic Parrots Looking for Stochastic Parrots: LLMs are Easy to Fine-Tune and Hard to Detect with other LLMs",
+   "d": "2023-04-18",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Stochastic Parrots Looking for Stochastic Parrots: LLMs are Easy to Fine-Tune and Hard t…",
+      "Stochastic Parrots Looking for Stochastic Parrots: LLMs are Easy to Fine-Tune and Hard to Detect with other LLMs. The s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.09667",
+   "t": "GeneGPT: Augmenting Large Language Models with Domain Tools for Improved Access to Biomedical Information",
+   "d": "2023-04-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uccessfully applied to various tasks, they still face challenges with hallucinations. Augmenting LLMs with domain-specific tools such as database utilitie…"
+     ]
+    },
+    "languagetest": {
+     "theme": [
+      "…ng genomics questions. Specifically, we prompt Codex to solve the GeneTuring tests with NCBI Web APIs by in-context learning and an augmented decoding a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.10428",
+   "t": "GPT-NER: Named Entity Recognition via Large Language Models",
+   "d": "2023-04-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tokens @@## marks the entity to extract. To efficiently address the \"hallucination\" issue of LLMs, where LLMs have a strong inclination to over-confiden…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.14347",
+   "t": "The Dark Side of ChatGPT: Legal and Ethical Challenges from Stochastic Parrots and Hallucination",
+   "d": "2023-04-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…of ChatGPT: Legal and Ethical Challenges from Stochastic Parrots and Hallucination. With the launch of ChatGPT, Large Language Models (LLMs) are shaking…",
+      "…are also emerging, stemming in particular from stochastic parrots and hallucination. The EU is the first and foremost jurisdiction that has focused on th…"
+     ]
+    },
+    "languagetest": {
+     "theme": [
+      "The Dark Side of ChatGPT: Legal and Ethical Challenges from Stochastic Parrots and Hallucination. With the launch of ChatGPT, Large Language Models…",
+      "…egal and ethical risks are also emerging, stemming in particular from stochastic parrots and hallucination. The EU is the first and foremost jurisdiction that…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.11163",
+   "t": "ChatGPT, Large Language Technologies, and the Bumpy Road of Benefiting Humanity",
+   "d": "2023-04-21",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…supposed to be in the face of widening global inequality and pressing existential threats. Going forward, it is crucial to invest in rigorous and collaborativ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.14352",
+   "t": "Epistemic reflections on AI answering our questions: overwatch, erudite, logician, interlocutor",
+   "d": "2023-04-23",
+   "m": {
+    "apprentice": {
+     "named": [
+      "…ypothesis (that the student wrote the work). To avoid LLMs becoming a sorcerer's apprentice, knowledge is required about which inference systems are or should be…"
+     ]
+    }
+   }
+  }
+ ]
+}

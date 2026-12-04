@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "date": "2026-12-04",
   "note": "Codebook of the Debate view. Each mental model of the corpus has two kinds of pattern: 'named' (the text names a figure or work of the corpus) and 'theme' (the text uses a phrase of today's debate that the model anticipated). Patterns are case-insensitive Python regular expressions, matched against title and abstract (arXiv) or title and teaser (press). 'not' patterns are removed from the text before matching, so that names of institutes, datasets, products and eponymous terms unrelated to the corpus do not count. The codebook is fixed; changes are versioned and recorded in 'changes'.",
   "ai_filter": "\\b(AI|A\\.I\\.|KI|artificial intelligence|künstliche[rn]? Intelligenz|machine learning|maschinelle[sn]? Lernen|neural network|neuronale[sn]? Netz\\w*|LLMs?|large language models?|Sprachmodell\\w*|language models?|chatbots?|ChatGPT|GPT-\\d\\w*|OpenAI|Anthropic|Claude|Gemini|DeepMind|Copilot|Grok|Llama|Mistral|DeepSeek|generative|agentic|Agenten|AI agents?|robots?|Roboter\\w*|algorithm\\w*|Algorithm\\w*)\\b",
@@ -33,11 +33,10 @@
         "characteristica universalis",
         "\\bars combinatoria\\b",
         "\\bars magna\\b",
-        "\\bLl?ull(ian|ism)?\\b",
-        "\\bRamon Llull\\b",
+        "\\bLlull\\w*|\\bLullian\\w*|\\bLullism\\b",
+        "\\bRamon Lull\\b",
         "\\bGeorge Boole\\b",
         "\\bBoole['’]s\\b",
-        "laws of thought",
         "\\bFrege\\w*",
         "Begriffsschrift",
         "\\bKircher\\b",
@@ -45,8 +44,8 @@
         "\\bI Ching\\b|\\bYijing\\b|\\bYi Jing\\b"
       ],
       "theme": [
-        "reason(ing)? is (but |nothing but |merely |just |only )?(reckoning|calculation|computation)",
-        "(thinking|thought|reasoning|cognition) (is|as) (a (form|kind) of )?(calculation|computation)",
+        "reason(ing)? is (but |nothing but |merely |just |only )?(reckoning|calculation|computation)\\b",
+        "(thinking|thought|reasoning|cognition) (is|as) (a (form|kind) of )?(calculation|computation)\\b",
         "computational theory of (the )?mind",
         "(Denken|Vernunft) (ist|als) (bloßes |nur )?(Rechnen|Berechnung)",
         "settle (disputes|disagreements|arguments) by (calculation|computation)"
@@ -133,11 +132,15 @@
         ]
       ],
       "named": [
-        "\\bLovelace\\b",
-        "\\bBabbage\\b",
-        "Analytical Engine",
-        "Difference Engine",
-        "Note G\\b"
+        "\\bCharles Babbage\\b",
+        "\\bBabbage['’]s\\b",
+        "\\bAda Lovelace\\b",
+        "\\bLady Lovelace\\b",
+        "\\bLovelace['’]s\\b",
+        "\\bLovelace[- ](test|objection)",
+        "(?-i:Analytical Engine)",
+        "(?-i:Difference Engine)",
+        "\\bNote G\\b"
       ],
       "theme": [
         "Lovelace[- ](test|objection)",
@@ -153,7 +156,9 @@
         "Ada Lovelace (Institute|Institut|Center|Centre|Award|Day|Medal|Fellowship)",
         "\\bLinda Lovelace\\b",
         "Lovelace (Health|Medical|Hospital|Clinic|Respiratory)",
-        "Babbage['’]s (cafe|café)"
+        "Babbage['’]s (cafe|café)",
+        "(NVIDIA|RTX|GPUs?)\\W+(\\w+\\W+){0,3}Ada Lovelace",
+        "Ada Lovelace (architecture|GPUs?|generation|series|cards?)"
       ]
     },
     {
@@ -221,9 +226,9 @@
       ],
       "named": [
         "\\bDescartes\\b",
-        "\\bCartesian (dualism|mind|ego|cogito|subject|split|doubt|theat(er|re)|soul|machine)s?",
+        "\\bCartesian (dualism|mind|ego|cogito|subject|doubt|theat(er|re)|soul|machine)s?",
         "kartesisch\\w* (Dualismus|Geist|Ich|Subjekt|Zweifel)",
-        "Discourse on (the )?Method",
+        "(?-i:Discourse on (the )?Method)\\b",
         "Discours de la méthode"
       ],
       "theme": [
@@ -242,7 +247,11 @@
         "Descartes['’]? (rule of signs|folium)",
         "René Descartes (Universit\\w+|University|Prize)",
         "Completely Automated Public Turing test",
-        "CAPTCHA"
+        "CAPTCHA",
+        "(?-i:DesCartes)",
+        "AI[- ]Descartes",
+        "Descartes (Builder|Labs)",
+        "deployment of Descartes"
       ]
     },
     {
@@ -327,8 +336,8 @@
         "chess[- ]playing (automaton|Turk)",
         "Schachtürke\\w*",
         "Edgar Allan Poe",
-        "\\bPoe['’]s\\b",
-        "(the )?Mechanical Turk\\b"
+        "(?-i:\\bPoe['’]s\\b)",
+        "(von Kempelen|Kempelen['’]s|chess[- ]playing|the original|18th[- ]century|eighteenth[- ]century) (Mechanical )?Turk\\b"
       ],
       "theme": [
         "ghost work",
@@ -441,7 +450,7 @@
         "Zauberlehrling\\w*",
         "sorcerer['’]?s['’]? apprentice",
         "apprenti sorcier",
-        "\\bgolem\\w*",
+        "\\b(?-i:[Gg]olem)s?\\b",
         "brazen head",
         "Bacon['’]s (brazen )?head"
       ],
@@ -489,10 +498,10 @@
       ],
       "named": [
         "R\\.U\\.R\\.?",
-        "\\bRossum\\w*",
+        "\\bRossum['’]s\\b",
         "Karel [ČC]apek",
-        "\\b[ČC]apek['’]?s?\\b",
-        "\\bTalos\\b",
+        "\\b[ČC]apek['’]s\\b",
+        "(myths? of|bronze (giant|man|automaton)|giant|automaton) Talos\\b|\\bTalos,? (the|a) (bronze|giant)",
         "Aristotle['’]?s? (shuttles?|automat\\w*|self-moving)",
         "Yan Shi",
         "\\bLiezi\\b|\\bLieh-tzu\\b"
@@ -509,7 +518,8 @@
       "not": [
         "Cisco Talos",
         "Talos (Intelligence|Linux|Principle|II|Energy|Security)",
-        "Capek (Institute|Prize)"
+        "Capek (Institute|Prize)",
+        "rossum\\.?ai"
       ]
     }
   ],
@@ -523,6 +533,11 @@
       "date": "2026-12-04",
       "version": "1.1",
       "note": "After hand-check round 1 (81 of 98 correct): generic 'Cartesian' replaced by Cartesian + doctrine noun; 'lack understanding' requires true/genuine/real; hyphenated compounds excluded before conscious/sentient; Mechanical Turk microtask/market excluded; 'evolution of AI' and 'AI evolution' dropped (technical development, 5 of 5 false), 'natural selection of AI' added; 'alignment problem' requires the/AI/value before it; 'AI control' excluded where it controls networks; Hephaestus dropped from named patterns (system name); 'AI workforce' dropped; 'machine inference' dropped. See data/debate/check.json."
+    },
+    {
+      "date": "2026-12-04",
+      "version": "1.2",
+      "note": "After hand-check round 2 (221 of 267 correct; failures concentrated in seven named-pattern strata): Babbage and Lovelace only as Charles Babbage, Babbage's, Ada Lovelace, Lady Lovelace, Lovelace's or the Lovelace test, with NVIDIA's Ada Lovelace architecture excluded (bare names hit GPT-3 model names); Analytical/Difference Engine only with capitals; Lull only as Llull/Lullian/Lullism/Ramon Lull; 'laws of thought' dropped; 'reasoning is computation' no longer matches 'computationally'; 'Cartesian split' dropped; 'Discourse on Method' only with capitals; Descartes as software name excluded; bare 'Mechanical Turk' replaced by the chess automaton in context; 'Poe's' case-sensitive; 'golem' no longer matches Goleman or GOLEM; Talos only in the myth; Rossum only as Rossum's; bare 'Capek' dropped. See data/debate/check.json."
     }
   ]
 }

@@ -1,0 +1,315 @@
+{
+ "week": "2024-W32",
+ "from": "2024-08-05",
+ "to": "2024-08-11",
+ "fetched": "2026-12-04T15:15:59+00:00",
+ "final": true,
+ "total": 660,
+ "api_total": 660,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2408.02302",
+   "t": "SNFinLLM: Systematic and Nuanced Financial Domain Adaptation of Chinese Large Language Models",
+   "d": "2024-08-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ustry. However, existing financial LLMs often face challenges such as hallucinations or superficial parameter training, resulting in suboptimal performanc…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.02357",
+   "t": "On the consistent reasoning paradox of intelligence and optimal trust in AI: The power of 'I don't know'",
+   "d": "2024-08-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nd strives to mimic human intelligence by reasoning consistently will hallucinate (produce wrong, yet plausible answers) infinitely often. The paradox…",
+      "…on the same set of problems. The CRP also shows that detecting these hallucinations, even in a probabilistic sense, is strictly harder than solving the o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.02361",
+   "t": "Dialogue Ontology Relation Extraction via Constrained Chain-of-Thought Decoding",
+   "d": "2024-08-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…oding to ontology terms and relations, we aim to decrease the risk of hallucination. We conduct extensive experimentation on two widely used datasets and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04655",
+   "t": "Strong and weak alignment of large language models with human values",
+   "d": "2024-08-05",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…entations. We then propose a new thought experiment that we call \"the Chinese room with a word transition dictionary\", in extension of John Searle's fam…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…r alignment to occur. Here, we propose to distinguish strong and weak value alignment. Strong alignment requires cognitive abilities (either human-like or…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.02999",
+   "t": "LLMs as Probabilistic Minimally Adequate Teachers for DFA Learning",
+   "d": "2024-08-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…finite automata (DFA) learning. Given the tendency of LLMs to produce hallucinatory content, we have developed techniques to improve answer accuracy and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04664",
+   "t": "Mitigating Hallucinations in Large Vision-Language Models (LVLMs) via Language-Contrastive Decoding (LCD)",
+   "d": "2024-08-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Mitigating Hallucinations in Large Vision-Language Models (LVLMs) via Language-Contrastive Deco…",
+      "…nputs, expanding AI capabilities. However, LVLMs struggle with object hallucinations due to their reliance on text cues and learned object co-occurrence b…",
+      "…ned object co-occurrence biases. While most research quantifies these hallucinations, mitigation strategies are still lacking. Our study introduces a Lang…",
+      "…ed on LLM distribution confidence levels, effectively reducing object hallucinations. We demonstrate the advantages of LCD in leading LVLMs, showing up to…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.11832",
+   "t": "OpenFactCheck: A Unified Framework for Factuality Evaluation of LLMs",
+   "d": "2024-08-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…c tools to check the factual accuracy of their outputs, as LLMs often hallucinate. This is difficult as it requires assessing the factuality of free-fo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.03297",
+   "t": "KnowPO: Knowledge-aware Preference Optimization for Controllable Knowledge Selection in Retrieval-Augmented Language Models",
+   "d": "2024-08-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Generation (RAG) has become an effective strategy for mitigating the hallucination problems that large language models (LLMs) encounter when dealing wit…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.03492",
+   "t": "Automated Theorem Provers Help Improve Large Language Model Reasoning",
+   "d": "2024-08-07",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…d for translating a given problem into a formal logic language and an automated reasoning engine is called for solving it. However, this approach critically hi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.07220",
+   "t": "Handwritten Code Recognition for Pen-and-Paper CS Education",
+   "d": "2024-08-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uage model designed for post-OCR error correction without introducing hallucinations. This method, to our knowledge, surpasses all existing systems in han…",
+      "…t reduces error from 30\\% in the state of the art to 5\\% with minimal hallucination of logical fixes to student programs. The second method leverages a m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04427",
+   "t": "AcrosticSleuth: Probabilistic Identification and Ranking of Acrostics in Multilingual Corpora",
+   "d": "2024-08-08",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…by Italian Humanist Albertino Mussato and English philosopher Thomas Hobbes' signature in the opening paragraphs of The Elements of Law."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04472",
+   "t": "Can LLMs Beat Humans in Debating? A Dynamic Multi-agent Framework for Competitive Debate",
+   "d": "2024-08-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…computational argumentation. Large Language Models (LLMs) suffer from hallucinations and lack competitiveness in this field. To address these challenges,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04568",
+   "t": "Learning Fine-Grained Grounded Citations for Attributed Large Language Models",
+   "d": "2024-08-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ation-seeking tasks, large language models (LLMs) still struggle with hallucinations. Attributed LLMs, which augment generated text with in-line citations…",
+      "…rated text with in-line citations, have shown potential in mitigating hallucinations and improving verifiability. However, current approaches suffer from…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.04771",
+   "t": "AI Consciousness and Public Perceptions: Four Futures",
+   "d": "2024-08-08",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "AI Consciousness and Public Perceptions: Four Futures. The discourse on risks from adv…",
+      "…current uncertainties on both the factual and epistemic questions on AI consciousness.",
+      "…ain recommendations to avoid research aimed at intentionally creating conscious AI and instead focus efforts on reducing our current uncertainties on bo…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…dvanced AI systems (\"AIs\") typically focuses on misuse, accidents and loss of control, but the question of AIs' moral status could have negative impacts wh…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05093",
+   "t": "Order Matters in Hallucination: Reasoning Order as Benchmark and Reflexive Prompting for Large-Language-Models",
+   "d": "2024-08-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Order Matters in Hallucination: Reasoning Order as Benchmark and Reflexive Prompting for Large-Langu…",
+      "…and industrial domains. However, these models often suffer from the \"hallucination problem\", where outputs, though grammatically and logically coherent,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05141",
+   "t": "A Hybrid RAG System with Comprehensive Enhancement on Complex Reasoning",
+   "d": "2024-08-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing large language models (LLMs) to enhance their accuracy and reduce hallucinations by integrating external knowledge bases. In this paper, we introduce…",
+      "…chunks and tables in web pages, added attribute predictors to reduce hallucinations, conducted LLM Knowledge Extractor and Knowledge Graph Extractor, and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.11845",
+   "t": "LLaMA based Punctuation Restoration With Forward Pass Only Decoding",
+   "d": "2024-08-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ressive quality, LLaMA faces challenges regarding inference speed and hallucinations. To address this, our second contribution presents Forward Pass Only…",
+      "…ctical utility of LLaMA for large-scale data annotation tasks without hallucinations. The combination of these contributions not only solidifies LLaMA as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05365",
+   "t": "FiSTECH: Financial Style Transfer to Enhance Creativity without Hallucinations in LLMs",
+   "d": "2024-08-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "FiSTECH: Financial Style Transfer to Enhance Creativity without Hallucinations in LLMs. Recent trends in Generative AI have emerged towards fine-tun…",
+      "…g styles that comprise compound and creative sentences with minimized hallucinations. In this work, we explore the self-corrective auto-regressive qualiti…",
+      "…eports are used to train for writing styles while allowing the LLM to hallucinate. In the second stage the examples of hallucinations are manually corr…",
+      "…allowing the LLM to hallucinate. In the second stage the examples of hallucinations are manually corrected and further used to fine-tune the LLM. The fin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05404",
+   "t": "LaiDA: Linguistics-aware In-context Learning with Data Augmentation for Metaphor Components Identification",
+   "d": "2024-08-10",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…on. Metaphor Components Identification (MCI) contributes to enhancing machine understanding of metaphors, thereby advancing downstream natural language processin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05517",
+   "t": "SWIFT:A Scalable lightWeight Infrastructure for Fine-Tuning",
+   "d": "2024-08-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "….8% in the Act.EM metric over various baseline models, a reduction in hallucination by 1.6%-14.1%, and an average performance improvement of 8%-17%."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05554",
+   "t": "Improving Whisper's Recognition Performance for Under-Represented Language Kazakh Leveraging Unpaired Speech and Text",
+   "d": "2024-08-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…akh. We implemented end of transcript (EOT) judgment modification and hallucination penalty to improve the performance of speech recognition. Further, we…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05767",
+   "t": "Reference-free Hallucination Detection for Large Vision-Language Models",
+   "d": "2024-08-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Reference-free Hallucination Detection for Large Vision-Language Models. Large vision-language mod…",
+      "…ring, and conversations of visual inputs, they are prone to producing hallucinations. While several methods are proposed to evaluate the hallucinations in…",
+      "…ng hallucinations. While several methods are proposed to evaluate the hallucinations in LVLMs, most are reference-based and depend on external tools, whic…",
+      "…ches, which do not rely on any external tools, can efficiently detect hallucinations. Therefore, we initiate an exploratory study to demonstrate the effec…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2408.05873",
+   "t": "Recognizing Limits: Investigating Infeasibility in Large Language Models",
+   "d": "2024-08-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…egories of infeasible tasks for LLMs, which cover a broad spectrum of hallucination-related challenges identified in prior literature. We develop and ben…"
+     ]
+    }
+   }
+  }
+ ]
+}

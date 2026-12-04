@@ -1,0 +1,449 @@
+{
+ "week": "2025-W19",
+ "from": "2025-05-05",
+ "to": "2025-05-11",
+ "fetched": "2026-12-04T15:29:27+00:00",
+ "final": true,
+ "total": 866,
+ "api_total": 866,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2505.02311",
+   "t": "Invoke Interfaces Only When Needed: Adaptive Invocation for Large Language Models in Question Answering",
+   "d": "2025-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…challenge lies in precisely pinpointing the moment of invocation when hallucinations arise in small LMs. Previous optimization efforts primarily focused o…",
+      "…led AttenHScore, which calculates the accumulation and propagation of hallucinations during the generation process of small LMs, continuously amplifying p…",
+      "…hat our AttenHScore outperforms most baselines in enhancing real-time hallucination detection capabilities across multiple QA datasets, especially when a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.02581",
+   "t": "Neurodivergent Influenceability as a Contingent Solution to the AI Alignment Problem",
+   "d": "2025-05-05",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…ral Intelligence (AGI) and Superintelligence, fears about control and existential risk have escalated. Here, we investigate whether embracing inevitable AI…",
+      "…ogression from narrow AI to Artificial General Intelligence (AGI) and Superintelligence, fears about control and existential risk have escalated. Here, we in…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "Neurodivergent Influenceability as a Contingent Solution to the AI Alignment Problem. The AI alignment problem, which focusses on ensuring that artificial…",
+      "…enceability as a Contingent Solution to the AI Alignment Problem. The AI alignment problem, which focusses on ensuring that artificial intelligence (AI), includ…",
+      "Neurodivergent Influenceability as a Contingent Solution to the AI Alignment Problem. The AI alignment problem, which focusses on ensuring that ar…",
+      "…enceability as a Contingent Solution to the AI Alignment Problem. The AI alignment problem, which focusses on ensuring that artificial intelligence (AI)…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.02737",
+   "t": "Knowledge Graphs for Enhancing Large Language Models in Entity Disambiguation",
+   "d": "2025-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g task-specific models. However, LLMs face some challenges, including hallucination and the presence of outdated knowledge or missing information from sp…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.02811",
+   "t": "Knowing You Don't Know: Learning When to Continue Search in Multi-round RAG through Self-Practicing",
+   "d": "2025-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ty in enhancing language models' knowledge and reducing AI generative hallucinations, driving its widespread use. However, complex tasks requiring multi-r…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03030",
+   "t": "UCSC at SemEval-2025 Task 3: Context, Models and Prompt Optimization for Automated Hallucination Detection in LLM Output",
+   "d": "2025-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…al-2025 Task 3: Context, Models and Prompt Optimization for Automated Hallucination Detection in LLM Output. Hallucinations pose a significant challenge…",
+      "…mpt Optimization for Automated Hallucination Detection in LLM Output. Hallucinations pose a significant challenge for large language models when answering…",
+      "…LLMs become more widely adopted, it is crucial not only to detect if hallucinations occur but also to pinpoint exactly where in the LLM output they occur…",
+      "…ey occur. SemEval 2025 Task 3, Mu-SHROOM: Multilingual Shared-task on Hallucinations and Related Observable Overgeneration Mistakes, is a recent effort in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03035",
+   "t": "MORE: Mobile Manipulation Rearrangement Through Grounded Language Reasoning",
+   "d": "2025-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…These steps yield a bounded planning problem, effectively mitigating hallucinations and improving reliability. Additionally, we introduce several enhance…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03096",
+   "t": "Assessing and Enhancing the Robustness of LLM-based Multi-Agent Systems Through Chaos Engineering",
+   "d": "2025-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ronments can be vulnerable to emergent errors or disruptions, such as hallucinations, agent failures, and agent communication failures. This study propose…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03229",
+   "t": "Survey of Abstract Meaning Representation: Then, Now, Future",
+   "d": "2025-05-06",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…directions for research and the potential impact of AMR on enhancing machine understanding of human language."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03335",
+   "t": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+   "d": "2025-05-06",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…, tasks provided by humans may offer limited learning potential for a superintelligent system. To address these concerns, we propose a new RLVR paradigm cal…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03336",
+   "t": "Eliminating Out-of-Domain Recommendations in LLM-based Recommender Systems: A Unified View",
+   "d": "2025-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…er systems based on Large Language Models (LLMs) are often plagued by hallucinations of out-of-domain (OOD) items. To address this, we propose RecLM, a un…",
+      "…ystematic basis for comparing three distinct paradigms to reduce item hallucinations, offering a practical framework to facilitate the application of LLMs…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03553",
+   "t": "A Hashgraph-Inspired Consensus Mechanism for Reliable Multi-Model Reasoning",
+   "d": "2025-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…echanism for Reliable Multi-Model Reasoning. Inconsistent outputs and hallucinations from large language models (LLMs) are major obstacles to reliable AI…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2506.06287",
+   "t": "Deep Research Bench: Evaluating AI Web Research Agents",
+   "d": "2025-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…aluations of the lengthy agent traces to report progress over time in hallucinations, tool use, and forgetting. Finally, we evaluate the major web researc…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05501",
+   "t": "Preliminary Explorations with GPT-4o(mni) Native Image Generation",
+   "d": "2025-05-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…entific illustrations or mathematical plots, the model often exhibits hallucinations, factual errors, or structural inconsistencies. These findings sugges…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.03961",
+   "t": "The Power of Stories: Narrative Priming Shapes How LLM Agents Collaborate and Compete",
+   "d": "2025-05-06",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…at these results carry implications for multi-agent system design and AI alignment."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.07846",
+   "t": "Winning at All Cost: A Small Environment for Eliciting Specification Gaming Behaviors in Large Language Models",
+   "d": "2025-05-07",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…system exploits when incentivized, highlighting urgent challenges for AI alignment as models grow more capable of identifying and leveraging vulnerabili…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04253",
+   "t": "LLM-Independent Adaptive RAG: Let the Question Speak for Itself",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Question Speak for Itself. Large Language Models~(LLMs) are prone to hallucinations, and Retrieval-Augmented Generation (RAG) helps mitigate this, but at…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04677",
+   "t": "Proceedings The 13th International Workshop on Theorem proving components for Educational software",
+   "d": "2025-05-07",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…of the wide spectrum of ThEdu, ranging from those more focused on the automated deduction research, not losing track of the possible applications in an educati…",
+      "…ng, to those focused on the applications, in educational settings, of automated deduction tools and methods. We, the volume editors, hope that this collection…",
+      "…'25 will be a satellite event of the 30th international Conference on Automated DEduction (CADE-30), July 28th - August 2nd, 2025, Stuttgart, Germany."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04393",
+   "t": "Large Means Left: Political Bias in Large Language Models Increases with Their Number of Parameters",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…various topics. LLMs frequently make factual errors, fabricate data (hallucinations), or present biases, exposing users to misinformation and influencing…",
+      "…ating users on their risks is key to responsible use, as bias, unlike hallucinations, cannot be caught through data verification. We quantify the politica…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04497",
+   "t": "Defining and Quantifying Creative Behavior in Popular Image Generators",
+   "d": "2025-05-07",
+   "m": {
+    "originate": {
+     "theme": [
+      "…fining and Quantifying Creative Behavior in Popular Image Generators. Creativity of generative AI models has been a subject of scientific debate in the last years, wit…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04507",
+   "t": "Detecting Spelling and Grammatical Anomalies in Russian Poetry Texts",
+   "d": "2025-05-07",
+   "m": {
+    "originate": {
+     "theme": [
+      "…ritical role in the performance of generative models, particularly in computational creativity tasks such as poem or song lyric generation. Fluency defects in gener…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04736",
+   "t": "The promise and limits of LLMs in constructing proofs and hints for logic problems in intelligent tutoring systems",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing capabilities for dynamic feedback generation, they risk producing hallucinations or pedagogically unsound explanations. We evaluated the stepwise accu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04784",
+   "t": "A Proposal for Evaluating the Operational Risk for ChatBots based on Large Language Models",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ak to capture a variety of threat vectors (e.g., misinformation, code hallucinations, social engineering, and malicious code generation). Our methodology…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04792",
+   "t": "Confabulation dynamics in a reservoir computer: Filling in the gaps with untrained attractors",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Confabulation dynamics in a reservoir computer: Filling in the gaps with untrained…",
+      "…lse information without the intent to deceive, a phenomenon known as `confabulation'. To provide some foundational insight, in this paper we analyse how…",
+      "…'. To provide some foundational insight, in this paper we analyse how confabulation occurs in reservoir computers (RCs): a dynamical system in the form o…",
+      "…of an ANN. RCs are particularly useful to study as they are known to confabulate in a well-defined way: when RCs are trained to reconstruct the dynami…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04844",
+   "t": "Osiris: A Lightweight Open-Source Hallucination Detection System",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Osiris: A Lightweight Open-Source Hallucination Detection System. Retrieval-Augmented Generation (RAG) systems have g…",
+      "…ge Models (LLMs) to generate more factually sound responses. However, hallucinations, instances of LLM responses that are unfaithful to the provided conte…",
+      "…these systems from being deployed in production environments. Current hallucination detection methods typically involve human evaluation or the use of cl…",
+      "…n or the use of closed-source models to review RAG system outputs for hallucinations. Both human evaluators and closed-source models suffer from scaling i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.04847",
+   "t": "Benchmarking LLM Faithfulness in RAG with Evolving Leaderboards",
+   "d": "2025-05-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing Leaderboards. Retrieval-augmented generation (RAG) aims to reduce hallucinations by grounding responses in external context, yet large language models…",
+      "…nd benchmark LLM faithfulness in RAG. First, we describe our original hallucination leaderboard, which has tracked hallucination rates for LLMs since 202…",
+      "…we describe our original hallucination leaderboard, which has tracked hallucination rates for LLMs since 2023 using our HHEM hallucination detection mode…",
+      "…ch has tracked hallucination rates for LLMs since 2023 using our HHEM hallucination detection model. Motivated by limitations observed in current halluci…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05177",
+   "t": "MARK: Memory Augmented Refinement of Knowledge",
+   "d": "2025-05-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…. MARK enhances LLMs in multiple ways: Ground Truth Strategy: Reduces hallucinations by establishing a structured reference; Domain-Specific Adaptation: E…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05446",
+   "t": "Adaptive Markup Language Generation for Contextually-Grounded Visual Document Understanding",
+   "d": "2025-05-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…detailed contextual information for robust understanding, leading to hallucinations and limited comprehension of spatial relationships among visual eleme…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05665",
+   "t": "Characterizing the Robustness of Black-Box LLM Planners Under Perturbed Observations with Adaptive Stress Testing",
+   "d": "2025-05-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ks including planning, control, and prediction, but their tendency to hallucinate unsafe and undesired outputs poses risks. This unwanted behavior is f…",
+      "…urbations are manually applied show that both dimensions lead LLMs to hallucinate in a multi-agent driving environment. However, manually covering the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05756",
+   "t": "Evolutionary thoughts: integration of large language models and evolutionary algorithms",
+   "d": "2025-05-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erating both natural language and code, but LLM reasoning is prone to hallucination and struggle with complex, novel scenarios, often getting stuck on pa…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.07865",
+   "t": "CellVerse: Do Large Language Models Really Understand Cell Biology?",
+   "d": "2025-05-09",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "CellVerse: Do Large Language Models Really Understand Cell Biology?. Recent studies have demonstrated the feasibility of mo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.05976",
+   "t": "Pseudo-Boolean d-DNNF Compilation for Expressive Feature Modeling Constructs",
+   "d": "2025-05-09",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…s are commonly used. As feature models in practice are often complex, automated reasoning is typically employed to analyze the dependencies. Here, the de facto…",
+      "…work, we shorten this gap between expressive constructs and scalable automated reasoning. Our contribution is twofold: First, we provide a pseudo-Boolean enco…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.06371",
+   "t": "The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization",
+   "d": "2025-05-09",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "The ML.ENERGY Benchmark: Toward Automated Inference Energy Measurement and Optimization. As the adoption of Generative AI…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.07891",
+   "t": "TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking",
+   "d": "2025-05-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…graph-based retrieval-augmented generation (GraphRAG) to address the hallucination issue common in LLMs and the limitations of static training data. Gra…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2505.07089",
+   "t": "RefPentester: A Knowledge-Informed Self-Reflective Penetration Testing Framework Based on Large Language Models",
+   "d": "2025-05-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…used in LLM training, short-sightedness in the planning process, and hallucinations during command generation. Moreover, the trial-and-error nature of th…"
+     ]
+    }
+   }
+  }
+ ]
+}

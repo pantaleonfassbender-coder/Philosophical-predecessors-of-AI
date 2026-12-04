@@ -1,0 +1,297 @@
+{
+ "week": "2025-W01",
+ "from": "2024-12-30",
+ "to": "2025-01-05",
+ "fetched": "2026-12-04T15:26:25+00:00",
+ "final": true,
+ "total": 630,
+ "api_total": 630,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2412.20846",
+   "t": "Are LLMs Really Not Knowledgeable? Mining the Submerged Knowledge in LLMs' Memory",
+   "d": "2024-12-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…bases, but often underperform on question answering (QA) tasks due to hallucinations and uncertainty. While prior work attributes these failures to knowle…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2412.20995",
+   "t": "KARPA: A Training-free Method of Adapting Knowledge Graph as References for Large Language Model's Reasoning Path Aggregation",
+   "d": "2024-12-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…performance across a variety of tasks, yet they are often affected by hallucinations and the timeliness of knowledge. Leveraging knowledge graphs (KGs) as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.00097",
+   "t": "CaseSumm: A Large-Scale Dataset for Long-Context Summarization from U.S. Supreme Court Opinions",
+   "d": "2024-12-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rast, human expert annotators indicate that Mistral summaries contain hallucinations. The annotators consistently rank GPT-4 summaries as clearer and exhi…",
+      "…onal automatic metrics. Furthermore, our analysis identifies specific hallucinations in generated summaries, including precedent citation errors and misre…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.00223",
+   "t": "CancerKG.ORG A Web-scale, Interactive, Verifiable Knowledge Graph-LLM Hybrid for Assisting with Optimal Cancer Treatment and Care",
+   "d": "2024-12-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…, KG or a search-engine in isolation. LLMs as is are known to exhibit hallucinations and catastrophic forgetting as well as are trained on outdated corpor…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.00269",
+   "t": "A review of faithfulness metrics for hallucination assessment in Large Language Models",
+   "d": "2024-12-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "A review of faithfulness metrics for hallucination assessment in Large Language Models. This review examines the means w…",
+      "…th human judgement. The means with which other studies have mitigated hallucinations is discussed, with both retrieval augmented generation (RAG) and prom…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.00830",
+   "t": "LLM+AL: Bridging Large Language Models and Action Languages for Complex Reasoning about Actions",
+   "d": "2025-01-01",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…e knowledge generation alongside the action language's proficiency in automated reasoning based on encoded knowledge. We compare LLM+AL against state-of-the-ar…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.00954",
+   "t": "Enhancing Early Diabetic Retinopathy Detection through Synthetic DR1 Image Generation: A StyleGAN3 Approach",
+   "d": "2025-01-01",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…on (EQ-T) and rotation (EQ-R). Qualitative assessments included Human Turing tests, where trained ophthalmologists evaluated the realism of synthetic im…",
+      "…e interval - 20.83 to 21.56) derived from bootstrap resampling. Human Turing tests demonstrated the model's ability to produce highly realistic images,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01059",
+   "t": "Dynamic Attention-Guided Context Decoding for Mitigating Context Faithfulness Hallucinations in Large Language Models",
+   "d": "2025-01-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Attention-Guided Context Decoding for Mitigating Context Faithfulness Hallucinations in Large Language Models. Large language models (LLMs) often exhibit…",
+      "…dels. Large language models (LLMs) often exhibit Context Faithfulness Hallucinations, where outputs deviate from retrieved information due to incomplete c…",
+      "…ysis reveals a strong correlation between token-level uncertainty and hallucinations. We hypothesize that attention mechanisms inherently encode context u…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01246",
+   "t": "Large Language Model-Enhanced Symbolic Reasoning for Knowledge Base Completion",
+   "d": "2025-01-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ity, while LLMs provide strong semantic understanding yet suffer from hallucinations. With the aim of combining LLMs' understanding capability with the lo…",
+      "…es that are helpful for inferring missing facts. To effectively avoid hallucination in LLMs' generations, these proposed rules are further refined by a R…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01306",
+   "t": "Think More, Hallucinate Less: Mitigating Hallucinations via Dual Process of Fast and Slow Thinking",
+   "d": "2025-01-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Think More, Hallucinate Less: Mitigating Hallucinations via Dual Process of Fast and Slow Thi…",
+      "Think More, Hallucinate Less: Mitigating Hallucinations via Dual Process of Fast and Slow Thinking. Large language models (LL…",
+      "…odels (LLMs) demonstrate exceptional capabilities, yet still face the hallucination issue. Typical text generation approaches adopt an auto-regressive ge…",
+      "…to enable an explicit slow thinking generation process for mitigating hallucinations of LLMs during inference. Specifically, HaluSearch frames text genera…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02020",
+   "t": "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection",
+   "d": "2025-01-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection. Large Language Models (LLMs) are prone to hallucination wi…",
+      "…or Hallucination Detection. Large Language Models (LLMs) are prone to hallucination with non-factual or unfaithful statements, which undermines the appli…",
+      "…in real-world scenarios. Recent researches focus on uncertainty-based hallucination detection, which utilizes the output probability of LLMs for uncertai…",
+      "…ens and sentences are not well studied, which limits the detection of hallucination that spans over multiple tokens and sentences in the passage. In this…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01535",
+   "t": "A Metasemantic-Metapragmatic Framework for Taxonomizing Multimodal Communicative Alignment",
+   "d": "2025-01-02",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "…ified by American logician and pragmatist philosopher Charles Sanders Peirce: iconic (sensory and perceptual qualities), indexical (contextual and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01588",
+   "t": "(WhyPHI) Fine-Tuning PHI-3 for Multiple-Choice Question Answering: Methodology, Results, and Challenges",
+   "d": "2025-01-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g LLMs to handle MCQ tasks effectively remains challenging due to the hallucinations and unclear prompts. This work explores the potential of Microsoft's…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02031",
+   "t": "CarbonChat: Large Language Model-Based Corporate Carbon Emission Analysis and Climate Knowledge Q&A System",
+   "d": "2025-01-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…es.Finally, through a multi-layer chunking mechanism, timestamps, and hallucination detection features, the accuracy and verifiability of the analysis re…",
+      "…uracy and verifiability of the analysis results are ensured, reducing hallucination rates and enhancing the precision of the responses."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01711",
+   "t": "LLMs & Legal Aid: Understanding Legal Needs Exhibited Through User Queries",
+   "d": "2025-01-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…. Unlike studies that primarily focus on the accuracy, factuality, or hallucination tendencies of large language models (LLMs), our analysis focuses on t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.01926",
+   "t": "Cross-Modal Attention Calibration for LVLM Hallucination Mitigation",
+   "d": "2025-01-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Cross-Modal Attention Calibration for LVLM Hallucination Mitigation. Large vision-language models (LVLMs) have shown remarkabl…",
+      "…erstanding. Despite their success, LVLMs still suffer from generating hallucinations in complex generation tasks, leading to inconsistencies between visua…",
+      "…e overreliance on language priors. However, these approaches overlook hallucinations stemming from position bias and spurious inter-modality correlations.…",
+      "…propose a Cross-Modal Attention Calibration (CMAC) method to mitigate hallucinations in LVLMs in a training-free manner. In this method, we design an Inte…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02189",
+   "t": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+   "d": "2025-01-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…influential benchmarks, and the major open challenges that remain in hallucination, safety, efficiency, data quality, and multimodal alignment."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02368",
+   "t": "Enhancing Workplace Productivity and Well-being Using AI Agent",
+   "d": "2025-01-04",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…osed approaches ensure alignment with human ethical standards through value alignment models and Hierarchical Reinforcement Learning (HRL) for autonomous t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02460",
+   "t": "Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications",
+   "d": "2025-01-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ng, and consumer health inquiry support. However, they often generate hallucinations due to limited medical knowledge. Incorporating external knowledge is…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02518",
+   "t": "CHAIR -- Classifier of Hallucination as Improver",
+   "d": "2025-01-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CHAIR -- Classifier of Hallucination as Improver. In this work, we introduce CHAIR (Classifier of Hallucin…",
+      "…cination as Improver. In this work, we introduce CHAIR (Classifier of Hallucination As ImproveR), a supervised framework for detecting hallucinations by…",
+      "…r of Hallucination As ImproveR), a supervised framework for detecting hallucinations by analyzing internal logits from each layer of every token. Our meth…",
+      "…and slope-from the token logits across all layers, enabling effective hallucination detection without overfitting. Experiments on TruthfulQA and MMLU dat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.03277",
+   "t": "HonkaiChat: Companions from Anime that feel alive!",
+   "d": "2025-01-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ntly improve conversational engagement and naturalness while reducing hallucinations. This paper explores the application of this approach in creating lif…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.02531",
+   "t": "Towards New Benchmark for AI Alignment & Sentiment Analysis in Socially Important Issues: A Comparative Study of Human and LLMs in the Context of AGI",
+   "d": "2025-01-05",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Towards New Benchmark for AI Alignment & Sentiment Analysis in Socially Important Issues: A Comparative Stud…",
+      "…turally grounded assessments of AI systems, we introduce the Societal AI Alignment and Sentiment Benchmark (SAAS-AI), which leverages multidimensional p…",
+      "…such as the EU AI Act, by providing robust, actionable insights into AI alignment with human values, public sentiment, and ethical norms at both nation…"
+     ]
+    }
+   }
+  }
+ ]
+}

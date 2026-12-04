@@ -1,0 +1,231 @@
+{
+ "week": "2024-W02",
+ "from": "2024-01-08",
+ "to": "2024-01-14",
+ "fetched": "2026-12-04T15:00:47+00:00",
+ "final": true,
+ "total": 585,
+ "api_total": 585,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2401.06792",
+   "t": "LightHouse: A Survey of AGI Hallucination",
+   "d": "2024-01-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "LightHouse: A Survey of AGI Hallucination. With the development of artificial intelligence, large-scale models…",
+      "…ome increasingly intelligent. However, numerous studies indicate that hallucinations within these large models are a bottleneck hindering the development…",
+      "…effort is being invested in the AGI (Artificial General Intelligence) hallucination research. Previous explorations have been conducted in researching ha…",
+      "…on research. Previous explorations have been conducted in researching hallucinations within LLMs (Large Language Models). As for multimodal AGI, research…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.03999",
+   "t": "Polynomial Precision Dependence Solutions to Alignment Research Center Matrix Completion Problems",
+   "d": "2024-01-08",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…about different quantities of deep neural networks in the interest of AI alignment. Our solutions involve reframing the matrix completion problems as a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.05443",
+   "t": "LLM4PLC: Harnessing Large Language Models for Verifiable Programming of PLCs in Industrial Control Systems",
+   "d": "2024-01-08",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…usage of LoRAs. We validate this system using a FischerTechnik Manufacturing TestBed (MFTB), illustrating how LLMs can evolve from generating structurally…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.06796",
+   "t": "AI Hallucinations: A Misnomer Worth Clarifying",
+   "d": "2024-01-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "AI Hallucinations: A Misnomer Worth Clarifying. As large language models continue to ad…",
+      "…e been shown to suffer from a problematic phenomenon termed often as \"hallucination.\" However, with AI's increasing presence across various domains inclu…",
+      "…udy, we conducted a systematic review to identify papers defining \"AI hallucination\" across fourteen databases. We present and analyze definitions obtain…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.04507",
+   "t": "TechGPT-2.0: A large language model project to solve the task of knowledge graph construction",
+   "d": "2024-01-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…. These enhancements also fortified the model's adeptness in handling hallucinations, unanswerable queries, and lengthy texts. This report provides a comp…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2402.01651",
+   "t": "Informed AI Regulation: Comparing the Ethical Frameworks of Leading LLM Chatbots Using an Ethics-Based Audit to Assess Moral Reasoning and Normative Values",
+   "d": "2024-01-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…t challenges the models with ethical dilemmas in order to probe human-AI alignment. The ethical scenarios are designed to require a decision in which th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.04700",
+   "t": "Model Editing Harms General Abilities of Large Language Models: Regularization to the Rescue",
+   "d": "2024-01-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…the large language models (LLMs) with updated knowledge to alleviate hallucinations without resource-intensive retraining. While current model editing me…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.08672",
+   "t": "Concept Alignment",
+   "d": "2024-01-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Concept Alignment. Discussion of AI alignment (alignment between humans and AI systems) has focused on value alignm…",
+      "…AI alignment (alignment between humans and AI systems) has focused on value alignment, broadly referring to creating AI systems that share human values. We…",
+      "…and deep learning to explain the need for concept alignment, not just value alignment, between humans and machines. We summarize existing accounts of how h…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.04952",
+   "t": "Can AI Write Classical Chinese Poetry like Humans? An Empirical Study Inspired by Turing Test",
+   "d": "2024-01-10",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…Classical Chinese Poetry like Humans? An Empirical Study Inspired by Turing Test. Some argue that the essence of humanity, such as creativity and sent…",
+      "…uestion, we propose ProFTAP, a novel evaluation framework inspired by Turing test to assess AI's poetry writing capability. We apply it on current larg…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.05787",
+   "t": "Chain of Evidences and Evidence to Generate: Prompting for Context Grounded and Retrieval Augmented Reasoning",
+   "d": "2024-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g (CR) etc.,) suffer from limitations like limited context grounding, hallucination/inconsistent output generation, and iterative sluggishness. To overco…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.05827",
+   "t": "Hallucination Benchmark in Medical Visual Question Answering",
+   "d": "2024-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Benchmark in Medical Visual Question Answering. The recent success of…",
+      "…r healthcare. However, these models are not extensively tested on the hallucination phenomenon in clinical settings. Here, we created a hallucination ben…",
+      "…the hallucination phenomenon in clinical settings. Here, we created a hallucination benchmark of medical images paired with question-answer sets and cond…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.05856",
+   "t": "Seven Failure Points When Engineering a Retrieval Augmented Generation System",
+   "d": "2024-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ght answer using an LLM. RAG systems aim to: a) reduce the problem of hallucinated responses from LLMs, b) link sources/references to generated response…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.05930",
+   "t": "SH2: Self-Highlighted Hesitation Helps You Decode More Truthfully",
+   "d": "2024-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erformance in text generation. However, LLMs are still suffering from hallucinations. In this work, we propose an inference-time method, Self-Highlighted…",
+      "…s, can effectively help LLMs elicit factual knowledge and distinguish hallucinated contexts. Significant and consistent improvements are achieved by SH2…",
+      "…re achieved by SH2 for LLaMA-7b, LLaMA2-7b and Mistral-7b on multiple hallucination tasks."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.06210",
+   "t": "Learning Unsupervised Semantic Document Representation for Fine-grained Aspect-based Sentiment Analysis",
+   "d": "2024-01-11",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…nt Analysis. Document representation is the core of many NLP tasks on machine understanding. A general representation learned in an unsupervised manner reserves…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.06256",
+   "t": "A Universal Knowledge Model and Cognitive Architecture for Prototyping AGI",
+   "d": "2024-01-11",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…s. As components, the cognitive architecture being developed includes machine consciousness, machine subconsciousness, blocks of interaction with the external en…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.06855",
+   "t": "Fine-grained Hallucination Detection and Editing for Language Models",
+   "d": "2024-01-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Fine-grained Hallucination Detection and Editing for Language Models. Large language models (LMs…",
+      "…ls (LMs) are prone to generate factual errors, which are often called hallucinations. In this paper, we introduce a comprehensive taxonomy of hallucinatio…",
+      "…llucinations. In this paper, we introduce a comprehensive taxonomy of hallucinations and argue that hallucinations manifest in diverse forms, each requiri…",
+      "…e introduce a comprehensive taxonomy of hallucinations and argue that hallucinations manifest in diverse forms, each requiring varying degrees of careful…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.08694",
+   "t": "Combining Confidence Elicitation and Sample-based Methods for Uncertainty Quantification in Misinformation Mitigation",
+   "d": "2024-01-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…misinformation mitigation. However, existing approaches struggle with hallucinations and overconfident predictions. We propose an uncertainty quantificati…"
+     ]
+    }
+   }
+  }
+ ]
+}

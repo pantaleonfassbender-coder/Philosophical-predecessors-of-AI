@@ -1,0 +1,264 @@
+{
+ "week": "2024-W37",
+ "from": "2024-09-09",
+ "to": "2024-09-15",
+ "fetched": "2026-12-04T15:17:47+00:00",
+ "final": true,
+ "total": 776,
+ "api_total": 776,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2409.05923",
+   "t": "$\\mathbb{USCD}$: Improving Code Generation of LLMs by Uncertainty-Aware Selective Contrastive Decoding",
+   "d": "2024-09-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n remarkable capabilities in code generation. However, the effects of hallucinations (e.g., output noise) make it particularly challenging for LLMs to gen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.14565",
+   "t": "Combating Spatial Disorientation in a Dynamic Self-Stabilization Task Using AI Assistants",
+   "d": "2024-09-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…rcement learning and deep learning models to offer corrective cues if loss of control is predicted. Digital twins and assistant models then co-performed a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.06741",
+   "t": "Generative AI for Requirements Engineering: A Systematic Literature Review",
+   "d": "2024-09-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…(6.8%) underexplored. Three core challenges: reproducibility (66.8%), hallucinations (63.4%), and interpretability (57.1%) form a tightly interlinked tria…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.06601",
+   "t": "LaMsS: When Large Language Models Meet Self-Skepticism",
+   "d": "2024-09-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "LaMsS: When Large Language Models Meet Self-Skepticism. Hallucination is a major challenge for large language models (LLMs), preventing the…",
+      "…seful for LLMs to self-cognition, self-reflection and alleviate their hallucinations. Inspired by this consideration, we propose a novel approach called L…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.13740",
+   "t": "Language agents achieve superhuman synthesis of scientific knowledge",
+   "d": "2024-09-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…human synthesis of scientific knowledge. Language models are known to hallucinate incorrect information, and it is unclear if they are sufficiently acc…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.06672",
+   "t": "Insuring Uninsurable Risks from AI: Government as Insurer of Last Resort",
+   "d": "2024-09-10",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…hat AI systems will sooner or later pose uninsurable risks, including existential risks. This creates an extreme judgment-proof problem: few if any parties…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.06691",
+   "t": "Geometric-Averaged Preference Optimization for Soft Preference Labels",
+   "d": "2024-09-10",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…eference Optimization for Soft Preference Labels. Many algorithms for aligning LLMs with human preferences assume that human preferences are binary and deterministic. However,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07131",
+   "t": "Reranking Laws for Language Generation: A Communication-Theoretic Perspective",
+   "d": "2024-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ge models (LLMs) are used safely, one must reduce their propensity to hallucinate or to generate unacceptable answers. A simple and often used strategy…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07314",
+   "t": "MEDIC: Comprehensive Evaluation of Leading Indicators for LLM Safety and Utility in Clinical Applications",
+   "d": "2024-09-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…xamination Framework (CEF), which quantifies information fidelity and hallucination rates without reliance on reference texts. Our evaluation across a he…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07335",
+   "t": "Explanation, Debate, Align: A Weak-to-Strong Framework for Language Model Generalization",
+   "d": "2024-09-11",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ement of artificial intelligence systems has brought the challenge of AI alignment to the forefront of research, particularly in complex decision-making…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07656",
+   "t": "Passed the Turing Test: Living in Turing Futures",
+   "d": "2024-09-11",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Passed the Turing Test: Living in Turing Futures. The world has seen the emergence of machin…",
+      "…appear human-like in conversation. This means that they can pass the Turing test, and that we are now living in one of many possible Turing futures wh…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07732",
+   "t": "Large Language Models are Pattern Matchers: Editing Semi-Structured and Structured Documents with ChatGPT",
+   "d": "2024-09-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ation, as it may contribute to understanding the processes leading to hallucinations in LLMs."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.07985",
+   "t": "Games for AI Control: Models of Safety Evaluations of AI Deployment Protocols",
+   "d": "2024-09-12",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Games for AI Control: Models of Safety Evaluations of AI Deployment Protocols. To evaluate…",
+      "…the safety and usefulness of deployment protocols for untrusted AIs, AI Control uses a red-teaming exercise played between a protocol designer and an…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2410.00004",
+   "t": "Retro-li: Small-Scale Retrieval Augmented Generation Supporting Noisy Similarity Searches and Domain Shift Generalization",
+   "d": "2024-09-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…own to improve language modeling capabilities and reduce toxicity and hallucinations by retrieving from a database of non-parametric memory containing tri…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.08435",
+   "t": "When Context Leads but Parametric Memory Follows in Large Language Models",
+   "d": "2024-09-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e-consistent scenarios. Additionally, we also study their tendency to hallucinate under varying context sizes. Our findings reveal consistent patterns…",
+      "…(around 70%) and parametric (around 30%) knowledge, and a decrease in hallucinations with increasing context. These insights highlight the importance of m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.09318",
+   "t": "ODE: Open-Set Evaluation of Hallucinations in Multimodal Large Language Models",
+   "d": "2024-09-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "ODE: Open-Set Evaluation of Hallucinations in Multimodal Large Language Models. Hallucination poses a persistent…",
+      "…Set Evaluation of Hallucinations in Multimodal Large Language Models. Hallucination poses a persistent challenge for multimodal large language models (ML…",
+      "…language models (MLLMs). However, existing benchmarks for evaluating hallucinations are generally static, which may overlook the potential risk of data c…",
+      "…ropose ODE, an open-set, dynamic protocol designed to evaluate object hallucinations in MLLMs at both the existence and attribute levels. ODE employs a gr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.09493",
+   "t": "Hacking, The Lazy Way: LLM Augmented Pentesting",
+   "d": "2024-09-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…our implementation of Retrieval-Augmented Generation (RAG) minimizes hallucinations and ensures the tool remains aligned with the latest cybersecurity te…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.09586",
+   "t": "ValueCompass: A Framework for Measuring Contextual Value Alignment Between Human and LLMs",
+   "d": "2024-09-15",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "ValueCompass: A Framework for Measuring Contextual Value Alignment Between Human and LLMs. As AI systems become more advanced, ensuring…",
+      "…ogical theory and a systematic review, to identify and evaluate human-AI alignment. We apply ValueCompass to measure the value alignment of humans and l…",
+      "…and evaluate human-AI alignment. We apply ValueCompass to measure the value alignment of humans and large language models (LLMs) across four real-world sce…",
+      "…lues differ across scenarios, highlighting the need for context-aware AI alignment strategies. This work provides valuable insights into the design spac…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.09629",
+   "t": "Confidence Estimation for LLM-Based Dialogue State Tracking",
+   "d": "2024-09-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ystems based on large language models (LLMs), especially for reducing hallucination and preventing over-reliance. In this work, we provide an exhaustive…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.09748",
+   "t": "Explore the Hallucination on Low-level Perception for MLLMs",
+   "d": "2024-09-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Explore the Hallucination on Low-level Perception for MLLMs. The rapid development of Multi-mod…",
+      "…sual perception and understanding. However, these models also exhibit hallucinations, which limit their reliability as AI systems, especially in tasks inv…",
+      "…olving low-level visual perception and understanding. We believe that hallucinations stem from a lack of explicit self-awareness in these models, which di…"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "week": "2023-W28",
+ "from": "2023-07-10",
+ "to": "2023-07-16",
+ "fetched": "2026-12-04T14:48:54+00:00",
+ "final": true,
+ "total": 517,
+ "api_total": 517,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2307.04481",
+   "t": "Digital Modeling for Everyone: Exploring How Novices Approach Voice-Based 3D Modeling",
+   "d": "2023-07-10",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…ental models in voice-based 3D modeling by conducting a high-fidelity Wizard of Oz study with 22 participants. We performed a thematic analysis of the c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04507",
+   "t": "Improving Factuality of Abstractive Summarization via Contrastive Reward Learning",
+   "d": "2023-07-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…bstractive summarization models often generate summaries that contain hallucinated or contradictory information. In this paper, we propose a simple but…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04518",
+   "t": "On the Computational Modeling of Meaning: Embodied Cognition Intertwined with Emotion",
+   "d": "2023-07-10",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "On the Computational Modeling of Meaning: Embodied Cognition Intertwined with Emotion. This document chronicles this author's atte…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04895",
+   "t": "Learning to Solve Constraint Satisfaction Problems with Recurrent Transformer",
+   "d": "2023-07-10",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…isual constraint reasoning problems while successfully addressing the symbol grounding problem. We also show how to leverage deductive knowledge of discrete…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.05006",
+   "t": "Improving RNN-Transducers with Acoustic LookAhead",
+   "d": "2023-07-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e model vulnerable to strong LM biasing which manifests as multi-step hallucination of text without acoustic evidence. In this paper we propose LookAhead…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07526",
+   "t": "Can I say, now machines can think?",
+   "d": "2023-07-11",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…to evaluate machines' cognitive capabilities. We have concluded that Turing Test is a critical aspect of evaluating machines' ability. However, there…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.05300",
+   "t": "Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration",
+   "d": "2023-07-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…experimental results demonstrate that SPP effectively reduces factual hallucination, and maintains strong reasoning capabilities. Additionally, comparati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.05779",
+   "t": "Neural Machine Translation Data Generation and Augmentation using ChatGPT",
+   "d": "2023-07-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…consuming. We investigate an alternative to manual parallel corpora - hallucinated parallel corpora created by generative language models. Although thes…",
+      "…t two key findings - despite a lack of diversity in their output, the hallucinated data improves the translation signal, even when the domain clashes wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.12402",
+   "t": "ChatGPT and Bard Responses to Polarizing Questions",
+   "d": "2023-07-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…etimes produce text that is convincing, but often incorrect, known as hallucinations. As such, their use can distort scientific facts and spread misinform…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.06865",
+   "t": "Effective Prompt Extraction from Language Models",
+   "d": "2023-07-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…an extracted prompt is the actual secret prompt, rather than a model hallucination. Prompt extraction from real systems such as Claude 3 and ChatGPT fur…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07047",
+   "t": "Does Collaborative Human-LM Dialogue Generation Help Information Extraction from Human Dialogues?",
+   "d": "2023-07-13",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…dialogues in real applications can be much more complex than existing Wizard-of-Oz collections, preventing successful domain transfer. To support inform…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07697",
+   "t": "Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph",
+   "d": "2023-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hieved significant success in various tasks, they often struggle with hallucination problems, especially in scenarios requiring deep and responsible reas…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07742",
+   "t": "SINC: Self-Supervised In-Context Learning for Vision-Language Tasks",
+   "d": "2023-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…herit issues in the language domain, such as template sensitivity and hallucination. Also, the scale of these language models raises a significant demand…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07924",
+   "t": "ChatDev: Communicative Agents for Software Development",
+   "d": "2023-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…municate (via chat chain) and how to communicate (via communicative dehallucination). These agents actively contribute to the design, coding, and testing…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.07951",
+   "t": "MinT: Boosting Generalization in Mathematical Reasoning via Multi-View Fine-Tuning",
+   "d": "2023-07-16",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ur multi-view training paradigm could inspire future studies in other machine reasoning domains."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.10236",
+   "t": "Look Before You Leap: An Exploratory Study of Uncertainty Measurement for Large Language Models",
+   "d": "2023-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erroneous generations, such as false predictions, misinformation, and hallucination made by LLMs, have also raised severe concerns for the trustworthines…"
+     ]
+    }
+   }
+  }
+ ]
+}

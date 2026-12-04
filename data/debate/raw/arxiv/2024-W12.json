@@ -1,0 +1,245 @@
+{
+ "week": "2024-W12",
+ "from": "2024-03-18",
+ "to": "2024-03-24",
+ "fetched": "2026-12-04T15:05:15+00:00",
+ "final": true,
+ "total": 849,
+ "api_total": 849,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2403.11509",
+   "t": "DEE: Dual-stage Explainable Evaluation Method for Text Generation",
+   "d": "2024-03-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…oy generative systems. The dataset concerns newly emerged issues like hallucination and toxicity, thereby broadening the scope of DEE's evaluation criter…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.11886",
+   "t": "QueryAgent: A Reliable and Efficient Reasoning Framework with Environmental Feedback-based Self-Correction",
+   "d": "2024-03-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…isting methods fall short in terms of reliability and efficiency when hallucinations are encountered. In this paper, we address these challenges with a fr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12227",
+   "t": "Analyzing-Evaluating-Creating: Assessing Computational Thinking and Problem Solving in Visual Programming Domains",
+   "d": "2024-03-18",
+   "m": {
+    "originate": {
+     "theme": [
+      "…ical relevance, these tests are limited in how they measure students' computational creativity, a crucial ability when applying CT and problem solving in real-world…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12244",
+   "t": "Zero-Shot Multi-task Hallucination Detection",
+   "d": "2024-03-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Zero-Shot Multi-task Hallucination Detection. In recent studies, the extensive utilization of large lang…",
+      "…vance to specific tasks. This has revealed a prevalent issue known as hallucination, an emergent condition in the model where generated text lacks faithf…",
+      "…iates from the evaluation criteria. In this study, we formally define hallucination and propose a framework for its quantitative detection in a zero-shot…",
+      "…at model outputs entail task and sample specific inputs. In detecting hallucinations, our solution achieves an accuracy of 0.78 in a model-aware setting a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12582",
+   "t": "AlphaFin: Benchmarking Financial Analysis with Retrieval-Augmented Stock-Chain Framework",
+   "d": "2024-03-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…limited integration with real-time knowledge, LLMs still suffer from hallucinations and are unable to keep up with the latest information. To tackle thes…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12678",
+   "t": "Empowering Air Travelers: A Chatbot for Canadian Air Passenger Rights",
+   "d": "2024-03-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tanding complex user inputs, and delivering accurate answers, free of hallucinations, that passengers can rely on for making informed decisions. A user st…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12805",
+   "t": "Contextual Moral Value Alignment Through Context-Based Aggregation",
+   "d": "2024-03-19",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Contextual Moral Value Alignment Through Context-Based Aggregation. Developing value-aligned AI agents…",
+      "…rtance. In this paper, we propose a system that does contextual moral value alignment based on contextual aggregation. Here, aggregation is defined as the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.12881",
+   "t": "Agent-FLAN: Designing Data and Methods of Effective Agent Tuning for Large Language Models",
+   "d": "2024-03-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…aches have side-effects when improving agent abilities by introducing hallucinations. Based on the above findings, we propose Agent-FLAN to effectively Fi…",
+      "…ively constructed negative samples, Agent-FLAN greatly alleviates the hallucination issues based on our established evaluation benchmark. Besides, it con…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.13313",
+   "t": "Polaris: A Safety-focused LLM Constellation Architecture for Healthcare",
+   "d": "2024-03-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…on healthcare tasks performed by nurses to increase safety and reduce hallucinations. We develop a sophisticated training protocol for iterative co-traini…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.13513",
+   "t": "What if...?: Thinking Counterfactual Keywords Helps to Mitigate Hallucination in Large Multi-modal Models",
+   "d": "2024-03-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "What if...?: Thinking Counterfactual Keywords Helps to Mitigate Hallucination in Large Multi-modal Models. This paper presents a way of enhancing t…",
+      "…cing the reliability of Large Multi-modal Models (LMMs) in addressing hallucination, where the models generate cross-modal inconsistent responses. Withou…",
+      "…esponses that span a wider contextual scene understanding, mitigating hallucinatory outputs. We further introduce Plausibility Verification Process (PVP)…",
+      "…odels, corroborate that counterfactual thinking significantly reduces hallucination and helps to broaden contextual understanding based on true visual cl…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.14003",
+   "t": "Multi-Modal Hallucination Control by Visual Information Grounding",
+   "d": "2024-03-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Multi-Modal Hallucination Control by Visual Information Grounding. Generative Vision-Language M…",
+      "…input image. We investigate this phenomenon, usually referred to as \"hallucination\" and show that it stems from an excessive reliance on the language pr…",
+      "…ecreases, and this behavior strongly correlates with the emergence of hallucinations. To reduce hallucinations, we introduce Multi-Modal Mutual-Informatio…",
+      "…r strongly correlates with the emergence of hallucinations. To reduce hallucinations, we introduce Multi-Modal Mutual-Information Decoding (M3ID), a new s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.14238",
+   "t": "Reinforcement Learning from Reflective Feedback (RLRF): Aligning and Improving LLMs via Fine-Grained Self-Reflection",
+   "d": "2024-03-21",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…LLMs via Fine-Grained Self-Reflection. Despite the promise of RLHF in aligning LLMs with human preferences, it often leads to superficial alignment, prioritizing stylistic chan…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.14578",
+   "t": "RAmBLA: A Framework for Evaluating the Reliability of LLMs as Assistants in the Biomedical Domain",
+   "d": "2024-03-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cal domain. We identify prompt robustness, high recall, and a lack of hallucinations as necessary criteria for this use case. We design shortform tasks an…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.15048",
+   "t": "Make VLM Recognize Visual Hallucination on Cartoon Character Image with Pose Information",
+   "d": "2024-03-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Make VLM Recognize Visual Hallucination on Cartoon Character Image with Pose Information. Leveraging large-sc…",
+      "…video editing, 3D reconstruction. However, semantic structural visual hallucinations involving perceptually severe defects remain a concern, especially in…",
+      "…R) such as cartoons and pixelization-style character. To detect these hallucinations in NPR, We propose a novel semantic structural hallucination detectio…",
+      "…t these hallucinations in NPR, We propose a novel semantic structural hallucination detection system using Vision-Language Model (VLM). Our approach is t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.15297",
+   "t": "Sphere Neural-Networks for Rational Reasoning",
+   "d": "2024-03-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…lm of rational reasoning and cause LLMs to be trapped in the swamp of hallucination."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.15585",
+   "t": "MedPromptX: Grounded Multimodal Prompting for Chest X-ray Diagnosis",
+   "d": "2024-03-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…r extensive training of MLLMs while effectively tackling the issue of hallucination. Nevertheless, the process of determining the optimal number of few-s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2406.08492",
+   "t": "ASI as the New God: Technocratic Theocracy",
+   "d": "2024-03-23",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…s Artificial General Intelligence edges closer to reality, Artificial Superintelligence does too. This paper argues that ASI's unparalleled capabilities migh…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2403.16167",
+   "t": "ESREAL: Exploiting Semantic Reconstruction to Mitigate Hallucinations in Vision-Language Models",
+   "d": "2024-03-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "ESREAL: Exploiting Semantic Reconstruction to Mitigate Hallucinations in Vision-Language Models. Hallucinations in vision-language models p…",
+      "…Reconstruction to Mitigate Hallucinations in Vision-Language Models. Hallucinations in vision-language models pose a significant challenge to their relia…",
+      "…ent methods fall short of accurately identifying and mitigating these hallucinations. To address this issue, we introduce ESREAL, a novel unsupervised lea…",
+      "…nsupervised learning framework designed to suppress the generation of hallucinations through accurate localization and penalization of hallucinated tokens…"
+     ]
+    }
+   }
+  }
+ ]
+}

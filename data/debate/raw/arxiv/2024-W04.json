@@ -1,0 +1,285 @@
+{
+ "week": "2024-W04",
+ "from": "2024-01-22",
+ "to": "2024-01-28",
+ "fetched": "2026-12-04T15:01:30+00:00",
+ "final": true,
+ "total": 699,
+ "api_total": 699,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2401.11817",
+   "t": "Hallucination is Inevitable: An Innate Limitation of Large Language Models",
+   "d": "2024-01-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination is Inevitable: An Innate Limitation of Large Language Models. Halluci…",
+      "…ination is Inevitable: An Innate Limitation of Large Language Models. Hallucination has been widely recognized to be a significant drawback for large lan…",
+      "…LMs). There have been many works that attempt to reduce the extent of hallucination. These efforts have mostly been empirical so far, which cannot answer…",
+      "…we formalize the problem and show that it is impossible to eliminate hallucination in LLMs. Specifically, we define a formal world where hallucination i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.11900",
+   "t": "Showing Proofs, Assessing Difficulty with GeoGebra Discovery",
+   "d": "2024-01-22",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ur contribution we describe some on-going improvements concerning the Automated Reasoning Tools developed in GeoGebra Discovery, providing different examples o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.11905",
+   "t": "Considerations on Approaches and Metrics in Automated Theorem Generation/Finding in Geometry",
+   "d": "2024-01-22",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…The pursue of what are properties that can be identified to permit an automated reasoning program to generate and find new and interesting theorems is an inter…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.11906",
+   "t": "Solving with GeoGebra Discovery an Austrian Mathematics Olympiad problem: Lessons Learned",
+   "d": "2024-01-22",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…athematics Olympiad problem: Lessons Learned. We address, through the automated reasoning tools in GeoGebra Discovery, a problem from a regional phase of the A…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.13703",
+   "t": "Solving Some Geometry Problems of the Náboj 2023 Contest with Automated Deduction in GeoGebra Discovery",
+   "d": "2024-01-22",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Solving Some Geometry Problems of the Náboj 2023 Contest with Automated Deduction in GeoGebra Discovery. In this article, we solve some of the geometry…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.12453",
+   "t": "\"The teachers are confused as well\": A Multiple-Stakeholder Ethics Discussion on Large Language Models in Computing Education",
+   "d": "2024-01-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…l issues that directly impact them, such as inaccurate LLM responses, hallucinations, biases, privacy leakage, and academic integrity issues. Participants…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.12491",
+   "t": "Assessing and Understanding Creativity in Large Language Models",
+   "d": "2024-01-23",
+   "m": {
+    "originate": {
+     "theme": [
+      "…thods for assessing such creativity are inadequate. The assessment of LLM creativity needs to consider differences from humans, requiring multi-dimensiona…",
+      "…ponses to diverse prompts and role-play situations. We found that the creativity of LLMs primarily falls short in originality, while excelling in elaboration.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.12846",
+   "t": "How well can a large language model explain business processes as perceived by users?",
+   "d": "2024-01-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…to its capacity to adequately fulfill SAX along with its tendency for hallucination and lack of inherent capacity to reason, we pursued a methodological…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.12863",
+   "t": "KAM-CoT: Knowledge Augmented Multimodal Chain-of-Thoughts Reasoning",
+   "d": "2024-01-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reasoning, the model gains a deeper contextual understanding reducing hallucinations and enhancing the quality of answers. This knowledge-augmented CoT re…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.13086",
+   "t": "Towards Trustable Language Models: Investigating Information Quality of Large Language Models",
+   "d": "2024-01-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…oreover, due to decreased information quality issues, has led towards hallucination, fabricated information. Unreliable information can lead towards flaw…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2402.01695",
+   "t": "Language-Guided World Models: A Model-Based Approach to AI Control",
+   "d": "2024-01-24",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Language-Guided World Models: A Model-Based Approach to AI Control. This paper introduces the concept of Language-Guided World Models (L…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.13275",
+   "t": "Can AI Assistants Know What They Don't Know?",
+   "d": "2024-01-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…to answer questions it does not know is a crucial method for reducing hallucinations and making the assistant truthful. Therefore, in this paper, we ask t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.13311",
+   "t": "ConTextual: Evaluating Context-Sensitive Text-Rich Visual Reasoning in Large Multimodal Models",
+   "d": "2024-01-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g to poor performance including lack of precise visual perception and hallucinations. Our dataset, code, and leaderboard can be found on the project page…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.14192",
+   "t": "How Can Large Language Models Understand Spatial-Temporal Data?",
+   "d": "2024-01-25",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "How Can Large Language Models Understand Spatial-Temporal Data?. While Large Language Models (LLMs) dominate t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15109",
+   "t": "Towards Collective Superintelligence: Amplifying Group IQ using Conversational Swarms",
+   "d": "2024-01-25",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Towards Collective Superintelligence: Amplifying Group IQ using Conversational Swarms. Swarm Intelligence…",
+      "…this technology may provide a viable pathway to building a Collective Superintelligence."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.14493",
+   "t": "K-QA: A Real-World Medical Q&A Benchmark",
+   "d": "2024-01-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…age of essential clinical information in the generated answer and (2) hallucination rate, measuring the number of statements from the physician-curated r…",
+      "…eness of the models, and augmented retrieval is effective in reducing hallucinations. We make K-QA available to to the community to spur research into med…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15328",
+   "t": "Equipping Language Models with Tool Use Capability for Tabular Data Analysis in Finance",
+   "d": "2024-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reasoning capabilities but face challenges like error propagation and hallucination, particularly in specialised areas like finance, where data is hetero…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15378",
+   "t": "Improving LLM Reliability with RAG in Religious Question-Answering: MufassirQAS",
+   "d": "2024-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…em valuable tools for religious education. However, LLMs are prone to hallucinations as they can generate inaccurate or irrelevant information, and these…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15391",
+   "t": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+   "d": "2024-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing relevant knowledge, showing promising potential in mitigating LLM hallucinations and enhancing response quality, thereby facilitating the great adopti…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15449",
+   "t": "Learning to Trust Your Feelings: Leveraging Self-awareness in LLMs for Hallucination Mitigation",
+   "d": "2024-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…earning to Trust Your Feelings: Leveraging Self-awareness in LLMs for Hallucination Mitigation. We evaluate the ability of Large Language Models (LLMs) t…",
+      "…ss their internal knowledge state, a key factor in countering factual hallucination and ensuring reliable application of LLMs. We observe a robust self-a…",
+      "…xpress their internal knowledge during generation, leading to factual hallucinations. We develop an automated hallucination annotation tool, Dreamcatcher,…",
+      "…eneration, leading to factual hallucinations. We develop an automated hallucination annotation tool, Dreamcatcher, which merges knowledge probing and con…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15509",
+   "t": "Style-News: Incorporating Stylized News Generation and Adversarial Verification for Neural Fake News Detection",
+   "d": "2024-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…. With the improvements in generative models, the issues of producing hallucinations in various domains (e.g., law, writing) have been brought to people's…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.15724",
+   "t": "RE-GAINS & EnChAnT: Intelligent Tool Manipulation Systems For Enhanced Query Responses",
+   "d": "2024-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…) currently struggle with tool invocation and chaining, as they often hallucinate or miss essential steps in a sequence. We propose RE-GAINS and EnChAn…"
+     ]
+    }
+   }
+  }
+ ]
+}

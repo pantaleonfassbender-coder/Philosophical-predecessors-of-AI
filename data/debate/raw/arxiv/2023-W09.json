@@ -1,0 +1,63 @@
+{
+ "week": "2023-W09",
+ "from": "2023-02-27",
+ "to": "2023-03-05",
+ "fetched": "2026-12-04T14:40:15+00:00",
+ "final": true,
+ "total": 556,
+ "api_total": 556,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2302.14204",
+   "t": "HalluAudio: Hallucinating Frequency as Concepts for Few-Shot Audio Classification",
+   "d": "2023-02-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HalluAudio: Hallucinating Frequency as Concepts for Few-Shot Audio Classification. Few-shot aud…",
+      "…ke advantage of this special audio format and propose a new method by hallucinating high-frequency and low-frequency parts as structured concepts. Extens…",
+      "…outperforms the baseline by a notable margin. The way that our method hallucinates high-frequency and low-frequency parts also enables its interpretabil…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.14478",
+   "t": "Scenarios and branch points to future machine intelligence",
+   "d": "2023-02-28",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…hine intelligence; 1) the singleton scenario where the first and only super-intelligence acquires a decisive strategic advantage, 2) the multipolar scenario w…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.01076",
+   "t": "Hallucinated Adversarial Control for Conservative Offline Policy Evaluation",
+   "d": "2023-03-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucinated Adversarial Control for Conservative Offline Policy Evaluation. We st…",
+      "…s. To form a conservative estimate of the policy's performance, HAMBO hallucinates worst-case trajectories that the policy may take, within the margin o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.01557",
+   "t": "BenchDirect: A Directed Language Model for Compiler Benchmarks",
+   "d": "2023-03-02",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…hat is difficult to distinguish from human-written code. We conduct a Turing test which shows our models' synthetic benchmarks are labelled as 'human-w…"
+     ]
+    }
+   }
+  }
+ ]
+}

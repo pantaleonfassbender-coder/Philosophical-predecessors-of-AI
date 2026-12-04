@@ -1,0 +1,235 @@
+{
+ "week": "2023-W49",
+ "from": "2023-12-04",
+ "to": "2023-12-10",
+ "fetched": "2026-12-04T14:57:54+00:00",
+ "final": true,
+ "total": 731,
+ "api_total": 731,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2312.10057",
+   "t": "Generative AI in Writing Research Papers: A New Type of Algorithmic Bias and Uncertainty in Scholarly Work",
+   "d": "2023-12-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Furthermore, these models are susceptible to goal misgeneralization, hallucinations, and adversarial attacks such as red teaming prompts -- which can be…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.01701",
+   "t": "Mitigating Fine-Grained Hallucination by Fine-Tuning Large Vision-Language Models with Caption Rewrites",
+   "d": "2023-12-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Mitigating Fine-Grained Hallucination by Fine-Tuning Large Vision-Language Models with Caption Rewrites. La…",
+      "…introduced. However, LVLMs may suffer from different types of object hallucinations. Nevertheless, LVLMs are evaluated for coarse-grained object hallucin…",
+      "…inations. Nevertheless, LVLMs are evaluated for coarse-grained object hallucinations only (i.e., generated objects non-existent in the input image). The f…",
+      "…uation methods. In this paper, we thus focus on reducing fine-grained hallucinations of LVLMs. We propose \\textit{ReCaption}, a framework that consists of…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.01818",
+   "t": "Hybrid Approaches for Moral Value Alignment in AI Agents: a Manifesto",
+   "d": "2023-12-04",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Hybrid Approaches for Moral Value Alignment in AI Agents: a Manifesto. Increasing interest in ensuring the safety…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.02317",
+   "t": "GNN2R: Weakly-Supervised Rationale-Providing Question Answering over Knowledge Graphs",
+   "d": "2023-12-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…stion answering (KGQA) remains essential for producing verifiable and hallucination-resistant answers in many real-world settings where answer trustworth…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.02748",
+   "t": "Compositional Generalization for Data-to-Text Generation",
+   "d": "2023-12-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n combinations of predicates, producing unfaithful descriptions (e.g. hallucinations or omissions). We refer to this issue as compositional generalisation…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.02798",
+   "t": "Weakly Supervised Detection of Hallucinations in LLM Activations",
+   "d": "2023-12-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Weakly Supervised Detection of Hallucinations in LLM Activations. We propose an auditing method to identify whether…",
+      "…dentify whether a large language model (LLM) encodes patterns such as hallucinations in its internal states, which may propagate to downstream tasks. We i…",
+      "…nfirm prior findings of BERT's limited internal capacity for encoding hallucinations, while OPT appears capable of encoding hallucination information inte…",
+      "…ty for encoding hallucinations, while OPT appears capable of encoding hallucination information internally. Importantly, our scanning approach, without p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.03631",
+   "t": "Mitigating Open-Vocabulary Caption Hallucinations",
+   "d": "2023-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Mitigating Open-Vocabulary Caption Hallucinations. While recent years have seen rapid progress in image-conditioned tex…",
+      "…eration, image captioning still suffers from the fundamental issue of hallucinations, namely, the generation of spurious details that cannot be inferred f…",
+      "…ds largely use closed-vocabulary object lists to mitigate or evaluate hallucinations in image captioning, ignoring the long-tailed nature of hallucination…",
+      "…allucinations in image captioning, ignoring the long-tailed nature of hallucinations that occur in practice. To this end, we propose a framework for addre…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.04333",
+   "t": "Is Bigger and Deeper Always Better? Probing LLaMA Across Scales and Layers",
+   "d": "2023-12-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…oning abilities, especially in math problem solving, and helps reduce hallucinations, but only beyond certain size thresholds; (2) In vertical analysis, t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05278",
+   "t": "Lyrics: Boosting Fine-grained Language-Vision Alignment and Comprehension via Semantic-aware Visual Objects",
+   "d": "2023-12-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…om understanding the details of images, leading to irreparable visual hallucinations and factual errors. In this paper, we propose Lyrics, a novel multi-m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05200",
+   "t": "DelucionQA: Detecting Hallucinations in Domain-specific Question Answering",
+   "d": "2023-12-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "DelucionQA: Detecting Hallucinations in Domain-specific Question Answering. Hallucination is a well-known…",
+      "…onQA: Detecting Hallucinations in Domain-specific Question Answering. Hallucination is a well-known phenomenon in text generated by large language models…",
+      "…n in text generated by large language models (LLMs). The existence of hallucinatory responses is found in almost all application scenarios e.g., summariz…",
+      "…bility (e.g., customer-facing assistants), the potential existence of hallucination in LLM-generated text is a critical problem. The amount of hallucinat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05209",
+   "t": "HALO: An Ontology for Representing and Categorizing Hallucinations in Large Language Models",
+   "d": "2023-12-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HALO: An Ontology for Representing and Categorizing Hallucinations in Large Language Models. Recent progress in generative AI, including…",
+      "…the models can be prone to problems such as making information up or `hallucinations', and faulty reasoning on seemingly simple problems. Because of the p…",
+      "…hatGPT, both academic scholars and citizen scientists have documented hallucinations of several different types and severity. Despite this body of work, a…",
+      "…is body of work, a formal model for describing and representing these hallucinations (with relevant meta-data) at a fine-grained level, is still lacking.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05230",
+   "t": "Language Models, Agent Models, and World Models: The LAW for Machine Reasoning and Planning",
+   "d": "2023-12-08",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Language Models, Agent Models, and World Models: The LAW for Machine Reasoning and Planning. Despite their tremendous success in many applications,…",
+      "…capabilities. In this position paper, we present a new perspective of machine reasoning, LAW, that connects the concepts of Language models, Agent models, an…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07559",
+   "t": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+   "d": "2023-12-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Models (LLMs) generalize well across language tasks, but suffer from hallucinations and uninterpretability, making it difficult to assess their accuracy…",
+      "…rieval-Augmented Generation (RAG) models have been proposed to reduce hallucinations and provide provenance for how an answer was generated. Applying such…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.06681",
+   "t": "Steering Llama 2 via Contrastive Activation Addition",
+   "d": "2023-12-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nd negative examples of a particular behavior, such as factual versus hallucinatory responses. During inference, these steering vectors are added at all…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05503",
+   "t": "Aligner: One Global Token is Worth Millions of Parameters When Aligning Large Language Models",
+   "d": "2023-12-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ers. This capacity is substantiated in both instruction following and value alignment tasks. Besides the multiple order-of-magnitude improvement in paramet…",
+      "…romises to motivate new research into LLM mechanism understanding and value alignment."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.05708",
+   "t": "Context Tuning for Retrieval Augmented Generation",
+   "d": "2023-12-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…t augmentation at plan generation, even after tool retrieval, reduces hallucination."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.07579",
+   "t": "Cross Fertilizing Empathy from Brain to Machine as a Value Alignment Strategy",
+   "d": "2023-12-10",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Cross Fertilizing Empathy from Brain to Machine as a Value Alignment Strategy. AI Alignment research seeks to align human and AI goals to…",
+      "…tilizing Empathy from Brain to Machine as a Value Alignment Strategy. AI Alignment research seeks to align human and AI goals to ensure independent acti…"
+     ]
+    }
+   }
+  }
+ ]
+}

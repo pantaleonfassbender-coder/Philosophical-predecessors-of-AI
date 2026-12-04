@@ -1,0 +1,138 @@
+{
+ "week": "2023-W23",
+ "from": "2023-06-05",
+ "to": "2023-06-11",
+ "fetched": "2026-12-04T14:46:54+00:00",
+ "final": true,
+ "total": 812,
+ "api_total": 812,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2306.02843",
+   "t": "Robot Patrol: Using Crowdsourcing and Robotic Systems to Provide Indoor Navigation Guidance to The Visually Impaired",
+   "d": "2023-06-05",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…o their indoor destinations safely and effectively. Findings from the Wizard of Oz experiment of our demo system provide insights into the benefits and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.03024",
+   "t": "PokemonChat: Auditing ChatGPT for Pokémon Universe Knowledge",
+   "d": "2023-06-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…k and if there is an initial phase of information retrieval, but also hallucinates occasionally and is susceptible to adversarial attacks."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.03065",
+   "t": "LibAUC: A Deep Learning Library for X-Risk Optimization",
+   "d": "2023-06-05",
+   "m": {
+    "evolution": {
+     "theme": [
+      "LibAUC: A Deep Learning Library for X-Risk Optimization. This paper introduces the award-winning deep learning (…",
+      "…empirical risk minimization (ERM) framework. Our library is for deep X-risk optimization (DXO) that has achieved great success in solving a varie…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.03415",
+   "t": "Efficient and Interpretable Compressive Text Summarisation with Unsupervised Dual-Agent Reinforcement Learning",
+   "d": "2023-06-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…een the conciseness issue of extractive summarisation and the factual hallucination issue of abstractive summarisation. However, most existing compressiv…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.03601",
+   "t": "The Creative Frontier of Generative AI: Managing the Novelty-Usefulness Tradeoff",
+   "d": "2023-06-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…it that overemphasizing either aspect can lead to limitations such as hallucinations and memorization. Hallucinations, characterized by AI responses conta…",
+      "…pect can lead to limitations such as hallucinations and memorization. Hallucinations, characterized by AI responses containing random inaccuracies or fals…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.03872",
+   "t": "Deductive Verification of Chain-of-Thought Reasoning",
+   "d": "2023-06-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…emphasis on intermediate reasoning steps can inadvertently introduce hallucinations and accumulated errors, thereby limiting models' ability to solve com…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.04031",
+   "t": "Certified Deductive Reasoning with Language Models",
+   "d": "2023-06-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reasoning, models can self-improve, avoiding learning from their own hallucinations. Moreover, bootstrapped models enjoy significant boosts on ReClor, a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.05582",
+   "t": "A newborn embodied Turing test for view-invariant object recognition",
+   "d": "2023-06-08",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "A newborn embodied Turing test for view-invariant object recognition. Recent progress in artificial…",
+      "…raining data. We present an experimental approach-a \"newborn embodied Turing Test\"-that allows newborn animals and machines to be raised in the same en…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.06085",
+   "t": "Trapping LLM Hallucinations Using Tagged Context Prompts",
+   "d": "2023-06-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Trapping LLM Hallucinations Using Tagged Context Prompts. Recent advances in large language model…",
+      "…sophisticated conversation agents. However, these models suffer from \"hallucinations,\" where the model generates false or fabricated information. Addressi…",
+      "…he use of context combined with embedded tags can successfully combat hallucinations within generative language models. To do this, we baseline hallucinat…",
+      "…ucinations within generative language models. To do this, we baseline hallucination frequency in no-context prompt-response pairs using generated URLs as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.06794",
+   "t": "A blind spot for large language models: Supradiegetic linguistic information",
+   "d": "2023-06-11",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…f this framing using ideas from several areas, including linguistics, embodied cognition, cognitive science, mathematics, and history. We propose that conside…"
+     ]
+    }
+   }
+  }
+ ]
+}

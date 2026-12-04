@@ -1,0 +1,194 @@
+{
+ "week": "2023-W45",
+ "from": "2023-11-06",
+ "to": "2023-11-12",
+ "fetched": "2026-12-04T14:55:16+00:00",
+ "final": true,
+ "total": 664,
+ "api_total": 664,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2311.03033",
+   "t": "Beyond Words: A Mathematical Framework for Interpreting Large Language Models",
+   "d": "2023-11-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…mework that clarifies key terms and concepts in LLM research, such as hallucinations, alignment, self-verification and chain-of-thought reasoning. The Hex…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.03250",
+   "t": "Instructed Language Models with Retrievers Are Powerful Entity Linkers",
+   "d": "2023-11-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…t the generative nature still makes the generated content suffer from hallucinations, thus unsuitable for entity-centric tasks like entity linking (EL) re…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.03287",
+   "t": "Holistic Analysis of Hallucination in GPT-4V(ision): Bias and Interference Challenges",
+   "d": "2023-11-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Holistic Analysis of Hallucination in GPT-4V(ision): Bias and Interference Challenges. While GPT-4V(isio…",
+      "…ively models both visual and textual information simultaneously, it's hallucination behavior has not been systematically assessed. To bridge this gap, we…",
+      "…ark is designed to evaluate and shed light on the two common types of hallucinations in visual language models: bias and interference. Here, bias refers t…",
+      "…: bias and interference. Here, bias refers to the model's tendency to hallucinate certain types of responses, possibly due to imbalance in its training…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.03672",
+   "t": "CBSiMT: Mitigating Hallucination in Simultaneous Machine Translation with Weighted Prefix-to-Prefix Training",
+   "d": "2023-11-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CBSiMT: Mitigating Hallucination in Simultaneous Machine Translation with Weighted Prefix-to-Prefix Tr…",
+      "…s, misaligned prefix pairs would make SiMT models suffer from serious hallucination problems, i.e. target outputs that are unfaithful to source inputs. S…",
+      "…anslation (CBSiMT) framework, which uses model confidence to perceive hallucination tokens and mitigates their negative impact with weighted prefix-to-pr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.03734",
+   "t": "Leveraging Structured Information for Explainable Multi-hop Question Answering and Reasoning",
+   "d": "2023-11-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hallenges still remain: such as struggling with inaccurate reasoning, hallucinations, and lack of interpretability. On the other hand, information extract…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.04155",
+   "t": "Black-Box Prompt Optimization: Aligning Large Language Models without Model Training",
+   "d": "2023-11-07",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…uman intents, which calls for additional treatments on them; that is, the alignment problem. To make LLMs better follow user instructions, existing alignment met…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.04348",
+   "t": "Evaluating the Effectiveness of Retrieval-Augmented Large Language Models in Scientific Document Reasoning",
+   "d": "2023-11-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…seemingly plausible but not factual information, often referred to as hallucinations. Retrieval-augmented LLMs provide a non-parametric approach to solve…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.05227",
+   "t": "Kantian Deontology Meets AI Alignment: Towards Morally Grounded Fairness Metrics",
+   "d": "2023-11-09",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Kantian Deontology Meets AI Alignment: Towards Morally Grounded Fairness Metrics. Deontological ethics, spe…",
+      "…of a Kantian deontological framework in fairness metrics, part of the AI alignment field. We revisit Kant's critique of utilitarianism, which is the pri…",
+      "…e Kantian deontological framework. By integrating Kantian ethics into AI alignment, we not only bring in a widely-accepted prominent moral theory but al…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.05232",
+   "t": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+   "d": "2023-11-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open…",
+      "…igm shift in information acquisition. Nevertheless, LLMs are prone to hallucination, generating plausible yet nonfactual content. This phenomenon raises…",
+      "…tems and has attracted intensive research to detect and mitigate such hallucinations. Given the open-ended general-purpose attributes inherent to LLMs, LL…",
+      "…Given the open-ended general-purpose attributes inherent to LLMs, LLM hallucinations present distinct challenges that diverge from prior task-specific mod…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.05268",
+   "t": "Modelling prospective memory and resilient situated communications via Wizard of Oz",
+   "d": "2023-11-09",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…odelling prospective memory and resilient situated communications via Wizard of Oz. This abstract presents a scenario for human-robot action in a home s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.05590",
+   "t": "Conversational AI Threads for Visualizing Multidimensional Datasets",
+   "d": "2023-11-09",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…tional interfaces. We used an LLM to conduct a re-analysis of a prior Wizard-of-Oz study examining the use of chatbots for conducting visual analysis. W…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.07592",
+   "t": "Hallucination-minimized Data-to-answer Framework for Financial Decision-makers",
+   "d": "2023-11-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination-minimized Data-to-answer Framework for Financial Decision-makers. Lar…",
+      "…r. However, scaling such prototypes to robust products with minimized hallucinations or fake responses still remains an open challenge, especially in nich…",
+      "…rompts and their responses undergo multi-metric scoring to assess for hallucinations and response confidence. The proposed system is optimized with user-q…",
+      "…other analytical domains such as sales and payroll to ensure optimal hallucination control guardrails."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.07611",
+   "t": "Intentional Biases in LLM Responses",
+   "d": "2023-11-11",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…mixture of experts models with a supervisor, while useful in assuring AI alignment in general, are detrimental in trying to construct personas with a va…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.06899",
+   "t": "Flames: Benchmarking Value Alignment of LLMs in Chinese",
+   "d": "2023-11-12",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Flames: Benchmarking Value Alignment of LLMs in Chinese. The widespread adoption of large language models…",
+      "…nd achieving genuine harmlessness. To this end, this paper proposes a value alignment benchmark named Flames, which encompasses both common harmlessness pr…"
+     ]
+    }
+   }
+  }
+ ]
+}

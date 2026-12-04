@@ -1,0 +1,55 @@
+{
+ "week": "2023-W02",
+ "from": "2023-01-09",
+ "to": "2023-01-15",
+ "fetched": "2026-12-04T14:38:18+00:00",
+ "final": true,
+ "total": 307,
+ "api_total": 307,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2301.03740",
+   "t": "A Multi-Level Framework for the AI Alignment Problem",
+   "d": "2023-01-10",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "A Multi-Level Framework for the AI Alignment Problem. AI alignment considers how we can encode AI systems in a way that is…",
+      "…onal, and Global. We aim to illustrate how AI alignment is made up of value alignment problems at each of these levels, where values at each level affect the other…",
+      "A Multi-Level Framework for the AI Alignment Problem. AI alignment considers how we can encode AI systems in a way…",
+      "A Multi-Level Framework for the AI Alignment Problem. AI alignment considers how we can encode AI systems in a way that is compatible wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.04449",
+   "t": "Diving Deep into Modes of Fact Hallucinations in Dialogue Systems",
+   "d": "2023-01-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Diving Deep into Modes of Fact Hallucinations in Dialogue Systems. Knowledge Graph(KG) grounded conversations often…",
+      "…tions often use large pre-trained models and usually suffer from fact hallucination. Frequently entities with no references in knowledge sources and conv…",
+      "…hod. However, minimal effort is put into constructing an entity-level hallucination detection system, which would provide fine-grained signals that contr…",
+      "…step to address this issue, we dive deep to identify various modes of hallucination in KG-grounded chatbots through human feedback analysis. Secondly, we…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.05570",
+   "t": "John Clark's Latin Verse Machine: 19th Century Computational Creativity",
+   "d": "2023-01-13",
+   "m": {
+    "originate": {
+     "theme": [
+      "John Clark's Latin Verse Machine: 19th Century Computational Creativity. John Clark was inventor of the Eureka machine to generate hexameter…",
+      "…Clark has not been given the recognition he deserves as a pioneer of computational creativity."
+     ]
+    }
+   }
+  }
+ ]
+}

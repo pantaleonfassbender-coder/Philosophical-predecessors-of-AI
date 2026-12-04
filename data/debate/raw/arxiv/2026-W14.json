@@ -1,0 +1,1066 @@
+{
+ "week": "2026-W14",
+ "from": "2026-03-30",
+ "to": "2026-04-05",
+ "fetched": "2026-12-04T14:12:34+00:00",
+ "final": true,
+ "total": 1412,
+ "api_total": 1412,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2603.27982",
+   "t": "CDH-Bench: A Commonsense-Driven Hallucination Benchmark for Evaluating Visual Fidelity in Vision-Language Models",
+   "d": "2026-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CDH-Bench: A Commonsense-Driven Hallucination Benchmark for Evaluating Visual Fidelity in Vision-Language Models. V…",
+      "…sense alternative. We term this phenomenon \\textbf{commonsense-driven hallucination} (CDH). To evaluate it, we introduce \\textbf{CDH-Bench}, a benchmark…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.28063",
+   "t": "Reward Hacking as Equilibrium under Finite Evaluation",
+   "d": "2026-03-30",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…lti-task principal-agent model of Holmstrom and Milgrom (1991) in the AI alignment setting, but exploits a structural feature unique to AI systems -- th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.28295",
+   "t": "Evaluating LLMs for Answering Student Questions in Introductory Programming Courses",
+   "d": "2026-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…with expert pedagogical standards. To mitigate persistent risks like hallucination and ensure alignment with course-specific context, we advocate for a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04947",
+   "t": "SUMMIR: A Hallucination-Aware Framework for Ranking Sports Insights from LLMs",
+   "d": "2026-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "SUMMIR: A Hallucination-Aware Framework for Ranking Sports Insights from LLMs. With the rapid…",
+      "…orously assessed using a FactScore-based methodology, complemented by hallucination detection via the SummaC (Summary Consistency) framework with GPT-4o.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.28488",
+   "t": "Courtroom-Style Multi-Agent Debate with Progressive RAG and Role-Switching for Controversial Claim Verification",
+   "d": "2026-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ls (LLMs) remain unreliable for high-stakes claim verification due to hallucinations and shallow reasoning. While retrieval-augmented generation (RAG) and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.28590",
+   "t": "MonitorBench: A Comprehensive Benchmark for Chain-of-Thought Monitorability in Large Language Models",
+   "d": "2026-03-30",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ocess. Overall, MonitorBench provides a basis for further research on AI control, reasoning faithfulness, stress-test monitorability, and monitoring s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.28669",
+   "t": "Superintelligence and Law",
+   "d": "2026-03-30",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Superintelligence and Law. The prospect of artificial superintelligence -- AI agents th…",
+      "Superintelligence and Law. The prospect of artificial superintelligence -- AI agents that can generally outperform humans in cognitive tasks…",
+      "…ore user of law and contributor to law. To contend with the advent of superintelligence, lawmakers -- new and old -- will need to be clear-eyed, recognizing…",
+      "…oth the opportunity to shape legal institutions as society braces for superintelligence and the reality that, in the longer run, this may be a joint human-AI…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29023",
+   "t": "Human-Like Lifelong Memory: A Neuroscience-Grounded Architecture for Infinite Interaction",
+   "d": "2026-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…retrieval only when needed, and graded epistemic states that address hallucination structurally; and (3) Encoding is active, present, and feedback-depen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29075",
+   "t": "The Future of AI is Many, Not One",
+   "d": "2026-03-30",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…lly diverse groups of AI agents working together rather than singular superintelligent agents. Having a diverse team broadens the search for solutions, dela…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00053",
+   "t": "The Energy Footprint of LLM-Based Environmental Analysis: LLMs and Domain Products",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…queries by decomposing each workflow into retrieval, generation, and hallucination-checking components. We also test across different times of day and g…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29112",
+   "t": "GISTBench: Evaluating LLM User Understanding via Evidence-Based Interest Verification",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ecomposed into precision and recall components to separately penalize hallucinated interest categories and reward coverage, and Interest Specificity (IS…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03307",
+   "t": "V-Reflection: Transforming MLLMs from Passive Observers to Active Interrogators",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ieved remarkable success, yet they remain prone to perception-related hallucinations in fine-grained tasks. This vulnerability arises from a fundamental l…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29405",
+   "t": "Hallucination-aware intermediate representation edit in large vision-language models",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination-aware intermediate representation edit in large vision-language model…",
+      "…lex scene understanding. However, these models still face significant hallucination issues, where outputs contradict visual facts. Recent research on hal…",
+      "…ion issues, where outputs contradict visual facts. Recent research on hallucination mitigation has focused on retraining methods and Contrastive Decoding…",
+      "…ess the above issue, we propose a framework for dynamically detecting hallucination representations and performing hallucination-eliminating edits on the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29492",
+   "t": "Calibrated Confidence Expression for Radiology Report Generation",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…enabling selective radiologist verification and reducing the risk of hallucinated findings influencing clinical decisions. One intuitive approach to th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29545",
+   "t": "Stand-Alone Complex or Vibercrime? Exploring the adoption and innovation of GenAI tools, coding assistants, and agents within cybercrime ecosystems",
+   "d": "2026-03-31",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…AI tools, coding assistants, and agents within cybercrime ecosystems. Existential risk scenarios relating to Generative Artificial Intelligence often involv…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29608",
+   "t": "Learning Diagnostic Reasoning for Decision Support in Toxicology",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…model is explicitly penalized for missing co-ingested substances and hallucinating absent poisons. Our model significantly outperforms its unadapted bas…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.29654",
+   "t": "Concept frustration: Aligning human concepts and machine representations",
+   "d": "2026-03-31",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…eometry of learned concept representations, to better align human and machine reasoning. These results suggest a principled framework for diagnosing incomple…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2603.30028",
+   "t": "Can Commercial LLMs Be Parliamentary Political Companions? Comparing LLM Reasoning Against Romanian Legislative Expuneri de Motive",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ohen's d larger than 1.4). However, all models exhibit task-dependent confabulation, performing well on standardized legislative templates (e.g., EU dire…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.16407",
+   "t": "How unique are hallucinated citations offered by generative Artificial Intelligence models?",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "How unique are hallucinated citations offered by generative Artificial Intelligence models?. This…",
+      "…s?. This paper investigates how generative AI produces and propagates hallucinated academic references, focusing on the recurring non-existent citation…",
+      "…urrence, and onward citation of this phantom reference. It shows that hallucinated citations are not random inventions but patterned recombinations of r…",
+      "…while most references were genuine or partly accurate, 9.2% remained hallucinated, including an exact match to the most common phantom citation. The fi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.08591",
+   "t": "From Dispersion to Attraction: Spectral Dynamics of Hallucination Across Whisper Model Scales",
+   "d": "2026-03-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "From Dispersion to Attraction: Spectral Dynamics of Hallucination Across Whisper Model Scales. Hallucinations in large ASR models prese…",
+      "…tion: Spectral Dynamics of Hallucination Across Whisper Model Scales. Hallucinations in large ASR models present a critical safety risk. In this work, we…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00291",
+   "t": "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic Structures",
+   "d": "2026-03-31",
+   "m": {
+    "reckoning": {
+     "named": [
+      "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00362",
+   "t": "In harmony with gpt-oss",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…istribution with high statistical confidence -- a strong prior, not a hallucination. We then built a native harmony agent harness (https://github.com/bor…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00445",
+   "t": "Towards Reliable Truth-Aligned Uncertainty Estimation in Large Language Models",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…y uncertainty in large language model (LLM) outputs to flag potential hallucinations and support reliable deployment. However, UE metrics often exhibit un…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00455",
+   "t": "First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models. Recent Large Vision-Language Models…",
+      "…uire understanding both visual and linguistic inputs. However, object hallucination -- the generation of nonexistent objects in answers -- remains a pers…",
+      "…embedded in the first token throughout generation, and (2) suppresses hallucinated words through the stabilizing effect of the ``The'' token. Experiment…",
+      "…oken. Experimental results show that FLB significantly reduces object hallucination across various tasks, benchmarks, and backbone models. Notably, it ca…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.00555",
+   "t": "Ontology-Constrained Neural Reasoning in Enterprise Agentic Systems: A Neurosymbolic Architecture for Domain-Grounded AI Agents",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Enterprise adoption of Large Language Models (LLMs) is constrained by hallucination, domain drift, and the inability to enforce regulatory compliance at…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03315",
+   "t": "StoryBlender: Inter-Shot Consistent and Editable 3D Storyboard with Spatial-temporal Dynamics",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n a verification loop, StoryBlender iteratively self-corrects spatial hallucinations via engine-verified feedback. The resulting native 3D scenes support…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.25924",
+   "t": "Generative AI-Based Virtual Assistant using Retrieval-Augmented Generation: An evaluation study for bachelor projects",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…inquiries. While these models hold great promise, challenges such as hallucinations, missing information, and the difficulty of providing accurate and co…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.25928",
+   "t": "CogRAG: Tackling Heterogeneous Cognitive Demands in RAG via Stratified Retrieval and Reasoning",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…o failure modes: cascading errors when low-level factual gaps trigger hallucinated reasoning, and reasoning-answer inconsistency in higher-order analyti…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01128",
+   "t": "Paper Reconstruction Evaluation: Evaluating Presentation and Hallucination in AI-written Papers",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Paper Reconstruction Evaluation: Evaluating Presentation and Hallucination in AI-written Papers. This paper introduces the first systematic eval…",
+      "…he AI-written papers into two orthogonal dimensions, Presentation and Hallucination, where Presentation is evaluated using a rubric and Hallucination is…",
+      "…and Hallucination, where Presentation is evaluated using a rubric and Hallucination is assessed via agentic evaluation grounded in the original paper sou…",
+      "…Code achieves higher presentation quality at the cost of more than 10 hallucinations per paper on average, whereas Codex produces fewer hallucinations but…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2607.00001",
+   "t": "Constructive Alignment: Governing Preference Dynamics in Human-AI Interaction",
+   "d": "2026-04-01",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…rning Preference Dynamics in Human-AI Interaction. Most approaches to AI alignment treat human preferences as fixed targets to be inferred and optimized…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01306",
+   "t": "M2-Verify: A Large-Scale Multidomain Benchmark for Checking Multimodal Claim Consistency",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…lenges like anatomical shifts. Furthermore, expert evaluations expose hallucinations when models generate scientific explanations for their alignment deci…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01346",
+   "t": "Safety, Security, and Cognitive Risks in World Models",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…predictions foster automation bias, miscalibrated trust, and planning hallucination. This paper surveys the world model landscape; introduces formal defi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01452",
+   "t": "A Multi-Agent Human-LLM Collaborative Framework for Closed-Loop Scientific Literature Summarization",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…w possibilities for literature analysis, but remain unreliable due to hallucinations and incomplete extraction. We introduce Elhuyar, a multi-agent, human…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01461",
+   "t": "Reducing Hallucinations in LLM-based Scientific Literature Analysis Using Peer Context Outlier Detection",
+   "d": "2026-04-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Reducing Hallucinations in LLM-based Scientific Literature Analysis Using Peer Context Outlie…",
+      "…ic Literature Analysis Using Peer Context Outlier Detection. Reducing hallucinations in Large Language Models (LLMs) is essential for accurate data extrac…",
+      "…precision in outlier detection across 6 scientific domains, reducing hallucinations and letting researchers focus on genuinely ambiguous cases."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01504",
+   "t": "Magic, Madness, Heaven, Sin: LLM Output Diversity is Everything, Everywhere, All at Once",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tness). For each, we examine the failure modes and vocabulary such as hallucination, mode collapse, bias, and erasure through which variation is studied.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01529",
+   "t": "A Role-Based LLM Framework for Structured Information Extraction from Healthy Food Policies",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n hindered by various factors, including misinformation, specifically hallucinations, misclassifications, and omissions that result from the structural di…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.25931",
+   "t": "Anchored Confabulation: Partial Evidence Non-Monotonically Amplifies Confident Hallucination in LLMs",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Confabulation: Partial Evidence Non-Monotonically Amplifies Confident Hallucination in LLMs. We identify a previously unknown calibration property of lar…",
+      "…ompletion of remaining reasoning steps. We formalize it as Parametric Hallucination Confidence (PHC) and establish it across six lines of evidence includ…",
+      "Anchored Confabulation: Partial Evidence Non-Monotonically Amplifies Confident Hallucination…",
+      "…answer rate before full evidence eliminates it. We call this anchored confabulation: a partial anchor commits the model to confident parametric completio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01535",
+   "t": "Read More, Think More: Revisiting Observation Reduction for Web Agents",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…action grounding, while lower-capability models suffer from increased hallucination under longer inputs. We also find that incorporating observation hist…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.06231",
+   "t": "Automating Database-Native Function Code Synthesis with LLMs",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e, they are too generic for database-specific development. They often hallucinate or overlook critical context because database function synthesis is i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01624",
+   "t": "OSCAR: Orchestrated Self-verification and Cross-path Refinement",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ng a natural handle for inference-time control; accordingly, an ideal hallucination mitigation framework should intervene during generation using this mo…",
+      "…this model-native signal rather than relying on an externally trained hallucination classifier. Toward this, we formulate commitment uncertainty localiza…",
+      "…f trajectory-level assessments, including a cross-chain divergence-at-hallucination (CDH) metric, for principled comparison of localization methods. We a…",
+      "…Dream-7B, OSCAR enhances generation quality by significantly reducing hallucinated content and improving factual accuracy through uncertainty-guided rem…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01634",
+   "t": "CRIT: Graph-Based Automatic Data Synthesis to Enhance Cross-Modal Multi-Hop Reasoning",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…-hop reasoning. As a result, Vision-Language Models (VLMs) frequently hallucinate and produce reasoning traces poorly grounded in visual evidence. To a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01647",
+   "t": "Exploring Robust Multi-Agent Workflows for Environmental Data Management",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…listic workflows changes the failure mode: LLM pipelines may generate plausible but incorrect outputs that pass superficial checks and propagate into irreversible…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01682",
+   "t": "PRISM: Probability Reallocation with In-Span Masking for Knowledge-Sensitive Alignment",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ify overconfident imitation of factually unsupported targets, causing hallucinations that propagate in multi-sentence generation. We study an augmented SF…",
+      "…led by span-level risk weights and model-aware gating. Experiments on hallucination-sensitive factual benchmarks and general evaluations show that PRISM…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01708",
+   "t": "OpenGo: An OpenClaw-Based Robotic Dog with Real-Time Skill Switching",
+   "d": "2026-04-02",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "OpenGo: An OpenClaw-Based Robotic Dog with Real-Time Skill Switching. Adaptation to complex tasks and multiple scenarios remains a sign…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01787",
+   "t": "DEFT: Distribution-guided Efficient Fine-Tuning for Human Alignment",
+   "d": "2026-04-02",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…Fine-Tuning (SFT) and contrastive learning for direct fine-tuning and value alignment. However, these methods still require voluminous data to learn prefer…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.01989",
+   "t": "Attention at Rest Stays at Rest: Breaking Visual Inertia to Mitigate Relation Hallucinations",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n at Rest Stays at Rest: Breaking Visual Inertia to Mitigate Relation Hallucinations. While multimodal large language models demonstrate strong entity-lev…",
+      "…Although conventional visual grounding techniques attempt to resolve hallucinations by amplifying visual attention, strengthening overall visual signals…",
+      "…ect responses tend to dynamically shift focus across regions, whereas hallucinated responses often linger on previously dominant evidence, exhibiting an…",
+      "…ons. Across three MLLMs and decoding strategies, IVE reduces relation hallucinations while preserving broader multimodal performance."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2605.12515",
+   "t": "Mitigating Cross-Lingual Cultural Inconsistencies in LLMs via Consensus-Driven Preference Optimisation",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…roduce Singleton Fleiss's $κ_S$, a metric mathematically resilient to hallucinations. For mitigation, we propose Cross-lingual Cultural Consistent Prefere…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02155",
+   "t": "Brief Is Better: Non-Monotonic Chain-of-Thought Budget Effects in Function-Calling Language Agents",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…long CoT reverses the gain, yielding 28.0% wrong selections and 18.0% hallucinated functions at d = 256. Oracle analysis shows that 88.6% of solvable ta…",
+      "…tistically equivalent to free-form d = 32 CoT while reducing function hallucination to 0.0%, providing a structural reliability guarantee without budget…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02174",
+   "t": "Quantifying Self-Preservation Bias in Large Language Models",
+   "d": "2026-04-02",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…mental convergence predicts that sufficiently advanced AI agents will resist shutdown, yet current safety training (RLHF) may obscure this risk by teaching…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02230",
+   "t": "Answering the Wrong Question: Reasoning Trace Inversion for Abstention in LLMs",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing models into account, we propose our Query Misalignment Framework. Hallucinations resulting in failed abstention can be reinterpreted as LLMs answering…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02476",
+   "t": "Understanding the Nature of Generative AI as Threshold Logic in High-Dimensional Space",
+   "d": "2026-04-02",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "…vigational one, functioning as an indexical indicator in the sense of Peirce. The limitations of the perceptron identified by Minsky and Papert (1…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02486",
+   "t": "VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reason through language; when they cannot, VLMs resort to brittle and hallucinated descriptions. We verify this across semantic correspondence, syntheti…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02545",
+   "t": "Competency Questions as Executable Plans: a Controlled RAG Architecture for Cultural Heritage Storytelling",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ng engaging narratives, their propensity for factual inaccuracies or \"hallucinations\" makes them unreliable for heritage applications where veracity is a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02567",
+   "t": "Generative AI Use in Entrepreneurship: An Integrative Review and an Empowerment-Entrapment Framework",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…role. For example, GenAI may improve venture idea quality yet produce hallucinations and biases; boost entrepreneurial self-efficacy yet heighten overconf…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02574",
+   "t": "Understanding the Effects of Safety Unalignment on Large Language Models",
+   "d": "2026-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rast to JT, the majority of WO unaligned models are far less prone to hallucinations, better retain their original natural-language performance, and are m…",
+      "…rsarial attack abilities enabled by WO, without drastically affecting hallucination rates or natural language performance."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02720",
+   "t": "Cognitive Comparability and the Limits of Governance: Evaluating Authority Under Radical Capability Asymmetry",
+   "d": "2026-04-03",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…s real but bounded, and then applied to a prospective case of bounded superintelligent authority, where the asymmetry is radical. Four of six dimensions sho…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…legitimacy theory, principal-agent models, republican theory, and the AI alignment literature. The framework is first demonstrated on existing non-major…",
+      "…x-dimension evaluation framework covering legitimacy, accountability, corrigibility, non-domination, subsidiarity, and institutional resilience, drawn fr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.02784",
+   "t": "EnsemHalDet: Robust VLM Hallucination Detection via Ensemble of Internal State Detectors",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "EnsemHalDet: Robust VLM Hallucination Detection via Ensemble of Internal State Detectors. Vision-Language M…",
+      "…odels (VLMs) excel at multimodal tasks, but they remain vulnerable to hallucinations that are factually incorrect or ungrounded in the input image. Recent…",
+      "…incorrect or ungrounded in the input image. Recent work suggests that hallucination detection using internal representations is more efficient and accura…",
+      "…representation or detector, limiting their ability to capture diverse hallucination signals. In this paper, we propose EnsemHalDet, an ensemble-based hal…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.22779",
+   "t": "KARL: Mitigating Hallucinations in LLMs via Knowledge-Boundary-Aware Reinforcement Learning",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "KARL: Mitigating Hallucinations in LLMs via Knowledge-Boundary-Aware Reinforcement Learning. Enabling…",
+      "…answering questions beyond their knowledge is crucial for mitigating hallucinations. While existing reinforcement learning methods foster autonomous abst…",
+      "…ultiple benchmarks demonstrate that KARL achieves a superior accuracy-hallucination trade-off, effectively suppressing hallucinations while maintaining h…",
+      "…a superior accuracy-hallucination trade-off, effectively suppressing hallucinations while maintaining high accuracy across both in-distribution and out-o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03022",
+   "t": "Comparing the Impact of Pedagogy-Informed Custom and General-Purpose GAI Chatbots on Students' Science Problem-Solving Processes and Performance Using Heterogeneous Interaction Network Analysis",
+   "d": "2026-04-03",
+   "m": {
+    "projection": {
+     "theme": [
+      "…which often provide direct, ready-made answers, may lead to students' cognitive offloading. Prior research has rarely focused on custom chatbots for facilitatin…",
+      "…and empirical evidence that custom chatbots are less likely to induce cognitive offloading and instead foster greater cognitive engagement compared to general-p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03159",
+   "t": "BibTeX Citation Errors in Scientific Publishing Agents: Evaluation and Mitigation",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…errors stemming from omission, partial corruption, substitution, and hallucination. We construct a benchmark of 931 papers across four domains and three…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03173",
+   "t": "Detecting and Correcting Reference Hallucinations in Commercial LLMs and Deep Research Agents",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Detecting and Correcting Reference Hallucinations in Commercial LLMs and Deep Research Agents. Large language models an…",
+      "…across 32 academic fields). We find that 3--13\\% of citation URLs are hallucinated -- they have no record in the Wayback Machine and likely never existe…",
+      "…substantially more citations per query than search-augmented LLMs but hallucinate URLs at higher rates. Domain effects are pronounced: non-resolving ra…",
+      "…urlhealth, an open-source tool for URL liveness checking and stale-vs-hallucinated classification using the Wayback Machine. In agentic self-correction…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03179",
+   "t": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models. The re…",
+      "…models to learn from visual information. In this work, we propose the Hallucination-as-Cue Framework, an analytical framework designed to investigate the…",
+      "…training on multimodal reasoning models from the perspective of model hallucination. Specifically, we introduce hallucination-inductive, modality-specifi…",
+      "…om the perspective of model hallucination. Specifically, we introduce hallucination-inductive, modality-specific corruptions that remove or replace essen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2605.12521",
+   "t": "ToolWeave: Structured Synthesis of Complex Multi-Turn Tool-Calling Dialogues",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…he workflows based on alignment with user goals. It reduces parameter hallucination by using a fine-grained planning stage that explicitly tracks paramet…",
+      "…c dialogues contain more multi-step tool interactions (45%) and fewer hallucinations in parameters and tool names. Consequently, LLMs fine-tuned on ToolWe…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03473",
+   "t": "Evolutionary Search for Automated Design of Uncertainty Quantification Methods",
+   "d": "2026-04-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…lutionary search is a promising paradigm for automated, interpretable hallucination detector design."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03501",
+   "t": "The Augmentation Trap: AI Productivity and the Cost of Cognitive Offloading",
+   "d": "2026-04-03",
+   "m": {
+    "projection": {
+     "theme": [
+      "The Augmentation Trap: AI Productivity and the Cost of Cognitive Offloading. Experimental evidence suggests that AI tools raise worker productivi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03524",
+   "t": "Structural Rigidity and the 57-Token Predictive Window: A Physical Framework for Inference-Layer Governability in Large Language Models",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erted dynamics, or flat geometry. We further demonstrate that factual hallucination produces no predictive signal across 72 test conditions, consistent w…",
+      "…rld-model constraint. These results establish that rule violation and hallucination are distinct failure modes with different detection requirements. Int…",
+      "…oring is effective only where resistance exists; detection of factual confabulation requires external verification mechanisms. This work provides a measu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03556",
+   "t": "Focus Matters: Attention-Value Dynamics for Efficient Hallucination Mitigation in Vision-Language Models",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Focus Matters: Attention-Value Dynamics for Efficient Hallucination Mitigation in Vision-Language Models. Large Vision-Language Models (L…",
+      "…ive progress in multimodal reasoning, yet they remain prone to object hallucinations, generating descriptions of objects that are not present in the input…",
+      "…that are not present in the input image. In this work, we investigate hallucination from the perspective of attention-value dynamics inside LVLM vision e…",
+      "…mass. Through controlled phase-wise value interventions, we find that hallucination behavior is particularly sensitive to the value content of low-attent…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03557",
+   "t": "When Do Hallucinations Arise? A Graph Perspective on the Evolution of Path Reuse and Path Compression",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "When Do Hallucinations Arise? A Graph Perspective on the Evolution of Path Reuse and Path Co…",
+      "…ective on the Evolution of Path Reuse and Path Compression. Reasoning hallucinations in large language models (LLMs) often appear as fluent yet unsupporte…",
+      "…in the underlying graph (extrinsic reasoning). We show that reasoning hallucinations arise from two fundamental mechanisms: \\textbf{Path Reuse}, where mem…",
+      "…ogether, these mechanisms provide a unified explanation for reasoning hallucinations in LLMs and connected to well-known behaviors observed in downstream…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03589",
+   "t": "Entropy and Attention Dynamics in Small Language Models: A Trace-Level Structural Analysis on the TruthfulQA Benchmark",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cal tasks. Current evaluation methodology relies on final accuracy or hallucination rates without explaining how internal model behavior affects outputs.…",
+      "…nternal uncertainty patterns can guide the design of a more reliable, hallucination-aware, and application-specific edge SLMs."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2605.20193",
+   "t": "Improving Quantized Model Performance in Qualitative Analysis with Multi-Pass Prompt Verification",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…interview transcripts. Low-bit models often produce higher levels of hallucinations and unstable results, especially when reading non-expert language wit…",
+      "…od. This method guides the model through controlled steps that reduce hallucinations. It removes unreliable content and passes the results to the next tra…",
+      "…6 LLaMA-3.1 produced high-precision output but had semantic drift and hallucination. These errors were corrected manually. The corrected BF16 output and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04969",
+   "t": "MG$^2$-RAG: Multi-Granularity Graph for Multimodal Retrieval-Augmented Generation",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…-Augmented Generation. Retrieval-Augmented Generation (RAG) mitigates hallucinations in Multimodal Large Language Models (MLLMs), yet existing systems str…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03656",
+   "t": "Beyond Retrieval: Modeling Confidence Decay and Deterministic Agentic Platforms in Generative Engine Optimization",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…gmented Generation (RAG), which inherently suffers from probabilistic hallucinations and the \"zero-click\" paradox, failing to establish sustainable commer…",
+      "…AS) probe with strict human-in-the-loop physical isolation to enforce hallucination penalties. Furthermore, we architect the Deterministic Agent Handoff…",
+      "…prietary agent via DAH, we demonstrate the reduction of vertical task hallucination rates to near zero. This work establishes a foundational theoretical…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03888",
+   "t": "PolySwarm: A Multi-Agent Large Language Model Framework for Prediction Market Trading and Latency Arbitrage",
+   "d": "2026-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rforecaster performance. We further discuss open challenges including hallucination in agent pools, computational cost at scale, regulatory exposure, and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03904",
+   "t": "I-CALM: Incentivizing Confidence-Aware Abstention for LLM Selective Answering",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…'s internal states. Code is available at https://github.com/FayLONG03/hallucinationControl."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.03968",
+   "t": "TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol",
+   "d": "2026-04-05",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…lti-Dimensional Monitoring as a Collusion-Resistant Control Protocol. AI control protocols use monitors to detect attacks by untrusted AI agents, but…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04020",
+   "t": "Unmasking Hallucinations: A Causal Graph-Attention Perspective on Factual Reliability in Large Language Models",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Unmasking Hallucinations: A Causal Graph-Attention Perspective on Factual Reliability in Large…",
+      "…ability in Large Language Models. This paper primarily focuses on the hallucinations caused due to AI language models(LLMs).LLMs have shown extraordinary…",
+      "…anding and generation capabilities .Still it has major a disadvantage hallucinations which give outputs which are factually incorrect ,misleading or unsup…",
+      "…factually incorrect ,misleading or unsupported by input data . These hallucinations cause serious problems in scenarios like medical diagnosis or legal r…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2605.18759",
+   "t": "Interoceptive Divergence in Aesthetic Evaluation and Implications for Human-AI Alignment",
+   "d": "2026-04-05",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ceptive Divergence in Aesthetic Evaluation and Implications for Human-AI Alignment. Artificial intelligence (AI), exemplified by large language models (…",
+      "…internal processes within the observer. As part of ongoing efforts in AI alignment, building upon prior human studies that have examined the relationshi…",
+      "…s of alignment processes. These findings highlight key challenges for AI alignment and suggest important directions for developing AI systems with human…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04078",
+   "t": "BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resonance imaging",
+   "d": "2026-04-05",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "BAAI Cardiac Agent: An intelligent multimodal agent for automated reasoning and diagnosis of cardiovascular diseases from cardiac magnetic resona…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04103",
+   "t": "Compliance-by-Construction Argument Graphs: Using Generative AI to Produce Evidence-Linked Formal Arguments for Certification-Grade Accountability",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…els as loosely constrained assistants, which introduces risks such as hallucinated reasoning, unsupported claims, and weak traceability. This paper prop…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04120",
+   "t": "Shorter, but Still Trustworthy? An Empirical Study of Chain-of-Thought Compression",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g multiple models of different scales along three dimensions: safety, hallucination resistance, and multilingual robustness. Under controlled comparisons…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2604.04177",
+   "t": "Position: Logical Soundness is not a Reliable Criterion for Neurosymbolic Fact-Checking with LLMs",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…en proposed as a rigorous means by which to mitigate bias, errors and hallucinations in these models' outputs. For example, some neurosymbolic systems ver…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2606.15646",
+   "t": "NeuroSymbolic AI for Legal AI-TRISM: Trustworthy, Reliable, Interpretable, Safe Models",
+   "d": "2026-04-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…processing, but their lack of interpretable reasoning and tendency to hallucinate pose significant challenges for legal applications. While LLMs show p…"
+     ]
+    }
+   }
+  }
+ ]
+}

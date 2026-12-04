@@ -1,0 +1,223 @@
+{
+ "week": "2023-W38",
+ "from": "2023-09-18",
+ "to": "2023-09-24",
+ "fetched": "2026-12-04T14:51:47+00:00",
+ "final": true,
+ "total": 729,
+ "api_total": 729,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2309.14348",
+   "t": "Defending Against Alignment-Breaking Attacks via Robustly Aligned LLM",
+   "d": "2023-09-18",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…armful or malicious content. Though a line of research has focused on aligning LLMs with human values and preventing them from producing inappropriate content, such alignm…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.09558",
+   "t": "Summarization is (Almost) Dead",
+   "d": "2023-09-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s exhibit better factual consistency and fewer instances of extrinsic hallucinations. Due to the satisfactory performance of LLMs in summarization tasks (…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.10103",
+   "t": "Reasoning about the Unseen for Efficient Outdoor Object Navigation",
+   "d": "2023-09-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…TDOOR, a new mechanism for Large Language Models (LLMs) to accurately hallucinate possible futures, and a new computationally aware success metric for…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.10313",
+   "t": "Investigating the Catastrophic Forgetting in Multimodal Large Language Models",
+   "d": "2023-09-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…visual features. However, as fine-tuning proceeds, the MLLMs begin to hallucinate, resulting in a significant loss of generalizability, even when the i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.10346",
+   "t": "Explaining Agent Behavior with Large Language Models",
+   "d": "2023-09-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…an be learned and used to produce plausible explanations with minimal hallucination while affording user interaction with a pre-trained large language mo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.10413",
+   "t": "PICK: Polished & Informed Candidate Scoring for Knowledge-Grounded Dialogue Systems",
+   "d": "2023-09-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d responses with human-preferred qualities due to several issues like hallucination and the lack of coherence. Upon analyzing multiple language model gen…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11064",
+   "t": "Exploring the Relationship between LLM Hallucinations and Prompt Linguistic Nuances: Readability, Formality, and Concreteness",
+   "d": "2023-09-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Exploring the Relationship between LLM Hallucinations and Prompt Linguistic Nuances: Readability, Formality, and Concretene…",
+      "…ught forth new challenges, with one of the prominent issues being LLM hallucination. While various mitigation techniques are emerging to address hallucin…",
+      "…cination. While various mitigation techniques are emerging to address hallucination, it is equally crucial to delve into its underlying causes. Consequen…",
+      "…readability, formality, and concreteness, influence the occurrence of hallucinations. Our experimental results suggest that prompts characterized by great…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11495",
+   "t": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+   "d": "2023-09-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Chain-of-Verification Reduces Hallucination in Large Language Models. Generation of plausible yet incorrect factu…",
+      "…ls. Generation of plausible yet incorrect factual information, termed hallucination, is an unsolved issue in large language models. We study the ability…",
+      "…s its final verified response. In experiments, we show CoVe decreases hallucinations across a variety of tasks, from list-based questions from Wikidata, c…",
+      "…ication Reduces Hallucination in Large Language Models. Generation of plausible yet incorrect factual information, termed hallucination, is an unsolved issue in la…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11669",
+   "t": "Construction of Paired Knowledge Graph-Text Datasets Informed by Cyclic Evaluation",
+   "d": "2023-09-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…asets where KG and text pairs are not equivalent can suffer from more hallucination and poorer recall. In this paper, we verify this empirically by gener…",
+      "…levels of noise and find that noisier datasets do indeed lead to more hallucination. We argue that the ability of forward and reverse models trained on a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11688",
+   "t": "LLM Guided Inductive Inference for Solving Compositional Problems",
+   "d": "2023-09-20",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…(REBEL), which handles open-world, deep reasoning tasks by employing automated reasoning techniques like dynamic planning and forward-chaining strategies. REB…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11838",
+   "t": "Evaluating Large Language Models for Document-grounded Response Generation in Information-Seeking Dialogues",
+   "d": "2023-09-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ot present in the relevant segments, possibly including a presence of hallucinations, they are rated higher than both the shared task winning system and h…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11852",
+   "t": "Knowledge Sanitization of Large Language Models",
+   "d": "2023-09-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…xtraction attacks and reduces the emission of harmful content such as hallucinations."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.11981",
+   "t": "Rethinking the Evaluating Framework for Natural Language Understanding in AI Systems: Language Acquisition as a Core for Future Metrics",
+   "d": "2023-09-21",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…derstanding. Our paper proposes a paradigm shift from the established Turing Test towards an all-embracing framework that hinges on language acquisitio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.12294",
+   "t": "Reranking for Natural Language Generation from Logical Forms: A Study based on Large Language Models",
+   "d": "2023-09-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ct semantics of LFs, without missing any LF semantics or creating any hallucinations. In this work, we tackle this issue by proposing a novel generate-and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.12934",
+   "t": "TOPFORMER: Topology-Aware Authorship Attribution of Deepfake Texts with Diverse Writing Styles",
+   "d": "2023-09-22",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…determine if a given text is a deepfake text or not is desired--i.e., Turing Test (TT). In particular, in this work, we investigate the more general ve…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.13339",
+   "t": "Enhancing Zero-Shot Chain-of-Thought Reasoning in Large Language Models through Logic",
+   "d": "2023-09-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…o establish a coherent thinking paradigm. These models sometimes show hallucinations as their reasoning procedures are unconstrained by logical principles…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.13345",
+   "t": "BAMBOO: A Comprehensive Benchmark for Evaluating Long Text Modeling Capacities of Large Language Models",
+   "d": "2023-09-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…m 5 different long text understanding tasks, i.e. question answering, hallucination detection, text sorting, language modeling, and code completion, to c…"
+     ]
+    }
+   }
+  }
+ ]
+}

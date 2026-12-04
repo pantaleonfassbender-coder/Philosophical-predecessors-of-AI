@@ -1,0 +1,168 @@
+{
+ "week": "2023-W17",
+ "from": "2023-04-24",
+ "to": "2023-04-30",
+ "fetched": "2026-12-04T14:42:41+00:00",
+ "final": true,
+ "total": 483,
+ "api_total": 483,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2304.11957",
+   "t": "Benchmarking ChatGPT-4 on ACR Radiation Oncology In-Training (TXIT) Exam and Red Journal Gray Zone Cases: Potentials and Challenges for AI-Assisted Medical Education and Decision Making in Radiation Oncology",
+   "d": "2023-04-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nowledging its limitations in certain domains. Because of the risk of hallucination, facts provided by ChatGPT always need to be verified."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.11961",
+   "t": "Towards Mode Balancing of Generative Models via Diversity Weights",
+   "d": "2023-04-24",
+   "m": {
+    "originate": {
+     "theme": [
+      "…ity, and inclusion in generative machine learning more generally, and computational creativity specifically. An implementation of our algorithm is available at http…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.12512",
+   "t": "Semantic Compression With Large Language Models",
+   "d": "2023-04-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ently presenting factually inaccurate information at times (known as \"hallucinations\"), LLMs are also inherently limited by the number of input and output…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.12686",
+   "t": "On the Computation of Meaning, Language Models and Incomprehensible Horrors",
+   "d": "2023-04-25",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "…guage, as it unifies pragmatics, logical truth conditional semantics, Peircean semiotics, and a computable model of enactive cognition, addressing p…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.13324",
+   "t": "A Portrait of Emotion: Empowering Self-Expression through AI-Generated Art",
+   "d": "2023-04-26",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…that overrepresent specific elements or stereotypes negatively impact AI alignment. Our findings suggest that AI could facilitate creativity and the sel…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.13620",
+   "t": "ChartSumm: A Comprehensive Benchmark for Automatic Chart Summarization of Long and Short Summaries",
+   "d": "2023-04-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…omatic evaluation metrics, they often face issues like suffering from hallucination, missing out important data points, in addition to incorrect explanat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.13714",
+   "t": "Evaluation of GPT-3.5 and GPT-4 for supporting real-world information needs in healthcare delivery",
+   "d": "2023-04-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…answer from an informatics consultation service, responses contained hallucinated references, and physicians were divided on what constitutes harm. The…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.13765",
+   "t": "Towards ethical multimodal systems",
+   "d": "2023-04-26",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…pportunities, but also raises ethical concerns. The emerging field of AI alignment aims to make AI systems reflect human values. This paper focuses on e…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.14406",
+   "t": "Putting People in Their Place: Affordance-Aware Human Insertion into Scenes",
+   "d": "2023-04-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ontext. Given the learned human-scene composition, our model can also hallucinate realistic people and scenes when prompted without conditioning and al…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.14543",
+   "t": "Discourse over Discourse: The Need for an Expanded Pragmatic Focus in Conversational AI",
+   "d": "2023-04-27",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…ly on the psycho-linguistics literature, and label our complaints as \"Turing Test Triggers\" (TTTs). We discuss implications for the design and evaluati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.14553",
+   "t": "Appropriateness is all you need!",
+   "d": "2023-04-27",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…id the limits of previous accounts: positionality, acceptability, and value alignment (PAVA). With these in mind, we may be able to determine what a chatbo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.00034",
+   "t": "Text-Blueprint: An Interactive Platform for Plan-based Conditional Generation",
+   "d": "2023-04-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ontrol the generation process, leading to irrelevant, repetitive, and hallucinated content. Recent work shows that planning can be a useful intermediate…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.00559",
+   "t": "Automated reasoning support for Standpoint-OWL 2",
+   "d": "2023-04-30",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Automated reasoning support for Standpoint-OWL 2. We present a tool for modelling and rea…"
+     ]
+    }
+   }
+  }
+ ]
+}

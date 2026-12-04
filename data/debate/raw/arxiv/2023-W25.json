@@ -1,0 +1,195 @@
+{
+ "week": "2023-W25",
+ "from": "2023-06-19",
+ "to": "2023-06-25",
+ "fetched": "2026-12-04T14:48:02+00:00",
+ "final": true,
+ "total": 505,
+ "api_total": 505,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2306.10763",
+   "t": "Guiding Language Models of Code with Global Context using Monitors",
+   "d": "2023-06-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…. LMs suffer from limited awareness of such global context and end up hallucinating. Integrated development environments (IDEs) assist developers in unde…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.11256",
+   "t": "GUMSum: Multi-Genre Data and Evaluation for English Abstractive Summarization",
+   "d": "2023-06-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…guage models has led to impressively fluent results, but is prone to 'hallucinations', low performance on non-news genres, and outputs which are not exact…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.11296",
+   "t": "ChatGPT Chemistry Assistant for Text Mining and Prediction of MOF Synthesis",
+   "d": "2023-06-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ientific literature. This effectively mitigates ChatGPT's tendency to hallucinate information -- an issue that previously made the use of Large Languag…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.11434",
+   "t": "Plausibility-Based Heuristics for Latent Space Classical Planning",
+   "d": "2023-06-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…erlying, ground-truth domain (e.g., the latent-space plan may include hallucinatory/invalid states). We propose Plausibility-Based Heuristics, which are…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.11520",
+   "t": "Hallucination is the last thing you need",
+   "d": "2023-06-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination is the last thing you need. The legal profession necessitates a multi…",
+      "…model's attention from the crucial legal facts, thereby resulting in hallucination. Hence, this paper delves into the feasibility of three independent L…",
+      "…we interrogate the most advanced publicly available models for legal hallucination, with some interesting results."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.11593",
+   "t": "Improving Image Captioning Descriptiveness by Ranking and LLM-based Fusion",
+   "d": "2023-06-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…effectiveness of our approach in terms of caption-image alignment and hallucination reduction according to the ALOHa, CAPTURE, and Polos metrics. A subje…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.12001",
+   "t": "An Overview of Catastrophic AI Risks",
+   "d": "2023-06-21",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…mplex systems can increase the chances of catastrophic accidents; and rogue AIs, describing the inherent difficulty in controlling agents far more i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.12850",
+   "t": "Don't Treat the Symptom, Find the Cause! Efficient Artificial-Intelligence Methods for (Interactive) Debugging",
+   "d": "2023-06-22",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ploits and orchestrates i.a. techniques for knowledge representation, automated reasoning, heuristic problem solving, intelligent search, optimization, stochas…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.12916",
+   "t": "Cross-lingual Cross-temporal Summarization: Dataset, Models, Evaluation",
+   "d": "2023-06-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n source documents compared to seen documents. Moreover, it sometimes hallucinates when the source sentences are inverted against its prior knowledge wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13213",
+   "t": "Visual Adversarial Examples Jailbreak Aligned Large Language Models",
+   "d": "2023-06-22",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…dversarial vulnerabilities of neural networks to the nascent field of AI alignment. The presented attack suggests a fundamental adversarial challenge fo…",
+      "…The presented attack suggests a fundamental adversarial challenge for AI alignment, especially in light of the emerging trend toward multimodality in fr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13304",
+   "t": "ToolQA: A Dataset for LLM Question Answering with External Tools",
+   "d": "2023-06-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e in various NLP tasks, but they still suffer from challenges such as hallucination and weak numerical reasoning. To overcome these challenges, external…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13501",
+   "t": "Knowledge-Infused Self Attention Transformers",
+   "d": "2023-06-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…However, they are not without limitations. These limitations include hallucinations, where they produce incorrect outputs with high confidence, and align…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13549",
+   "t": "A Survey on Multimodal Large Language Models",
+   "d": "2023-06-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ty, modalities, languages, and scenarios. We continue with multimodal hallucination and extended techniques, including Multimodal ICL (M-ICL), Multimodal…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13865",
+   "t": "IERL: Interpretable Ensemble Representation Learning -- Combining CrowdSourced Knowledge and Distributed Semantic Representations",
+   "d": "2023-06-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…or inputs that are associated with diverse contexts (e.g., well-known hallucination phenomenon in language generation tasks). Crowdsourced and expert-cur…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.13905",
+   "t": "Spatio-temporal Storytelling? Leveraging Generative Models for Semantic Trajectory Analysis",
+   "d": "2023-06-24",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…rajectories in various contexts, predicting future trends, increasing machine understanding of the movement of animals, humans, goods, etc. enhancing human-compu…"
+     ]
+    }
+   }
+  }
+ ]
+}

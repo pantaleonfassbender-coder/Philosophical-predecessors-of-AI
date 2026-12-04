@@ -1,0 +1,136 @@
+{
+ "week": "2023-W27",
+ "from": "2023-07-03",
+ "to": "2023-07-09",
+ "fetched": "2026-12-04T14:48:37+00:00",
+ "final": true,
+ "total": 550,
+ "api_total": 550,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2307.00963",
+   "t": "Challenges in Domain-Specific Abstractive Summarization and How to Overcome them",
+   "d": "2023-07-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nsformer-based models with respect to the input text length; 2) Model Hallucination, which is a model's ability to generate factually incorrect text; and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.01379",
+   "t": "Shifting Attention to Relevance: Towards the Predictive Uncertainty Quantification of Free-Form Large Language Models",
+   "d": "2023-07-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ults in language generation and instruction following but frequently \"hallucinate\", making their outputs less reliable. Despite Uncertainty Quantificat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.01540",
+   "t": "Learning to Prompt in the Classroom to Understand AI Limits: A pilot study",
+   "d": "2023-07-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…provide solutions across domains, ignoring their limitations such as hallucinations and reasoning constraints. Acknowledging AI fallibility is crucial to…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.02502",
+   "t": "Math Agents: Computational Infrastructure, Mathematical Embedding, and Genomics",
+   "d": "2023-07-04",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…raditional applications like high-validation math-certified icons for AI alignment aims. This project aims to use Math Agents and mathematical embedding…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.01928",
+   "t": "Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners",
+   "d": "2023-07-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…that may provide utility for robots, but remain prone to confidently hallucinated predictions. In this work, we present KnowNo, which is a framework fo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04821",
+   "t": "Amplifying Limitations, Harms and Risks of Large Language Models",
+   "d": "2023-07-06",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…e-fiction scenarios that might arise if AI should become sentient and super-intelligent. It may also help those outside of the field to become more informed…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04683",
+   "t": "CORE-GPT: Combining Open Access research and large language models for credible, trustworthy question answering",
+   "d": "2023-07-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ncreasing the trustworthiness of the answers and reducing the risk of hallucinations. CORE-GPT's performance was evaluated on a dataset of 100 questions c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.04642",
+   "t": "TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction",
+   "d": "2023-07-07",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…incorrect responses based on made-up facts, which are called $\\textit{hallucinations}$. Retrieval augmented generation (RAG) is a promising strategy to av…",
+      "…Retrieval augmented generation (RAG) is a promising strategy to avoid hallucinations, but it does not provide guarantees on its correctness. To address th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.03913",
+   "t": "Applying HCAI in developing effective human-AI teaming: A perspective from human-AI joint cognitive systems",
+   "d": "2023-07-08",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ontradicts the human-centered AI (HCAI) approach, resulting in humans losing control of AI systems. This article further analyzes the HAT paradigm and the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.03987",
+   "t": "A Stitch in Time Saves Nine: Detecting and Mitigating Hallucinations of LLMs by Validating Low-Confidence Generation",
+   "d": "2023-07-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "A Stitch in Time Saves Nine: Detecting and Mitigating Hallucinations of LLMs by Validating Low-Confidence Generation. Recently developed l…",
+      "…rating fluent and coherent text. However, these models often tend to 'hallucinate' which critically hampers their reliability. In this work, we address…",
+      "…l problem and propose an approach that actively detects and mitigates hallucinations during the generation process. Specifically, we first identify the ca…",
+      "…process. Specifically, we first identify the candidates of potential hallucination leveraging the model's logit output values, check their correctness t…"
+     ]
+    }
+   }
+  }
+ ]
+}

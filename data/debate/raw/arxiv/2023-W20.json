@@ -1,0 +1,203 @@
+{
+ "week": "2023-W20",
+ "from": "2023-05-15",
+ "to": "2023-05-21",
+ "fetched": "2026-12-04T14:44:45+00:00",
+ "final": true,
+ "total": 893,
+ "api_total": 893,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2305.09154",
+   "t": "Progressive Translation: Improving Domain Robustness of Neural Machine Translation with Intermediate Sequences",
+   "d": "2023-05-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tively improve the domain robustness of NMT and reduces the amount of hallucinations on out-of-domain translation. Further analysis shows that our methods…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.10355",
+   "t": "Evaluating Object Hallucination in Large Vision-Language Models",
+   "d": "2023-05-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Evaluating Object Hallucination in Large Vision-Language Models. Inspired by the superior language ab…",
+      "…e the promising progress on LVLMs, we find that LVLMs suffer from the hallucination problem, i.e. they tend to generate objects that are inconsistent wit…",
+      "…vestigate it, this work presents the first systematic study on object hallucination of LVLMs. We conduct the evaluation experiments on several representa…",
+      "…esentative LVLMs, and show that they mostly suffer from severe object hallucination issue. We further discuss that the visual instructions may influence…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.10412",
+   "t": "AI Friends: A Design Framework for AI-Powered Creative Programming for Youth",
+   "d": "2023-05-17",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…eative coding by families? To investigate these questions, we built a Wizard of Oz platform to help families engage in creative coding in partnership wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.10568",
+   "t": "From chocolate bunny to chocolate crocodile: Do Language Models Understand Noun Compounds?",
+   "d": "2023-05-17",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "From chocolate bunny to chocolate crocodile: Do Language Models Understand Noun Compounds?. Noun compound interpretation is the task of expressi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.10827",
+   "t": "Expanding the Role of Affective Phenomena in Multimodal Interaction Research",
+   "d": "2023-05-18",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…affect and emotion predictions might be used by AI systems to enhance machine understanding of human social behaviors and cognitive states. Based on our analysis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11087",
+   "t": "Lightweight Online Learning for Sets of Related Problems in Automated Reasoning",
+   "d": "2023-05-18",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Lightweight Online Learning for Sets of Related Problems in Automated Reasoning. We present Self-Driven Strategy Learning ($\\textit{sdsl}$), a lightw…",
+      "…ning ($\\textit{sdsl}$), a lightweight online learning methodology for automated reasoning tasks that involve solving a set of related problems. $\\textit{sdsl}$…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11472",
+   "t": "Testing System Intelligence",
+   "d": "2023-05-19",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…spects of human intelligence that cannot be taken into account by the Turing test. We argue that building intelligent systems passing the replacement t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11499",
+   "t": "RCOT: Detecting and Rectifying Factual Inconsistency in Reasoning by Reversing Chain-of-Thought",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s to condition overlooking, question misinterpretation, and condition hallucination over given problems. Existing methods use coarse-grained feedback (e.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11662",
+   "t": "Separating form and meaning: Using self-consistency to quantify task understanding across multiple senses",
+   "d": "2023-05-19",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…at correct world understanding should be consistent across different (Fregean) senses of the same meaning. Accordingly, we measure understanding no…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11738",
+   "t": "CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…dels sometimes show inconsistencies and problematic behavior, such as hallucinating facts, generating flawed code, or creating offensive and toxic conten…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11746",
+   "t": "HalOmi: A Manually Annotated Benchmark for Multilingual Hallucination and Omission Detection in Machine Translation",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HalOmi: A Manually Annotated Benchmark for Multilingual Hallucination and Omission Detection in Machine Translation. Hallucinations in mach…",
+      "…ilingual Hallucination and Omission Detection in Machine Translation. Hallucinations in machine translation are translations that contain information comp…",
+      "…urce languages. In this work, we release an annotated dataset for the hallucination and omission phenomena covering 18 translation directions with varyin…",
+      "…d scripts. Our annotation covers different levels of partial and full hallucinations as well as omissions both at the sentence and at the word level. Addi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11747",
+   "t": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. Large language models…",
+      "…Large language models (LLMs), such as ChatGPT, are prone to generate hallucinations, i.e., content that conflicts with the source or cannot be verified b…",
+      "…understand what types of content and to which extent LLMs are apt to hallucinate, we introduce the Hallucination Evaluation benchmark for Large Langua…",
+      "…ent and to which extent LLMs are apt to hallucinate, we introduce the Hallucination Evaluation benchmark for Large Language Models (HaluEval), a large co…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11828",
+   "t": "Appraising the Potential Uses and Harms of LLMs for Medical Systematic Reviews",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s sometimes generate inaccurate (and potentially misleading) texts by hallucination or omission. In healthcare, this can make LLMs unusable at best and d…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.11859",
+   "t": "Complex Claim Verification with Evidence Retrieved in the Wild",
+   "d": "2023-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…the evidence summary produced by our system is reliable (it does not hallucinate information) and relevant to answering key questions about a claim, s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.12256",
+   "t": "Scene Graph as Pivoting: Inference-time Image-free Unsupervised Multimodal Machine Translation with Visual Scene Hallucination",
+   "d": "2023-05-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ge-free Unsupervised Multimodal Machine Translation with Visual Scene Hallucination. In this work, we investigate a more realistic unsupervised multimoda…",
+      "…To enable pure-text input during inference, we devise a visual scene hallucination mechanism that dynamically generates pseudo visual SG from the given…"
+     ]
+    }
+   }
+  }
+ ]
+}

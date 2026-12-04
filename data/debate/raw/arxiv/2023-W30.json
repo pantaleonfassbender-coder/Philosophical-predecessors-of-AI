@@ -1,0 +1,161 @@
+{
+ "week": "2023-W30",
+ "from": "2023-07-24",
+ "to": "2023-07-30",
+ "fetched": "2026-12-04T14:49:28+00:00",
+ "final": true,
+ "total": 525,
+ "api_total": 525,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2307.12798",
+   "t": "RRAML: Reinforced Retrieval Augmented Machine Learning",
+   "d": "2023-07-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…we seamlessly link the retriever's task with the reasoner, mitigating hallucinations and reducing irrelevant, and potentially damaging retrieved documents…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.12966",
+   "t": "Aligning Large Language Models with Human: A Survey",
+   "d": "2023-07-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tions, generating potentially biased content, or factually incorrect (hallucinated) information. Hence, aligning LLMs with human expectations has become…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.00109",
+   "t": "A Sentence is Worth a Thousand Pictures: Can Large Language Models Understand Hum4n L4ngu4ge and the W0rld behind W0rds?",
+   "d": "2023-07-26",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "A Sentence is Worth a Thousand Pictures: Can Large Language Models Understand Hum4n L4ngu4ge and the W0rld behind W0rds?. Modern Artificial Intelli…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.14522",
+   "t": "CliniDigest: A Case Study in Large Language Model Based Large-Scale Summarization of Clinical Trial Descriptions",
+   "d": "2023-07-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…00 words) into a concise 200-word summary with references and limited hallucinations. We have tested CliniDigest on its ability to summarize 457 trials di…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.14634",
+   "t": "Fact-Checking of AI-Generated Reports",
+   "d": "2023-07-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…overall costs. However, it is also well-known that such models often hallucinate, leading to false findings in the generated reports. In this paper, w…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.14712",
+   "t": "Evaluating Generative Models for Graph-to-Text Generation",
+   "d": "2023-07-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…relations between entities, and they also tend to generate text with hallucinations or irrelevant information. As a part of error analysis, we utilize BE…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.15343",
+   "t": "Med-HALT: Medical Domain Hallucination Test for Large Language Models",
+   "d": "2023-07-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Med-HALT: Medical Domain Hallucination Test for Large Language Models. This research paper focuses on the ch…",
+      "…nguage Models. This research paper focuses on the challenges posed by hallucinations in large language models (LLMs), particularly in the context of the m…",
+      "…age models (LLMs), particularly in the context of the medical domain. Hallucination, wherein these models generate plausible yet unverified or incorrect…",
+      "…ons. We propose a new benchmark and dataset, Med-HALT (Medical Domain Hallucination Test), designed specifically to evaluate and reduce hallucinations. M…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.15439",
+   "t": "Optimal Alignment of Temporal Knowledge Bases",
+   "d": "2023-07-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…compute (cost-optimal) alignments of TKBs that extends techniques for the alignment problem for propositional LTL over finite traces."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.15770",
+   "t": "CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools",
+   "d": "2023-07-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nalysis. However, developing such tools is challenging due to (1) the hallucination of LLMs and (2) the inefficiency of bringing domain experts into the…",
+      "…challenges by (1) making the answers traceable to reduce the harm of hallucination and (2) actively involving domain experts in the development loop. We…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.16139",
+   "t": "User-Controlled Knowledge Fusion in Large Language Models: Balancing Creativity and Hallucination",
+   "d": "2023-07-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d Knowledge Fusion in Large Language Models: Balancing Creativity and Hallucination. In modern dialogue systems, the use of Large Language Models (LLMs)…",
+      "…ersatility of LLMs while maintaining a balance between creativity and hallucination."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.16180",
+   "t": "Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models",
+   "d": "2023-07-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…orcement learning, are being employed to address ethical concerns and hallucination problems associated with LLMs, bringing them closer to aligning with…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.16338",
+   "t": "Distractor generation for multiple-choice questions with predictive prompting and large language models",
+   "d": "2023-07-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…we still observe a performance gap in generating distractors -- i.e., plausible yet incorrect answers -- with LLMs for multiple-choice questions (MCQs). In this st…"
+     ]
+    }
+   }
+  }
+ ]
+}

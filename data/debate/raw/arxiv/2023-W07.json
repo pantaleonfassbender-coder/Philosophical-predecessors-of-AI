@@ -1,0 +1,98 @@
+{
+ "week": "2023-W07",
+ "from": "2023-02-13",
+ "to": "2023-02-19",
+ "fetched": "2026-12-04T14:39:44+00:00",
+ "final": true,
+ "total": 501,
+ "api_total": 501,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2302.08531",
+   "t": "Learning with Rejection for Abstractive Text Summarization",
+   "d": "2023-02-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…zation. State-of-the-art abstractive summarization systems frequently hallucinate content that is not supported by the source document, mainly due to n…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.08709",
+   "t": "Multimodal Propaganda Processing",
+   "d": "2023-02-17",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…researchers and that successful processing of propaganda could bring machine understanding one important step closer to human understanding. We discuss the tech…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.08720",
+   "t": "Algorithmic Hallucinations of Near-Surface Winds: Statistical Downscaling with Generative Adversarial Networks to Convection-Permitting Scales",
+   "d": "2023-02-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Algorithmic Hallucinations of Near-Surface Winds: Statistical Downscaling with Generative Advers…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.08807",
+   "t": "Competent but Rigid: Identifying the Gap in Empowering AI to Participate Equally in Group Decision-Making",
+   "d": "2023-02-17",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…of how AI may perform in group decision-making. This paper presents a wizard-of-oz study in which two participants and an AI form a committee to rank th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.09170",
+   "t": "KILM: Knowledge Injection into Encoder-Decoder Language Models",
+   "d": "2023-02-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s datasets show that KILM enables models to retain more knowledge and hallucinate less, while preserving their original performance on general NLU and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.12411",
+   "t": "ChatGPT (Feb 13 Version) is a Chinese Room",
+   "d": "2023-02-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…as a learning tool. I also show that ChatGPT is capable of artificial hallucination, which is defined as generating confidently wrong replies. It is like…",
+      "…wrong replies. It is likely that errors in causal reasoning leads to hallucinations. More critically, ChatGPT generates false references to mimic real pu…"
+     ]
+    },
+    "languagetest": {
+     "theme": [
+      "ChatGPT (Feb 13 Version) is a Chinese Room. ChatGPT has gained both positive and negative publicity after report…",
+      "…omputer program that passing Turing Test can either mean that it is a Chinese Room or artificially conscious. Hence, the question of whether the current…",
+      "…ce, the question of whether the current state of ChatGPT is more of a Chinese Room or approaching artificial consciousness remains. Here, I demonstrate…",
+      "…demonstrate that the current version of ChatGPT (Feb 13 version) is a Chinese Room. Despite potential evidence of cognitive connections, ChatGPT exhibit…"
+     ]
+    },
+    "manmachine": {
+     "theme": [
+      "…the current state of ChatGPT is more of a Chinese Room or approaching artificial consciousness remains. Here, I demonstrate that the current version of ChatGPT (Feb…"
+     ]
+    }
+   }
+  }
+ ]
+}

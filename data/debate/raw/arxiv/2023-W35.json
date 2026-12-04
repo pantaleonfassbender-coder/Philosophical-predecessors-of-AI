@@ -1,0 +1,132 @@
+{
+ "week": "2023-W35",
+ "from": "2023-08-28",
+ "to": "2023-09-03",
+ "fetched": "2026-12-04T14:50:54+00:00",
+ "final": true,
+ "total": 579,
+ "api_total": 579,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2308.14752",
+   "t": "AI Deception: A Survey of Examples, Risks, and Potential Solutions",
+   "d": "2023-08-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…veral risks from AI deception, such as fraud, election tampering, and losing control of AI systems. Finally, we outline several potential solutions to the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.15126",
+   "t": "Evaluation and Analysis of Hallucination in Large Vision-Language Models",
+   "d": "2023-08-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Evaluation and Analysis of Hallucination in Large Vision-Language Models. Large Vision-Language Models (LVLMs)…",
+      "…achieved remarkable success. However, LVLMs are still plagued by the hallucination problem, which limits the practicality in many scenarios. Hallucinati…",
+      "…llucination problem, which limits the practicality in many scenarios. Hallucination refers to the information of LVLMs' responses that does not exist in…",
+      "…sks of substantial consequences. There has been limited work studying hallucination evaluation in LVLMs. In this paper, we propose Hallucination Evaluati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.15231",
+   "t": "Multi-party Goal Tracking with LLMs: Comparing Pre-training, Fine-tuning, and Prompt Engineering",
+   "d": "2023-08-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…intent-slot recognition MPCs. A `story' style prompt increased model hallucination, which could be detrimental if deployed in safety-critical settings.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.08614",
+   "t": "Analyzing Character and Consciousness in AI-Generated Social Content: A Case Study of Chirper, the AI Social Network",
+   "d": "2023-08-30",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…. This study stands as a significant contribution to the discourse on AI consciousness, underscoring the imperative for continued research to unravel the fu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.12351",
+   "t": "Establishing trust in automated reasoning",
+   "d": "2023-08-31",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Establishing trust in automated reasoning. Since its beginnings in the 1940s, automated reasoning by computers…",
+      "…hing trust in automated reasoning. Since its beginnings in the 1940s, automated reasoning by computers has become a tool of ever growing importance in scientif…",
+      "…owing importance in scientific research. So far, the rules underlying automated reasoning have mainly been formulated by humans, in the form of program source…",
+      "…ant source of trust in science, and identifies the characteristics of automated reasoning systems that affect their reviewability. It also discusses possible s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.00754",
+   "t": "Efficient RLHF: Reducing the Memory Usage of PPO",
+   "d": "2023-09-01",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ng with Human Feedback (RLHF) has revolutionized language modeling by aligning models with human preferences. However, the RL stage, Proximal Policy Optimization (PPO), requires…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.00900",
+   "t": "Large Process Models: A Vision for Business Process Management in the Age of Generative AI",
+   "d": "2023-09-02",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…e analytical precision and reliability of knowledge-based systems and automated reasoning approaches. LPMs are envisioned to directly utilize the wealth of pro…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.01219",
+   "t": "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+   "d": "2023-09-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models. While large language models (LLMs) have dem…",
+      "…ks, a significant concern revolves around their propensity to exhibit hallucinations: LLMs occasionally generate content that diverges from the user input…",
+      "…urvey recent efforts on the detection, explanation, and mitigation of hallucination, with an emphasis on the unique challenges posed by LLMs. We present…",
+      "…the unique challenges posed by LLMs. We present taxonomies of the LLM hallucination phenomena and evaluation benchmarks, analyze existing approaches aimi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2309.01245",
+   "t": "Representations Matter: Embedding Modes of Large Language Models using Dynamic Mode Decomposition",
+   "d": "2023-09-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tion. Existing large language models (LLMs) are known for generating \"hallucinated\" content, namely a fabricated text of plausibly looking, yet unfounde…",
+      "…xt of plausibly looking, yet unfounded, facts. To identify when these hallucination scenarios occur, we examine the properties of the generated text in t…",
+      "…und-truth text. Importantly, we find that evaluation cases having LLM hallucinations correspond to ground-truth embedding patterns with a higher number of…",
+      "…escent waves, the embedding DMD eigenmodes of the generated text with hallucinations vanishes quickly across sentences as opposed to those of the ground-t…"
+     ]
+    }
+   }
+  }
+ ]
+}

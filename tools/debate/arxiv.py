@@ -9,6 +9,7 @@ so the codebook can be re-applied without fetching again.
   python tools/debate/arxiv.py --recent            # last two completed weeks (the weekly job)
   python tools/debate/arxiv.py --from 2023-01-02 --to 2026-11-29   # backfill
   python tools/debate/arxiv.py --rematch           # re-apply the codebook to the cache
+  python tools/debate/arxiv.py --rematch --from 2025-01-06   # ... to part of it
 """
 import argparse
 import datetime as dt
@@ -150,7 +151,13 @@ def main():
             print(rec["week"], "coded", n)
         return
     if a.rematch:
+        span = None
+        if a.first:
+            span = (week_id(dt.date.fromisoformat(a.first)),
+                    week_id(dt.date.fromisoformat(a.last)) if a.last else "9999")
         for p in sorted((RAW / "arxiv").glob("*.json")):
+            if span and not (span[0] <= p.stem <= span[1]):
+                continue
             rec = read_json(p)
             ent = load_cache(rec["week"])
             if ent is None:

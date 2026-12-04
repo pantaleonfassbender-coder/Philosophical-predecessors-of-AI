@@ -4,7 +4,7 @@ For every model and kind (named / theme) up to N hits are drawn at random (fixed
 all stored arXiv weeks, plus every press hit. Writes a worksheet (JSON lines) with the
 matched phrase in context; the judgments go into data/debate/check.json.
 
-  python tools/debate/sample.py 12 > worksheet.jsonl
+  python tools/debate/sample.py 12 [seed] > worksheet.jsonl
 """
 import json
 import random
@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import RAW, load_codebook, read_json
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 12
-rng = random.Random(20261204)
+rng = random.Random(int(sys.argv[2]) if len(sys.argv) > 2 else 20261204)
 cb = load_codebook()
 pool = {}
 for p in sorted((RAW / "arxiv").glob("*.json")):

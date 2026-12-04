@@ -1,0 +1,318 @@
+{
+ "week": "2023-W44",
+ "from": "2023-10-30",
+ "to": "2023-11-05",
+ "fetched": "2026-12-04T14:54:38+00:00",
+ "final": true,
+ "total": 787,
+ "api_total": 787,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2310.19208",
+   "t": "LitCab: Lightweight Language Model Calibration over Short- and Long-form Responses",
+   "d": "2023-10-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…LMs) is crucial, as it plays a vital role in detecting and mitigating hallucinations of LMs as well as building more trustworthy models. However, standard…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.19347",
+   "t": "Improving Factual Consistency of News Summarization by Contrastive Preference Optimization",
+   "d": "2023-10-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ies that are factually inconsistent with original articles, known as \"hallucinations\" in text generation. Unlike previous small models (e.g., BART, T5), c…",
+      "…cause and effect, adding false details, overgeneralizing, etc. These hallucinations are challenging to detect through traditional methods, which poses gr…",
+      "…cute the instructions more accurately and have enhanced perception of hallucinations. Experimental results show that CPO significantly improves the reliab…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.19852",
+   "t": "AI Alignment: A Comprehensive Survey",
+   "d": "2023-10-30",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "AI Alignment: A Comprehensive Survey. AI alignment aims to make AI systems behave…",
+      "AI Alignment: A Comprehensive Survey. AI alignment aims to make AI systems behave in line with human intentions and valu…",
+      "…lignment. First, we identify four principles as the key objectives of AI alignment: Robustness, Interpretability, Controllability, and Ethicality (RICE)…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.19736",
+   "t": "Evaluating Large Language Models: A Comprehensive Survey",
+   "d": "2023-10-30",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…pid progress of LLMs raises concerns about the potential emergence of superintelligent systems without adequate safeguards. To effectively capitalize on LLM…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.19750",
+   "t": "Chain-of-Thought Embeddings for Stance Detection on Social Media",
+   "d": "2023-10-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hat 1) text encoders can leverage COT reasonings with minor errors or hallucinations that would otherwise distort the COT output label. 2) Text encoders c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.20033",
+   "t": "Synthetic Imitation Edit Feedback for Factual Alignment in Clinical Summarization",
+   "d": "2023-10-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e summarization task. However, community concerns about these models' hallucination issues continue to rise. LLMs sometimes generate factually hallucinat…",
+      "…lucination issues continue to rise. LLMs sometimes generate factually hallucinated summaries, which can be extremely harmful in the clinical domain NLP…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.20059",
+   "t": "Concept Alignment as a Prerequisite for Value Alignment",
+   "d": "2023-10-30",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Concept Alignment as a Prerequisite for Value Alignment. Value alignment is essential for building AI systems that can safely…",
+      "Concept Alignment as a Prerequisite for Value Alignment. Value alignment is essential for building AI systems that can safely and reliably int…",
+      "…values on concepts means that concept alignment is a prerequisite for value alignment -- agents need to align their representation of a situation with that…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.20170",
+   "t": "DIVKNOWQA: Assessing the Reasoning Ability of LLMs via Open-Domain Question Answering over Knowledge Base and Text",
+   "d": "2023-10-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ve exhibited impressive generation capabilities, but they suffer from hallucinations when solely relying on their internal knowledge, especially when answ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.20216",
+   "t": "Does GPT-4 pass the Turing test?",
+   "d": "2023-10-31",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Does GPT-4 pass the Turing test?. We evaluated GPT-4 in a public online Turing test. The best-perform…",
+      "…es GPT-4 pass the Turing test?. We evaluated GPT-4 in a public online Turing test. The best-performing GPT-4 prompt passed in 49.7% of games, outperfor…",
+      "…that intelligence, narrowly conceived, is not sufficient to pass the Turing test. Participant knowledge about LLMs and number of games played positive…",
+      "…espite known limitations as a test of intelligence, we argue that the Turing test continues to be relevant as an assessment of naturalistic communicati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2310.20563",
+   "t": "Taking control: Policies to address extinction risks from advanced AI",
+   "d": "2023-10-31",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Taking control: Policies to address extinction risks from advanced AI. This paper provides policy recommendations to redu…",
+      "…rom advanced AI. This paper provides policy recommendations to reduce extinction risks from advanced artificial intelligence (AI). First, we briefly provid…",
+      "…lligence (AI). First, we briefly provide background information about extinction risks from AI. Second, we argue that voluntary commitments from AI compani…",
+      "…s are required to present affirmative evidence that these models keep extinction risks below an acceptable threshold. After describing these recommendation…"
+     ]
+    },
+    "apprentice": {
+     "theme": [
+      "…s of AI. MAGIC would also maintain emergency response infrastructure (kill switch) to swiftly halt AI development or withdraw model deployment in the e…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.00161",
+   "t": "Beyond Denouncing Hate: Strategies for Countering Implied Biases and Stereotypes in Language",
+   "d": "2023-10-31",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…l implications of speech when generating counterspeech and for better machine reasoning about anti-stereotypical examples."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.00430",
+   "t": "Distil-Whisper: Robust Knowledge Distillation via Large-Scale Pseudo Labelling",
+   "d": "2023-11-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…per model to difficult acoustic conditions, while being less prone to hallucination errors on long-form audio. Distil-Whisper is designed to be paired wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.00953",
+   "t": "Blending Reward Functions via Few Expert Demonstrations for Faithful and Accurate Knowledge-Grounded Dialogue Generation",
+   "d": "2023-11-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…in challenges hinder this task. Firstly, language models may generate hallucinations due to data biases present in their pretraining corpus. Secondly, kno…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.01041",
+   "t": "Learn to Refuse: Making Large Language Models More Controllable and Reliable through Knowledge Scope Limitation and Refusal Mechanism",
+   "d": "2023-11-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…errors or misinformation. These inaccuracies, commonly referred to as hallucinations, render LLMs unreliable and even unusable in many scenarios. In this…",
+      "…any scenarios. In this paper, our focus is on mitigating the issue of hallucination in LLMs, particularly in the context of question-answering. Instead o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.01173",
+   "t": "CRUSH4SQL: Collective Retrieval Using Schema Hallucination For Text2SQL",
+   "d": "2023-11-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CRUSH4SQL: Collective Retrieval Using Schema Hallucination For Text2SQL. Existing Text-to-SQL generators require the entire sche…",
+      "…for effective coverage during retrieval. First, we instruct an LLM to hallucinate a minimal DB schema deemed adequate to answer the query. We use the h…",
+      "…e a minimal DB schema deemed adequate to answer the query. We use the hallucinated schema to retrieve a subset of the actual schema, by composing the re…",
+      "…by composing the results from multiple dense retrievals. Remarkably, hallucination $\\unicode{x2013}$ generally considered a nuisance $\\unicode{x2013}$ t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.01740",
+   "t": "SAC3: Reliable Hallucination Detection in Black-Box Language Models via Semantic-aware Cross-check Consistency",
+   "d": "2023-11-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "SAC3: Reliable Hallucination Detection in Black-Box Language Models via Semantic-aware Cross-check…",
+      "…Black-Box Language Models via Semantic-aware Cross-check Consistency. Hallucination detection is a critical step toward understanding the trustworthiness…",
+      "…roaches based on the self-consistency of LMs and uncover two types of hallucinations resulting from 1) question-level and 2) model-level, which cannot be…",
+      "…s additional mechanisms to detect both question-level and model-level hallucinations by leveraging advances including semantically equivalent question per…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.04926",
+   "t": "More Robots are Coming: Large Multimodal Models (ChatGPT) can Solve Visually Diverse Images of Parsons Problems",
+   "d": "2023-11-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…y only solving 69.2\\% of problems, struggling with common issues like hallucinations and refusals. These findings suggest that merely transitioning to vis…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.16137",
+   "t": "A Graph-to-Text Approach to Knowledge-Grounded Response Generation in Human-Robot Interaction",
+   "d": "2023-11-03",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…the values for those parameters are optimized based on a small set of Wizard-of-Oz interactions. After this conversion, the text representation of the d…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.02049",
+   "t": "Post Turing: Mapping the landscape of LLM Evaluation",
+   "d": "2023-11-03",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…mic human-like behaviors, traditional evaluation proxies, such as the Turing test, have become less reliable. We emphasize the pressing need for a unif…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.02147",
+   "t": "The Alignment Problem in Context",
+   "d": "2023-11-03",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "The Alignment Problem in Context. A core challenge in the development of increasingly capab…",
+      "…r behaviour is consistent with human values. This challenge, known as the alignment problem, does not merely apply to hypothetical future AI systems that may pos…",
+      "…increasing. In this paper, I assess whether we are on track to solve the alignment problem for large language models, and what that means for the safety of futu…",
+      "…o learn \"in context\" directly from user instructions. It follows that the alignment problem is not only unsolved for current AI systems, but may be intrinsically…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.02205",
+   "t": "An Introduction to Natural Language Processing Techniques and Framework for Clinical Implementation in Radiation Oncology",
+   "d": "2023-11-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cology research. However, these LLMs are prone to many errors such as hallucinations, biases, and ethical violations, which necessitate rigorous evaluatio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.02211",
+   "t": "Rock Climbing Route Generation and Grading as Computational Creativity",
+   "d": "2023-11-03",
+   "m": {
+    "originate": {
+     "theme": [
+      "Rock Climbing Route Generation and Grading as Computational Creativity. In this paper, we bridge work in rock climbing route generation and…",
+      "…we bridge work in rock climbing route generation and grading into the computational creativity community. We provide the necessary background to situate that litera…",
+      "…hat literature and demonstrate the domain's intellectual merit in the computational creativity community. We provide a guiding set of desiderata for future work in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2311.02597",
+   "t": "FloodBrain: Flood Disaster Reporting by Web-based Retrieval Augmented Generation with an LLM",
+   "d": "2023-11-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ithin their training data and are prone to generating inaccurate, or \"hallucinated\", information. To address this, we introduce a sophisticated pipeline…"
+     ]
+    }
+   }
+  }
+ ]
+}

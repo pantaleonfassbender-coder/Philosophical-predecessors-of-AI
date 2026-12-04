@@ -1,0 +1,285 @@
+{
+ "week": "2024-W20",
+ "from": "2024-05-13",
+ "to": "2024-05-19",
+ "fetched": "2026-12-04T15:08:18+00:00",
+ "final": true,
+ "total": 703,
+ "api_total": 703,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2405.13008",
+   "t": "Control Token with Dense Passage Retrieval",
+   "d": "2024-05-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Control Token with Dense Passage Retrieval. This study addresses the hallucination problem in large language models (LLMs). We adopted Retrieval-Augment…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.08151",
+   "t": "Benchmarking Retrieval-Augmented Large Language Models in Biomedical NLP: Application, Robustness, and Self-Awareness",
+   "d": "2024-05-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…, LLM is sensitive to the selection of demonstrations. To address the hallucination issue inherent in LLM, retrieval-augmented LLM (RAL) offers a solutio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.13012",
+   "t": "Divergent Creativity in Humans and Large Language Models",
+   "d": "2024-05-13",
+   "m": {
+    "originate": {
+     "theme": [
+      "…ivergent thinking. To bridge this gap, we leverage recent advances in computational creativity to analyze semantic divergence in both state-of-the-art LLMs and a su…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.08448",
+   "t": "Understanding the performance gap between online and offline alignment algorithms",
+   "d": "2024-05-14",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…r, our study sheds light on the pivotal role of on-policy sampling in AI alignment, and hints at certain fundamental challenges of offline alignment alg…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.08619",
+   "t": "ALMol: Aligned Language-Molecule Translation LLMs through Offline Preference Contrastive Optimisation",
+   "d": "2024-05-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…introduce a fine-grained, domain-agnostic evaluation method to assess hallucination in LLMs and promote responsible use."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2406.18841",
+   "t": "Navigating LLM Ethics: Advancements, Challenges, and Future Directions",
+   "d": "2024-05-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…allenges uniquely arising from LLMs. It highlights challenges such as hallucination, verifiable accountability, and decoding censorship complexity, which…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.09223",
+   "t": "Word Alignment as Preference for Machine Translation",
+   "d": "2024-05-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Word Alignment as Preference for Machine Translation. The problem of hallucination and omission, a long-standing problem in machine translation (MT), is…",
+      "…rst study the correlation between word alignment and the phenomena of hallucination and omission in MT. Then we propose to utilize word alignment as pref…",
+      "…nce signal. Given the absence of evaluators specifically designed for hallucination and omission in MT, we further propose selecting hard instances and u…",
+      "…ctiveness of word alignment-based preference optimization to mitigate hallucination and omission. On the other hand, although it shows promise in mitigat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.09589",
+   "t": "A Comprehensive Survey of Hallucination in Large Language, Image, Video and Audio Foundation Models",
+   "d": "2024-05-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "A Comprehensive Survey of Hallucination in Large Language, Image, Video and Audio Foundation Models. The rapi…",
+      "…n of FMs brings forth a critical challenge: the potential to generate hallucinated outputs, particularly in high-stakes applications. The tendency of fo…",
+      "…igh-stakes applications. The tendency of foundation models to produce hallucinated content arguably represents the biggest hindrance to their widespread…",
+      "…recent developments that aim to identify and mitigate the problem of hallucination in FMs, spanning text, image, video, and audio modalities. By synthes…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.13021",
+   "t": "IM-RAG: Multi-Round Retrieval-Augmented Generation Through Learning Inner Monologues",
+   "d": "2024-05-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nd the outputs of Large Language Models (LLMs) to mitigate generative hallucinations and static knowledge base problems, they still suffer from limited fl…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.13022",
+   "t": "LLMs can learn self-restraint through iterative self-reflection",
+   "d": "2024-05-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…to their original versions, our resulting models generate fewer \\emph{hallucinations} overall at no additional inference cost, for both known and unknown…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.09719",
+   "t": "Spectral Editing of Activations for Large Language Model Alignment",
+   "d": "2024-05-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…) while minimising covariance with the negative demonstrations (e.g., hallucinated). We also extend our method to non-linear editing using feature funct…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.09848",
+   "t": "Enhancing Semantics in Multimodal Chain of Thought via Soft Negative Sampling",
+   "d": "2024-05-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tes a rationale and then uses it to answer a question. Because of the hallucination issue, the generated soft negative rationales with high textual quali…",
+      "…generation method using soft negative sampling (SNSE-CoT) to mitigate hallucinations in multimodal CoT. Five methods were applied to generate soft negativ…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.10295",
+   "t": "Societal Adaptation to Advanced AI",
+   "d": "2024-05-16",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…lustrated with examples in election manipulation, cyberterrorism, and loss of control to AI decision-makers. We discuss a three-step cycle that society can…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.10467",
+   "t": "Agent Design Pattern Catalogue: A Collection of Architectural Patterns for Foundation Model based Agents",
+   "d": "2024-05-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…-seeking (including generating instrumental goals and plans), such as hallucinations inherent in foundation models, explainability of reasoning process, c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.10713",
+   "t": "Development of Semantics-Based Distributed Middleware for Heterogeneous Data Integration and its Application for Drought",
+   "d": "2024-05-17",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ion with sensors data for determining the onset of drought through an automated inference generation module of the middleware. The semantic middleware incorpor…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.10745",
+   "t": "Empowering Small-Scale Knowledge Graphs: A Strategy of Leveraging General-Purpose Knowledge Graphs for Enriched Embeddings",
+   "d": "2024-05-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e tasks, resulting in more robust, reliable ML implementations, which hallucinates less than prevalent LLM solutions. Keywords: knowledge graph, knowled…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11040",
+   "t": "From Generalist to Specialist: Improving Large Language Models for Medical Physics Using ARCoT",
+   "d": "2024-05-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s of up to 68% and achieving a high score of 90%. This method reduces hallucinations and increases domain-specific performance. The versatility and model-…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11070",
+   "t": "Jill Watson: A Virtual Teaching Assistant powered by ChatGPT",
+   "d": "2024-05-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ants service. We employ many safety measures that reduce instances of hallucinations and toxicity. The paper also includes real-world examples from a clas…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11145",
+   "t": "Detecting Multimodal Situations with Insufficient Context and Abstaining from Baseless Predictions",
+   "d": "2024-05-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ided context. Training models on such data foster biased learning and hallucinations as models tend to make similar unwarranted assumptions. To address th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11192",
+   "t": "BrainStorm @ iREL at #SMM4H 2024: Leveraging Translation and Topical Embeddings for Annotation Detection in Tweets",
+   "d": "2024-05-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…their reliability, particularly in annotation tasks where biases and hallucinations may arise. In this shared task, we address the challenge of distingui…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11318",
+   "t": "Smooth Kolmogorov Arnold networks enabling structural knowledge representation",
+   "d": "2024-05-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ce the data required for training and mitigate the risk of generating hallucinated predictions, thereby enhancing model reliability and performance in c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.11668",
+   "t": "Cyber Risks of Machine Translation Critical Errors : Arabic Mental Health Tweets as a Case Study",
+   "d": "2024-05-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rt AI generative systems, are prone to errors that are deemed machine hallucinations. The problem with NMT hallucinations is that they are remarkably \\tex…",
+      "…o errors that are deemed machine hallucinations. The problem with NMT hallucinations is that they are remarkably \\textit{fluent} hallucinations. Since the…",
+      "…m with NMT hallucinations is that they are remarkably \\textit{fluent} hallucinations. Since they are trained to produce grammatically correct utterances,…"
+     ]
+    }
+   }
+  }
+ ]
+}

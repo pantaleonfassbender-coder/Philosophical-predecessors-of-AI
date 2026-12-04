@@ -1,0 +1,406 @@
+{
+ "week": "2024-W18",
+ "from": "2024-04-29",
+ "to": "2024-05-05",
+ "fetched": "2026-12-04T15:07:35+00:00",
+ "final": true,
+ "total": 751,
+ "api_total": 751,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2404.18384",
+   "t": "Exploring the Limits of Fine-grained LLM-based Physics Inference via Premise Removal Interventions",
+   "d": "2024-04-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nference via Premise Removal Interventions. Language models (LMs) can hallucinate when performing complex mathematical reasoning. Physics provides a ri…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.18460",
+   "t": "Ethical Reasoning and Moral Value Alignment of LLMs Depend on the Language we Prompt them in",
+   "d": "2024-04-29",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Ethical Reasoning and Moral Value Alignment of LLMs Depend on the Language we Prompt them in. Ethical reasoning i…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.19432",
+   "t": "Can Large Language Models put 2 and 2 together? Probing for Entailed Arithmetical Relationships",
+   "d": "2024-04-30",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…s difficult to argue that pure statistical learning can cope with the combinatorial explosion inherent in many commonsense reasoning tasks, especially once arithme…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.19509",
+   "t": "Do Large Language Models Understand Conversational Implicature -- A case study with a chinese sitcom",
+   "d": "2024-04-30",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Do Large Language Models Understand Conversational Implicature -- A case study with a chinese sitcom. Und…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.19543",
+   "t": "RAG and RAU: A Survey on Retrieval-Augmented Language Model in Natural Language Processing",
+   "d": "2024-04-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ural Language Processing (NLP), yet they encounter challenges such as hallucination and the need for domain-specific knowledge. To mitigate these, recent…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.19708",
+   "t": "Harmonic LLMs are Trustworthy",
+   "d": "2024-04-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…conversely searching higher values of $γ$ easily exposes examples of hallucination, a fact that enables efficient adversarial prompt generation through…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00099",
+   "t": "Creative Beam Search: LLM-as-a-Judge For Improving Response Generation",
+   "d": "2024-04-30",
+   "m": {
+    "originate": {
+     "theme": [
+      "…n. Large language models are revolutionizing several areas, including artificial creativity. However, the process of generation in machines profoundly diverges f…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.03699",
+   "t": "HCC Is All You Need: Alignment-The Sensible Kind Anyway-Is Just Human-Centered Computing",
+   "d": "2024-04-30",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ind Anyway-Is Just Human-Centered Computing. This article argues that AI Alignment is a type of Human-Centered Computing."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00253",
+   "t": "CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification",
+   "d": "2024-04-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CodeHalu: Investigating Code Hallucinations in LLMs via Execution-based Verification. Large Language Models (LLMs…",
+      "…ute as expected or fulfill specified requirements. This phenomenon of hallucinations in the code domain has not been systematically explored. To advance t…",
+      "…standing and research on this issue, we introduce the concept of code hallucinations and propose a classification method for code hallucination based on e…",
+      "…t of code hallucinations and propose a classification method for code hallucination based on execution verification. We categorize code hallucinations in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00301",
+   "t": "Enhanced Language Model Truthfulness with Learnable Intervention and Uncertainty Expression",
+   "d": "2024-05-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…odels (LLMs) can generate long-form and coherent text, yet they often hallucinate facts, which undermines their reliability. To mitigate this issue, in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00465",
+   "t": "BiomedRAG: A Retrieval Augmented Large Language Model for Biomedicine",
+   "d": "2024-05-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…models encounter issues such as generating inaccurate information or hallucinations. Retrieval-augmented generation provided a solution for these models…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00492",
+   "t": "Is Temperature the Creativity Parameter of Large Language Models?",
+   "d": "2024-05-01",
+   "m": {
+    "originate": {
+     "theme": [
+      "…atures get higher. Finally, we discuss ideas to allow more controlled LLM creativity, rather than relying on chance via changing the temperature parameter…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00611",
+   "t": "Addressing Topic Granularity and Hallucination in Large Language Models for Topic Modelling",
+   "d": "2024-05-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Addressing Topic Granularity and Hallucination in Large Language Models for Topic Modelling. Large language models (…",
+      "…xpected to understand human instructions to generate relevant and non-hallucinated topics based on the given documents. However, LLM-based topic modelli…",
+      "…ng in many near-duplicate topics. Furthermore, methods for addressing hallucinated topics generated by LLMs have not yet been investigated. In this pape…",
+      "…his paper, we focus on addressing the issues of topic granularity and hallucinations for better LLM-based topic modelling. To this end, we introduce a nov…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00843",
+   "t": "Can a Hallucinating Model help in Reducing Human \"Hallucination\"?",
+   "d": "2024-05-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Can a Hallucinating Model help in Reducing Human \"Hallucination\"?. The prevalence of unwa…",
+      "Can a Hallucinating Model help in Reducing Human \"Hallucination\"?. The prevalence of unwarranted beliefs, spanning pseudoscience, log…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.00899",
+   "t": "Characterising the Creative Process in Humans and Large Language Models",
+   "d": "2024-05-01",
+   "m": {
+    "originate": {
+     "theme": [
+      "…on par with the average human on creative tasks. However, research on LLM creativity has focused solely on \\textit{products}, with little attention on the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01148",
+   "t": "Qualia and the Formal Structure of Meaning",
+   "d": "2024-05-02",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…ort this. Furthermore, this notion of meaning closely relates to what Frege refers to as \"sense\", in metaphysics and philosophy of language. It a…",
+      "…lso aligns with Peirce's \"interpretant\", in semiotics. We discuss how Frege's sense can also be extended to the raw feels of consciousness. Sense…"
+     ]
+    },
+    "logicmachine": {
+     "named": [
+      "…ense\", in metaphysics and philosophy of language. It also aligns with Peirce's \"interpretant\", in semiotics. We discuss how Frege's sense can also…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01259",
+   "t": "Identification of Entailment and Contradiction Relations for Natural Language Argumentation: A Neurosymbolic Approach",
+   "d": "2024-05-02",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…slate the AMR graph into propositional logic and use a SAT solver for automated reasoning. In text, often common sense suggests that an entailment (or contradi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01310",
+   "t": "Overcoming LLM Challenges using RAG-Driven Precision in Coffee Leaf Disease Remediation",
+   "d": "2024-05-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Language Models (LLMs). Our methodology not only tackles the issue of hallucinations in LLMs, but also introduces dynamic disease identification and remed…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01453",
+   "t": "Creative Problem Solving in Large Language and Vision Models -- What Would it Take?",
+   "d": "2024-05-02",
+   "m": {
+    "originate": {
+     "theme": [
+      "…odels -- What Would it Take?. We advocate for a strong integration of Computational Creativity (CC) with research in large language and vision models (LLVMs) to add…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01474",
+   "t": "Understanding Figurative Meaning through Explainable Visual Entailment",
+   "d": "2024-05-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…images. Further, we identify common types of errors in VLM reasoning (hallucination and incomplete or unsound reasoning) across classes of models via hum…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01525",
+   "t": "FLAME: Factuality-Aware Alignment for Large Language Models",
+   "d": "2024-05-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…of LLMs, and often leads to the generation of more false facts (i.e. hallucination). In this paper, we study how to make the LLM alignment process more…",
+      "…nment process more factual, by first identifying factors that lead to hallucination in both alignment steps:\\ supervised fine-tuning (SFT) and reinforcem…",
+      "…t training the LLM on new knowledge or unfamiliar texts can encourage hallucination. This makes SFT less factual as it trains on human labeled data that…",
+      "…Furthermore, reward functions used in standard RL can also encourage hallucination, because it guides the LLM to provide more helpful responses on a div…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01840",
+   "t": "An Essay concerning machine understanding",
+   "d": "2024-05-03",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "An Essay concerning machine understanding. Artificial intelligence systems exhibit many useful capabilities, bu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01859",
+   "t": "AI-Powered Autonomous Weapons Risk Geopolitical Instability and Threaten AI Research",
+   "d": "2024-05-03",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…omparatively little attention of late compared to risks stemming from superintelligent artificial general intelligence (AGI), but requires fewer assumptions…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.02370",
+   "t": "Neuromorphic Correlates of Artificial Consciousness",
+   "d": "2024-05-03",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "Neuromorphic Correlates of Artificial Consciousness. The concept of neural correlates of consciousness (NCC), which sugge…",
+      "…nce and the philosophy of mind. This paper explores the potential for artificial consciousness by merging neuromorphic design and architecture with brain simulation…",
+      "…re with brain simulations. It proposes the Neuromorphic Correlates of Artificial Consciousness (NCAC) as a theoretical framework. While the debate on artificial con…",
+      "…Consciousness (NCAC) as a theoretical framework. While the debate on artificial consciousness remains contentious due to our incomplete grasp of consciousness, thi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.01976",
+   "t": "Conformal Prediction for Natural Language Processing: A Survey",
+   "d": "2024-05-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…crucial need for uncertainty quantification to mitigate risks such as hallucinations and to enhance decision-making reliability in critical applications.…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.02148",
+   "t": "Towards a Formal Creativity Theory: Preliminary results in Novelty and Transformativeness",
+   "d": "2024-05-03",
+   "m": {
+    "originate": {
+     "theme": [
+      "…Formalizing creativity-related concepts has been a long-term goal of Computational Creativity. To the same end, we explore Formal Learning Theory in the context of…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.02228",
+   "t": "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations",
+   "d": "2024-05-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations. Large…",
+      "…(LLMs) increasingly generate citation-backed responses, yet citation hallucination remains a major challenge for trustworthy scientific information acce…",
+      "…ropose a dual-metric framework consisting of Abstention Rate (AR) and Hallucination Rate (HR) to characterize the trade-off between reliability and respo…",
+      "…valuation of 1,000 outputs ($κ=0.78$) finds a 12.7:1 ratio of factual hallucinations to acceptable paraphrases. Our findings demonstrate that citation att…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2406.18536",
+   "t": "Reliable Interval Prediction of Minimum Operating Voltage Based on On-chip Monitors via Conformalized Quantile Regression",
+   "d": "2024-05-03",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…of chips is one of the important techniques for improving the manufacturing testing flow, as well as ensuring the long-term reliability and safety of in-…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.02659",
+   "t": "R4: Reinforced Retriever-Reorder-Responder for Retrieval-Augmented Large Language Models",
+   "d": "2024-05-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rieval systems to generate correct responses, aiming to alleviate the hallucination problem. However, existing retriever-responder methods typically appe…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.02793",
+   "t": "ImageInWords: Unlocking Hyper-Detailed Image Descriptions",
+   "d": "2024-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tasets (+66%) and GPT4V (+48%) across comprehensiveness, specificity, hallucinations, and more. We also show that fine-tuning with IIW data improves these…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2405.06681",
+   "t": "Leveraging Lecture Content for Improved Feedback: Explorations with GPT-4 and Retrieval Augmented Generation",
+   "d": "2024-05-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ps as metainformation by using RAG. The purpose of this is to prevent hallucinations and to enforce the use of the technical terms and phrases from the le…"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "week": "2023-W13",
+ "from": "2023-03-27",
+ "to": "2023-04-02",
+ "fetched": "2026-12-04T14:41:18+00:00",
+ "final": true,
+ "total": 496,
+ "api_total": 496,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2304.00008",
+   "t": "On the Creativity of Large Language Models",
+   "d": "2023-03-27",
+   "m": {
+    "originate": {
+     "theme": [
+      "…ss, and person. We discuss a set of ``easy'' and ``hard'' problems in machine creativity, presenting them in relation to LLMs. Finally, we examine the societa…",
+      "On the Creativity of Large Language Models. Large Language Models (LLMs) are revolutionizing several areas of Ar…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.16104",
+   "t": "Hallucinations in Large Multilingual Translation Models",
+   "d": "2023-03-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucinations in Large Multilingual Translation Models. Large-scale multilingual ma…",
+      "…ations. However, when deployed in the wild, these models may generate hallucinated translations which have the potential to severely undermine user trus…",
+      "…undermine user trust and raise safety concerns. Existing research on hallucinations has primarily focused on small bilingual models trained on high-resou…",
+      "…ned on high-resource languages, leaving a gap in our understanding of hallucinations in massively multilingual models across diverse translation scenarios…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.16200",
+   "t": "Natural Selection Favors AIs over Humans",
+   "d": "2023-03-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…intelligence that exceeds that of humans, this could lead to humanity losing control of its future. More abstractly, we argue that natural selection opera…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.16537",
+   "t": "LMExplainer: Grounding Knowledge and Explaining Language Models",
+   "d": "2023-03-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…o grounds its reasoning in structured, verifiable knowledge to reduce hallucinations and enhance interpretability. LMExplainer effectively generates human…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.17574",
+   "t": "Elastic Weight Removal for Faithful and Abstractive Dialogue Generation",
+   "d": "2023-03-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…wledge contained in relevant documents. However, many models generate hallucinated responses instead that contradict it or contain unverifiable informat…",
+      "…ount that some parameters are more responsible than others in causing hallucinations. Thus, we propose to weigh their individual importance via (an approx…",
+      "…in terms of other metrics. However, we notice that only discouraging hallucinations may increase extractiveness, i.e. shallow copy-pasting of document sp…",
+      "…we show that our method can be extended to simultaneously discourage hallucinations and extractive responses. We publicly release the code for reproducin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.00457",
+   "t": "LLMMaps -- A Visual Metaphor for Stratified Evaluation of Large Language Models",
+   "d": "2023-04-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ssive capabilities in various tasks. Unfortunately, they are prone to hallucinations, where the model exposes incorrect or false information in its respon…",
+      "…vement. A stratified evaluation could instead reveal subfields, where hallucinations are more likely to occur and thus help to better assess LLMs' risks a…"
+     ]
+    }
+   }
+  }
+ ]
+}

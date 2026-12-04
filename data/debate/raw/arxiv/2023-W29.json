@@ -1,0 +1,136 @@
+{
+ "week": "2023-W29",
+ "from": "2023-07-17",
+ "to": "2023-07-23",
+ "fetched": "2026-12-04T14:49:11+00:00",
+ "final": true,
+ "total": 544,
+ "api_total": 544,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2307.08876",
+   "t": "AI for the Generation and Testing of Ideas Towards an AI Supported Knowledge Development Environment",
+   "d": "2023-07-17",
+   "m": {
+    "originate": {
+     "theme": [
+      "…mulating contextual relevance as done by generative AI. Combining the creativity of generative AI with the provenance of internet sources in hybrid scenarios could enh…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.09254",
+   "t": "Selective Generation for Controllable Language Models",
+   "d": "2023-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ediction and conformal prediction have been applied to mitigating the hallucination problem in various supervised downstream tasks. However, the lack of…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.09636",
+   "t": "Traffic-Domain Video Question Answering with Automatic Captioning",
+   "d": "2023-07-18",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…wering (VidQA) exhibits remarkable potential in facilitating advanced machine reasoning capabilities within the domains of Intelligent Traffic Monitoring and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.10315",
+   "t": "Absolutist AI",
+   "d": "2023-07-19",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…beings living at a higher welfare level. Third, it makes systems more corrigible, allowing creators to make corrective interventions in them, such as…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.09886",
+   "t": "A reinforcement learning approach for VQA validation: an application to diabetic macular edema grading",
+   "d": "2023-07-19",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…questions related to images, this work focuses on an automatic visual Turing test (VTT). That is, we propose an automatic adaptive questioning method,…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.09998",
+   "t": "Controlling Equational Reasoning in Large Language Models with Prompt Interventions",
+   "d": "2023-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…anguage Models with Prompt Interventions. This paper investigates how hallucination rates in Large Language Models (LLMs) may be controlled via a symboli…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.10751",
+   "t": "Exploring Perspectives on the Impact of Artificial Intelligence on the Creativity of Knowledge Work: Beyond Mechanised Plagiarism and Stochastic Parrots",
+   "d": "2023-07-20",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…on the Creativity of Knowledge Work: Beyond Mechanised Plagiarism and Stochastic Parrots. Artificial Intelligence (AI), and in particular generative models, a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.11137",
+   "t": "Of Models and Tin Men: A Behavioural Economics Study of Principal-Agent Problems in AI Alignment using Large-Language Models",
+   "d": "2023-07-20",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…Tin Men: A Behavioural Economics Study of Principal-Agent Problems in AI Alignment using Large-Language Models. AI Alignment is often presented as an in…",
+      "…Principal-Agent Problems in AI Alignment using Large-Language Models. AI Alignment is often presented as an interaction between a single designer and an…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.12168",
+   "t": "Hallucination Improves the Performance of Unsupervised Visual Representation Learning",
+   "d": "2023-07-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Improves the Performance of Unsupervised Visual Representation Learni…",
+      "…nd be fragile on overfitting. To address these two issues, we propose Hallucinator that could efficiently generate additional positive samples for furth…",
+      "…iently generate additional positive samples for further contrast. The Hallucinator is differentiable and creates new data in the feature space. Thus, it…",
+      "…negligible computation. Moreover, we reduce the mutual information of hallucinated pairs and smooth them through non-linear operations. This process hel…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.04440",
+   "t": "Big Bang, Low Bar -- Risk Assessment in the Public Arena",
+   "d": "2023-07-23",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…by neglect of the principle in recent discussions about the potential existential risks of artificial intelligence. The failing is not peculiar to this case…"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "week": "2023-W05",
+ "from": "2023-01-30",
+ "to": "2023-02-05",
+ "fetched": "2026-12-04T14:38:55+00:00",
+ "final": true,
+ "total": 543,
+ "api_total": 543,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2301.13808",
+   "t": "Large Language Models are Versatile Decomposers: Decompose Evidence and Questions for Table-based Reasoning",
+   "d": "2023-01-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n, we propose a \"parsing-execution-filling\" strategy to alleviate the hallucination dilemma of the chain of thought by decoupling logic and numerical com…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.00240",
+   "t": "Toward Efficient Transportation Electrification of Heavy-Duty Trucks: Joint Scheduling of Truck Routing and Charging",
+   "d": "2023-02-01",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…combinations of charging decisions and charging durations leads to a combinatorial explosion in the possible decisions electric trucks can make. The resulting mix…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.00813",
+   "t": "Goal Alignment: A Human-Aware Account of Value Alignment Problem",
+   "d": "2023-02-02",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Goal Alignment: A Human-Aware Account of Value Alignment Problem. Value alignment problems arise in scenarios where the specified obje…",
+      "Goal Alignment: A Human-Aware Account of Value Alignment Problem. Value alignment problems arise in scenarios where the specified objectives of an AI agent don…",
+      "…ctive. To address this lacuna, we propose a novel formulation for the value alignment problem, named goal alignment that focuses on a few central challenges relate…",
+      "Goal Alignment: A Human-Aware Account of Value Alignment Problem. Value alignment problems arise in scenarios where the specif…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.00843",
+   "t": "Computational Dualism and Objective Superintelligence",
+   "d": "2023-02-02",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Computational Dualism and Objective Superintelligence. The concept of intelligent software is flawed. The behaviour of soft…",
+      "…This undermines claims regarding the behaviour of theorised, software superintelligence. Here we characterise this problem as \"computational dualism\", where…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.00923",
+   "t": "Multimodal Chain-of-Thought Reasoning in Language Models",
+   "d": "2023-02-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…sis indicates that Multimodal-CoT offers the advantages of mitigating hallucination and enhancing convergence speed. Code is publicly available at https:…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2302.02093",
+   "t": "Knowledge-enhanced Neural Machine Reasoning: A Review",
+   "d": "2023-02-04",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "Knowledge-enhanced Neural Machine Reasoning: A Review. Knowledge-enhanced neural machine reasoning has garnered s…",
+      "…nhanced Neural Machine Reasoning: A Review. Knowledge-enhanced neural machine reasoning has garnered significant attention as a cutting-edge yet challenging…"
+     ]
+    }
+   }
+  }
+ ]
+}

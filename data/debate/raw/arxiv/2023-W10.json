@@ -1,0 +1,87 @@
+{
+ "week": "2023-W10",
+ "from": "2023-03-06",
+ "to": "2023-03-12",
+ "fetched": "2026-12-04T14:40:31+00:00",
+ "final": true,
+ "total": 494,
+ "api_total": 494,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2303.03139",
+   "t": "Low impact agency: review and discussion",
+   "d": "2023-03-06",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…ncy: review and discussion. Powerful artificial intelligence poses an existential threat if the AI decides to drastically change the world in pursuit of its g…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.03638",
+   "t": "Collaboration with Conversational AI Assistants for UX Evaluation: Questions and How to Ask them (Voice vs. Text)",
+   "d": "2023-03-07",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…derstand the full range of analysis-related questions, we conducted a Wizard-of-Oz design probe study with 20 participants who interacted with simulated…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.04571",
+   "t": "A Categorical Framework of General Intelligence",
+   "d": "2023-03-08",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "A Categorical Framework of General Intelligence. Can machines think? Since Alan Turing asked this question in 1950, nobody is able to giv…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.05360",
+   "t": "Proceedings 11th International Workshop on Theorem Proving Components for Educational Software",
+   "d": "2023-03-09",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…of the wide spectrum of ThEdu, ranging from those more focused on the automated deduction research, not losing track of the possible applications in an educati…",
+      "…ng, to those focused on the applications, in educational settings, of automated deduction tools and methods. We, the volume editors, hope that this collection…",
+      "…'23 will be a satellite event of the 29th international Conference on Automated Deduction (CADE 2023), July 1-4, 2023, Rome, Italy."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.05863",
+   "t": "A Rule Based Theorem Prover: an Introduction to Proofs in Secondary Schools",
+   "d": "2023-03-10",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…: an Introduction to Proofs in Secondary Schools. The introduction of automated deduction systems in secondary schools face several bottlenecks. Beyond the pro…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.05866",
+   "t": "On Exams with the Isabelle Proof Assistant",
+   "d": "2023-03-10",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…sent an approach for testing student learning outcomes in a course on automated reasoning using the Isabelle proof assistant. The approach allows us to test bo…",
+      "…iscuss our experiences using the approach for the exam of a course on automated reasoning and suggest potential future work."
+     ]
+    }
+   }
+  }
+ ]
+}

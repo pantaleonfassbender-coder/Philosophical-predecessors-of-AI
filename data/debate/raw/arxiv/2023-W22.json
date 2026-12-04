@@ -1,0 +1,152 @@
+{
+ "week": "2023-W22",
+ "from": "2023-05-29",
+ "to": "2023-06-04",
+ "fetched": "2026-12-04T14:46:25+00:00",
+ "final": true,
+ "total": 910,
+ "api_total": 910,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2305.18248",
+   "t": "Do Language Models Know When They're Hallucinating References?",
+   "d": "2023-05-29",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Do Language Models Know When They're Hallucinating References?. State-of-the-art language models (LMs) are notoriously s…",
+      "…e-art language models (LMs) are notoriously susceptible to generating hallucinated information. Such inaccurate outputs not only undermine the reliabili…",
+      "…ncerns about misinformation and propaganda. In this work, we focus on hallucinated book and article references and present them as the \"model organism\"…",
+      "…references and present them as the \"model organism\" of language model hallucination research, due to their frequent and easy-to-discern nature. We posit…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.19861",
+   "t": "Human Control: Definitions and Algorithms",
+   "d": "2023-05-31",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…control of advanced artificial intelligence systems? One proposal is corrigibility, which requires the agent to follow the instructions of a human overs…",
+      "…tely influencing them. In this paper, we formally define a variant of corrigibility called shutdown instructability, and show that it implies appropriate…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2305.20010",
+   "t": "Human or Not? A Gamified Approach to the Turing Test",
+   "d": "2023-05-31",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Human or Not? A Gamified Approach to the Turing Test. We present \"Human or Not?\", an online game inspired by the Turing te…",
+      "…ring Test. We present \"Human or Not?\", an online game inspired by the Turing test, that measures the capability of AI chatbots to mimic humans in dialo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.00227",
+   "t": "From human-centered to social-centered artificial intelligence: Assessing ChatGPT's impact through disruptive events",
+   "d": "2023-05-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ther conventional safety evaluations relating to bias, toxicity, and \"hallucination.\" We argue that these critiques draw heavily on a particular conceptu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.00915",
+   "t": "The feasibility of artificial consciousness through the lens of neuroscience",
+   "d": "2023-06-01",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "The feasibility of artificial consciousness through the lens of neuroscience. Interactions with large language mo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.00946",
+   "t": "Exposing Attention Glitches with Flip-Flop Language Modeling",
+   "d": "2023-06-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…esize that attention glitches account for (some of) the closed-domain hallucinations in natural LLMs."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.01101",
+   "t": "How We Ruined The Internet",
+   "d": "2023-06-01",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "…Ruined The Internet. At the end of the 19th century the logician C.S. Peirce coined the term \"fallibilism\" for the \"... the doctrine that our know…",
+      "…rgeted advertisement). We propose that, following the prescription of Peirce, we can only resolve this contradiction by reconsidering some of our…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.01248",
+   "t": "How Ready are Pre-trained Abstractive Models and LLMs for Legal Case Judgement Summarization?",
+   "d": "2023-06-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tandard metrics for summary quality, we check for inconsistencies and hallucinations in the summaries. We see that abstractive summarization models genera…",
+      "…etrics such as ROUGE and BLEU. However, we often find inconsistent or hallucinated information in the generated abstractive summaries. Overall, our inve…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.01286",
+   "t": "KL-Divergence Guided Temperature Sampling",
+   "d": "2023-06-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ture increases, the prediction becomes diverse but also vulnerable to hallucinations -- generating tokens that are sensible but not factual. One common ap…",
+      "…ns that are sensible but not factual. One common approach to mitigate hallucinations is to provide source/grounding documents and the model is trained to…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.01417",
+   "t": "The Flawed Foundations of Fair Machine Learning",
+   "d": "2023-06-02",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…ing where group disparities exist, and that the trade-off presents an existential threat to the equitable, fair machine learning approach. Third, we introduce…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2306.01857",
+   "t": "Knowledge of cultural moral norms in large language models",
+   "d": "2023-06-02",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…relevance and challenges of incorporating cultural knowledge into the automated inference of moral norms."
+     ]
+    }
+   }
+  }
+ ]
+}

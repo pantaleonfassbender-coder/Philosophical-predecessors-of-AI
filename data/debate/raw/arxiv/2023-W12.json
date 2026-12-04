@@ -1,0 +1,74 @@
+{
+ "week": "2023-W12",
+ "from": "2023-03-20",
+ "to": "2023-03-26",
+ "fetched": "2026-12-04T14:41:01+00:00",
+ "final": true,
+ "total": 522,
+ "api_total": 522,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2303.11436",
+   "t": "Mind meets machine: Unravelling GPT-4's cognitive psychology",
+   "d": "2023-03-20",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…field of AI, by enabling machines to bridge the gap between human and machine reasoning."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.11730",
+   "t": "Abstract Visual Reasoning: An Algebraic Approach for Solving Raven's Progressive Matrices",
+   "d": "2023-03-21",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…oach for Solving Raven's Progressive Matrices. We introduce algebraic machine reasoning, a new reasoning framework that is well-suited for abstract reasoning…",
+      "…rk that is well-suited for abstract reasoning. Effectively, algebraic machine reasoning reduces the difficult process of novel problem-solving to routine alg…",
+      "…e operations on ideals beyond set-theoretic operations. Our algebraic machine reasoning framework is not only able to select the correct answer from a given…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.12024",
+   "t": "cTBLS: Augmenting Large Language Models with Conversational Tables",
+   "d": "2023-03-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ational Tables. Optimizing accuracy and performance while eliminating hallucinations of open-domain conversational large language models (LLMs) is an open…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.12350",
+   "t": "Artificial Intelligence and Dual Contract",
+   "d": "2023-03-22",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…sion in AI-driven systems, particularly in the context of the broader AI alignment problem."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2303.13780",
+   "t": "Towards Making the Most of ChatGPT for Machine Translation",
+   "d": "2023-03-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…its performance in the specific domain; 4) ChatGPT tends to generate hallucinations for non-English-centric MT tasks, which can be partially addressed by…"
+     ]
+    }
+   }
+  }
+ ]
+}

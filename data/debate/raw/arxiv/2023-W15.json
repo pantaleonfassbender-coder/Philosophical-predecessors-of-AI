@@ -1,0 +1,72 @@
+{
+ "week": "2023-W15",
+ "from": "2023-04-10",
+ "to": "2023-04-16",
+ "fetched": "2026-12-04T14:41:52+00:00",
+ "final": true,
+ "total": 441,
+ "api_total": 441,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2304.05510",
+   "t": "chatClimate: Grounding Conversational AI in Climate Science",
+   "d": "2023-04-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…-answering tasks (QA). However, they still face two major challenges: hallucination and outdated information after the training phase. These challenges t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.12241",
+   "t": "Positive AI: Key Challenges in Designing Artificial Intelligence for Wellbeing",
+   "d": "2023-04-12",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ontext, designing interventions to improve wellbeing, and maintaining AI alignment with wellbeing over time. The identification of these challenges prov…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.07029",
+   "t": "Challenges of learning multi-scale dynamics with AI weather models: Implications for stability and one solution",
+   "d": "2023-04-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…a few weeks or a few months. Either they exhibit numerical blow-up or hallucinate unrealistic dynamics of the atmospheric variables, akin to the curren…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.07772",
+   "t": "A Comprehensive Evaluation of Neural SPARQL Query Generation from Natural Language Questions",
+   "d": "2023-04-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rom incorrect URIs in SPARQL queries that are sometimes replaced with hallucinated URIs when using base models. This does not happen using the copy mech…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.07849",
+   "t": "ChatPLUG: Open-Domain Generative Dialogue System with Internet-Augmented Instruction Tuning for Digital Human",
+   "d": "2023-04-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uring instruction finetuning for alleviating the problem of knowledge hallucinations. We show that \\modelname outperforms state-of-the-art Chinese dialogu…"
+     ]
+    }
+   }
+  }
+ ]
+}

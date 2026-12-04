@@ -1,0 +1,223 @@
+{
+ "week": "2024-W36",
+ "from": "2024-09-02",
+ "to": "2024-09-08",
+ "fetched": "2026-12-04T15:17:27+00:00",
+ "final": true,
+ "total": 681,
+ "api_total": 681,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2409.00921",
+   "t": "Statically Contextualizing Large Language Models with Typed Holes",
+   "d": "2024-09-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…thesis. However, contemporary LLM-based code completion systems often hallucinate broken code because they lack appropriate context, particularly when…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.00965",
+   "t": "What does it take to get state of the art in simultaneous speech-to-speech translation?",
+   "d": "2024-09-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…aneous speech-to-speech model's performance, particularly focusing on hallucination-induced latency spikes. By systematically experimenting with various…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.12968",
+   "t": "MITHOS: Interactive Mixed Reality Training to Support Professional Socio-Emotional Interactions at Schools",
+   "d": "2024-09-02",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…presents the four stages and their implementation in a semi-automatic Wizard-of-Oz (WoZ) System. The WoZ system affords collecting data that are used fo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.13694",
+   "t": "Multi-Source Knowledge Pruning for Retrieval-Augmented Generation: A Benchmark and Empirical Study",
+   "d": "2024-09-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…is increasingly recognized as an effective approach to mitigating the hallucination of large language models (LLMs) through the integration of external k…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.03793",
+   "t": "Safeguarding AI Agents: Developing and Analyzing Safety Architectures",
+   "d": "2024-09-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…o adversarial attacks, lack of transparency, and tendency to generate hallucinations. As AI agents become more prevalent in critical sectors of the indust…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.02100",
+   "t": "On a heuristic approach to the description of consciousness as a hypercomplex system state and the possibility of machine consciousness (German edition)",
+   "d": "2024-09-03",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…f consciousness as a hypercomplex system state and the possibility of machine consciousness (German edition). This article presents a heuristic view that shows t…",
+      "…hines. In the literature, such system states are often referred to as machine consciousness. The article uses mathematical considerations to explain how artifici…",
+      "…iousness. The article uses mathematical considerations to explain how artificial consciousness could be generated and what advantages this would have for such AI sy…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.02291",
+   "t": "Initial Development and Evaluation of the Creative Artificial Intelligence through Recurring Developments and Determinations (CAIRDD) System",
+   "d": "2024-09-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…e created bona fide new content, in some cases - such as with harmful hallucinations - inadvertently, their deliberate creativity is seen by some to not m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.02976",
+   "t": "Hallucination Detection in LLMs: Fast and Memory-Efficient Fine-Tuned Models",
+   "d": "2024-09-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Detection in LLMs: Fast and Memory-Efficient Fine-Tuned Models. Uncer…",
+      "…e seen a surge in popularity in recent years, but they are subject to hallucinations, which may cause serious harm in high-risk settings. Despite their su…",
+      "…ing of LLM ensembles. We show that the resulting ensembles can detect hallucinations and are a viable approach in practice as only one GPU is needed for t…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.02897",
+   "t": "LongCite: Enabling LLMs to Generate Fine-grained Citations in Long-context QA",
+   "d": "2024-09-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…eading to concerns about their trustworthiness due to their potential hallucinations. In this work, we aim to enable long-context LLMs to generate respons…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.03021",
+   "t": "CLUE: Concept-Level Uncertainty Estimation for Large Language Models",
+   "d": "2024-09-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…vel uncertainty, and could be a useful tool for various tasks such as hallucination detection and story generation."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.03155",
+   "t": "Debate on Graph: a Flexible and Reliable Reasoning Framework for Large Language Models",
+   "d": "2024-09-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…r Large Language Models. Large Language Models (LLMs) may suffer from hallucinations in real-world applications due to the lack of relevant knowledge. In…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.03708",
+   "t": "RAG based Question-Answering for Contextual Response Prediction System",
+   "d": "2024-09-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tings, LLMs require access to a comprehensive knowledge base to avoid hallucinations. Retrieval Augmented Generation (RAG) emerges as a promising techniqu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.04057",
+   "t": "Self-Harmonized Chain of Thought",
+   "d": "2024-09-06",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…O represents a significant step towards more robust and generalizable automated reasoning in large language models."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.04181",
+   "t": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering",
+   "d": "2024-09-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering. Advancements in natural language processing ha…",
+      "…accuracy is critical, as in the biomedical domain. A key issue is the hallucination problem, where models generate information unsupported by the underly…",
+      "…nformation from a Knowledge Graph, substantially reducing errors like hallucinations. We evaluated the overall performance using a new benchmark dataset o…",
+      "…id approach effectively addresses common issues such as data gaps and hallucinations, offering a reliable and intuitive solution for question answering sy…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.15326",
+   "t": "Evaluating the Impact of a Specialized LLM on Physician Experience in Clinical Decision Support: A Comparison of Ask Avo and ChatGPT-4",
+   "d": "2024-09-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…topic with rapidly growing interest, but current shortcomings such as hallucinations and lack of clear source citations make them unreliable for use in th…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.16291",
+   "t": "Beyond Following: Mixing Active Initiative into Computational Creativity",
+   "d": "2024-09-06",
+   "m": {
+    "originate": {
+     "theme": [
+      "Beyond Following: Mixing Active Initiative into Computational Creativity. Generative Artificial Intelligence (AI) encounters limitations in ef…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2409.04707",
+   "t": "Enhancing Deep Learning with Optimized Gradient Descent: Bridging Numerical Methods and Neural Network Training",
+   "d": "2024-09-07",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…quiries of ancient Greece to the calculus contributions by Newton and Leibniz, optimization theory has significantly advanced. The persistent work…"
+     ]
+    }
+   }
+  }
+ ]
+}

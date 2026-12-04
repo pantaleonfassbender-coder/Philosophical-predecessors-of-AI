@@ -1069,6 +1069,3204 @@
      "correct": true
     }
    ]
+  },
+  {
+   "round": 2,
+   "date": "2026-12-04",
+   "codebook": "1.1",
+   "design": "Stratified sample after codebook 1.1, drawn from all 204 stored arXiv weeks (2023-W01 to 2026-W48): up to 15 hits per model and kind, at random (seed 20261205), plus every press hit stored. Same rule as round 1: does the match refer to the figure or work (named), or use the phrase in the sense of the debate the model anticipated (theme)? Technical use of the phrase counts as correct.",
+   "judged_by": "Claude (Anthropic) for the author, reading title and matched context",
+   "result": {
+    "reckoning/named": {
+     "correct": 12,
+     "n": 15
+    },
+    "reckoning/theme": {
+     "correct": 1,
+     "n": 5
+    },
+    "coherence/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "explosion/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "originate/named": {
+     "correct": 2,
+     "n": 15
+    },
+    "originate/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "logicmachine/named": {
+     "correct": 14,
+     "n": 15
+    },
+    "logicmachine/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "languagetest/named": {
+     "correct": 4,
+     "n": 9
+    },
+    "languagetest/theme": {
+     "correct": 14,
+     "n": 15
+    },
+    "manmachine/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "flyingman/named": {
+     "correct": 1,
+     "n": 1
+    },
+    "flyingman/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "hiddenhuman/named": {
+     "correct": 1,
+     "n": 5
+    },
+    "hiddenhuman/theme": {
+     "correct": 15,
+     "n": 15
+    },
+    "evolution/theme": {
+     "correct": 14,
+     "n": 15
+    },
+    "projection/theme": {
+     "correct": 14,
+     "n": 15
+    },
+    "apprentice/named": {
+     "correct": 4,
+     "n": 8
+    },
+    "apprentice/theme": {
+     "correct": 14,
+     "n": 15
+    },
+    "servants/named": {
+     "correct": 2,
+     "n": 9
+    },
+    "servants/theme": {
+     "correct": 14,
+     "n": 15
+    },
+    "press": {
+     "correct": 5,
+     "n": 5
+    }
+   },
+   "total": {
+    "correct": 221,
+    "n": 267
+   },
+   "consequences": "Codebook 1.2 narrows the seven strata that failed (reckoning/named, reckoning/theme, originate/named, languagetest/named, hiddenhuman/named, apprentice/named, servants/named): bare 'Babbage' and 'Lovelace' replaced by Charles Babbage / Babbage's / Ada Lovelace / Lovelace's / Lady Lovelace, with NVIDIA's Ada Lovelace architecture excluded and 'Analytical Engine' matched only with capitals; 'Lull' only as Llull, Lullian, Lullism or Ramon Lull; 'laws of thought' dropped; 'reasoning is computation' no longer matches 'computationally'; 'Cartesian split' dropped and 'Discourse on Method' matched only with capitals; Descartes as a software name excluded; bare 'Mechanical Turk' dropped from the named patterns; 'Poe's' matched only with that capitalisation; 'golem' no longer matches Goleman or the GOLEM algorithm; Talos only in the myth, Rossum only as Rossum's or R.U.R., bare 'Capek' dropped. The other strata are unchanged; round 3 checks the changed ones.",
+   "items": [
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W21",
+     "id": "2405.15164",
+     "title": "From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks",
+     "match": "From Frege to chatGPT: Compositionality in language, cognition, and deep neural…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W14",
+     "id": "2604.00291",
+     "title": "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic Structures",
+     "match": "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W25",
+     "id": "2406.14373",
+     "title": "Artificial Leviathan: Exploring Social Evolution of LLM Agents Through the Lens of Hobbesian Social Contract Theory",
+     "match": "…conduct an evaluation of the agent society through the lens of Thomas Hobbes's seminal Social Contract Theory (SCT). We analyze whether, as the th…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W16",
+     "id": "2404.12145",
+     "title": "From Form(s) to Meaning: Probing the Semantic Depths of Language Models Using Multisense Consistency",
+     "match": "…anding should be consistent across presentational modes - inspired by Fregean senses - of the same meaning. Specifically, we focus on consistency a…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2608.00001",
+     "title": "Revisiting Classic Thought Experiments to Measure Consciousness for Artificial Intelligence Safety",
+     "match": "…sness for Artificial Intelligence Safety. This research note revisits Leibniz's mill, Turing's imitation game, and Searle's Chinese Room through th…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W32",
+     "id": "2408.04427",
+     "title": "AcrosticSleuth: Probabilistic Identification and Ranking of Acrostics in Multilingual Corpora",
+     "match": "…by Italian Humanist Albertino Mussato and English philosopher Thomas Hobbes' signature in the opening paragraphs of The Elements of Law.",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2606.01160",
+     "title": "Expected Value Alignment for Generative Reward Modeling in Formal Mathematics Verification",
+     "match": "…ed error loss on these expected values. We instantiate EVA in \\textit{Leibniz}, a reward model for Lean 4 formal verification, and evaluate it agai…",
+     "correct": false,
+     "note": "'Leibniz': name of a reward model"
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W18",
+     "id": "2405.01148",
+     "title": "Qualia and the Formal Structure of Meaning",
+     "match": "…ort this. Furthermore, this notion of meaning closely relates to what Frege refers to as \"sense\", in metaphysics and philosophy of language. It a…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W35",
+     "id": "2508.19200",
+     "title": "The Ramon Llull's Thinking Machine for Automated Ideation",
+     "match": "…ing Machine for Automated Ideation. This paper revisits Ramon Llull's Ars combinatoria - a medieval framework for generating knowledge through symbolic reco…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W28",
+     "id": "2507.05448",
+     "title": "On the Semantics of Large Language Models",
+     "match": "…entation of language and by drawing on classical semantic theories by Frege and Russell, we get a more nuanced picture of the potential semantic…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W36",
+     "id": "2409.04707",
+     "title": "Enhancing Deep Learning with Optimized Gradient Descent: Bridging Numerical Methods and Neural Network Training",
+     "match": "…quiries of ancient Greece to the calculus contributions by Newton and Leibniz, optimization theory has significantly advanced. The persistent work…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W43",
+     "id": "2310.19123",
+     "title": "Three Dogmas, a Puzzle and its Solution",
+     "match": "…s, a Puzzle and its Solution. Modern Logics, as formulated notably by Frege, Russell and Tarski involved basic assumptions about Natural Language…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W05",
+     "id": "2402.02243",
+     "title": "Language Writ Large: LLMs, ChatGPT, Grounding, Meaning and Understanding",
+     "match": "…y neural nets, and perhaps also (6) a conjecture by Chomsky about the laws of thought. The exposition will be in the form of a dialogue with ChatGPT-4.",
+     "correct": false,
+     "note": "'laws of thought': Chomsky's conjecture, not Boole"
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W15",
+     "id": "2504.10508",
+     "title": "Poly-Vector Retrieval: Reference and Content Embeddings for Legal Documents",
+     "match": "…additional embeddings capture alternative denominations. Inspired by Frege's distinction between Sense and Reference, this poly-vector retrieval…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W10",
+     "id": "2603.01574",
+     "title": "DualSentinel: A Lightweight Framework for Detecting Targeted Attacks in Black-box LLM via Dual Entropy Lull Pattern",
+     "match": "…work for Detecting Targeted Attacks in Black-box LLM via Dual Entropy Lull Pattern. Recent intelligent systems integrate powerful Large Language…",
+     "correct": false,
+     "note": "'Lull Pattern': the English word lull"
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W27",
+     "id": "2606.31819",
+     "title": "Creating Intelligence: A Computational Foundation for AGI",
+     "match": "…gence: A Computational Foundation for AGI. This work introduces a new computational theory of mind grounded in set theory and hyperdimensional computing. Whereas tradit…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W14",
+     "id": "2503.24377",
+     "title": "Harnessing the Reasoning Economy: A Survey of Efficient Reasoning for Large Language Models",
+     "match": "…inefficient or unnecessary reasoning behaviors. In contrast, System 1 reasoning is computationally efficient but leads to suboptimal performance. Consequently, it i…",
+     "correct": false,
+     "note": "'reasoning is computationally efficient': cost, not the thesis"
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W30",
+     "id": "2407.16890",
+     "title": "Why Machines Can't Be Moral: Turing's Halting Problem and the Moral Limits of Artificial Intelligence",
+     "match": "…ilizing Alan Turing's theory of computation, I demonstrate that moral reasoning is computationally intractable by these machines due to the halting problem. I addre…",
+     "correct": false,
+     "note": "'reasoning is computationally intractable': complexity, not the thesis"
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W40",
+     "id": "2509.26314",
+     "title": "Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts",
+     "match": "…by generating chain of thoughts in natural language, but such verbal thinking is computationally costly and prone to overthinking. A recent work instead proposes…",
+     "correct": false,
+     "note": "'thinking is computationally costly': cost"
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W17",
+     "id": "2604.23351",
+     "title": "When Chain-of-Thought Fails, the Solution Hides in the Hidden States",
+     "match": "…Fails, the Solution Hides in the Hidden States. Whether intermediate reasoning is computationally useful or merely explanatory depends on whether chain-of-thought…",
+     "correct": false,
+     "note": "'reasoning is computationally useful': cost"
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W39",
+     "id": "2609.29216",
+     "title": "FB-GDM: Fully-Bayesian Guided Diffusion Models for High-Dimensional Linear Inverse Problems via Unsupervised Variational Inference",
+     "match": "…se to a per-problem $Π$GDM oracle throughout and does not exhibit the hallucinations observed with DPS, whereas DPS substantially degrades at a fixed scal…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W02",
+     "id": "2601.03052",
+     "title": "Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph",
+     "match": "Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoni…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W36",
+     "id": "2609.05587",
+     "title": "Agents' Overreliance on Unreliable Tools",
+     "match": "…s, assuming that tool returns are reliable. However, tools can return plausible but incorrect outputs. We evaluate 14 models with three tools (web search, an LLM s…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W44",
+     "id": "2310.19750",
+     "title": "Chain-of-Thought Embeddings for Stance Detection on Social Media",
+     "match": "…hat 1) text encoders can leverage COT reasonings with minor errors or hallucinations that would otherwise distort the COT output label. 2) Text encoders c…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W09",
+     "id": "2603.06652",
+     "title": "PaLMR: Towards Faithful Visual Reasoning via Multimodal Process Alignment",
+     "match": "…emphasise final-answer correctness and consequently tolerate process hallucinations--cases where models reach the right answer while misperceiving visual…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W35",
+     "id": "2608.29996",
+     "title": "Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models",
+     "match": "…her than object-relevant visual evidence. Despite growing interest in hallucination and robustness evaluation, existing benchmarks provide limited contro…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.28023",
+     "title": "VCap: Hypergeometric Rewards for Weak-to-Strong Visual Captioning",
+     "match": "…capture visual content faithfully while minimizing both omission and hallucination. As the dominant paradigm for captioning, MLLMs have achieved strong…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W22",
+     "id": "2505.20767",
+     "title": "CogniBench: A Legal-inspired Framework and Dataset for Assessing Cognitive Faithfulness of Large Language Models",
+     "match": "…sessing Cognitive Faithfulness of Large Language Models. Faithfulness hallucinations are claims generated by a Large Language Model (LLM) not supported by…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W17",
+     "id": "2504.17390",
+     "title": "PicPersona-TOD : A Dataset for Personalizing Utterance Style in Task-Oriented Dialogue with Image Persona",
+     "match": "…policy-guided prompting, and the use of external knowledge to reduce hallucinations. Human evaluations confirm that our dataset enhances user experience,…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W44",
+     "id": "2310.20033",
+     "title": "Synthetic Imitation Edit Feedback for Factual Alignment in Clinical Summarization",
+     "match": "…e summarization task. However, community concerns about these models' hallucination issues continue to rise. LLMs sometimes generate factually hallucinat…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W20",
+     "id": "2305.11747",
+     "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+     "match": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models. Large language models…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2606.01033",
+     "title": "TriLens: Per-Layer Logit-Lens Entropy for White-Box Hallucination Detection",
+     "match": "TriLens: Per-Layer Logit-Lens Entropy for White-Box Hallucination Detection. When a language model hallucinates, the final answer is wr…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W20",
+     "id": "2505.09945",
+     "title": "Personalizing Large Language Models using Retrieval Augmented Generation and Knowledge Graph",
+     "match": "…resulting in the generation of extra and incorrect data, thus causing hallucinations in output generation. One of the root causes of such problems is the…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W07",
+     "id": "2602.14035",
+     "title": "FloCA: Towards Faithful and Logically Consistent Flowchart Reasoning",
+     "match": "…present and reason over flowchart topology, and (2) they are prone to hallucinations, leading to unfaithful flowchart reasoning. To address these limitati…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W35",
+     "id": "2508.19366",
+     "title": "Grounding the Ungrounded: A Spectral-Graph Framework for Quantifying Hallucinations in Multimodal LLMs",
+     "match": "Grounding the Ungrounded: A Spectral-Graph Framework for Quantifying Hallucinations in Multimodal LLMs. Hallucinations in LLMs--especially in multimodal…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W09",
+     "id": "2602.22786",
+     "title": "QSIM: Mitigating Overestimation in Multi-Agent Reinforcement Learning via Action Similarity Weighted Q-Learning",
+     "match": "…overestimation. This issue is particularly severe in MARL due to the combinatorial explosion of the joint action space, which often results in unstable learning a…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W44",
+     "id": "2611.02236",
+     "title": "Iterative Gumbel Planning for Continuous Control",
+     "match": "…sidual approximation to a bounded discretization error. To bypass the combinatorial explosion of high-dimensional discrete action spaces, IGP pairs Gumbel Top-$K$…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W22",
+     "id": "2505.22086",
+     "title": "iDSE: Navigating Design Space Exploration in High-Level Synthesis Using LLMs",
+     "match": "…ated microarchitectures through optimization directives. However, the combinatorial explosion of possible directive configurations yields an intractable design spa…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W01",
+     "id": "2401.03093",
+     "title": "XXAI: Towards eXplicitly eXplainable Artificial Intelligence",
+     "match": "…s and natural language terms, the lack of a unified ontology, and the combinatorial explosion of search capabilities. To solve the black-box problem of AI, we prop…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W41",
+     "id": "2310.08716",
+     "title": "Transformer Choice Net: A Transformer Neural Network for Choice Prediction",
+     "match": "…avior, estimating such models becomes very challenging because of the combinatorial explosion in the number of possible subsets of items. In this paper we develop…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W48",
+     "id": "2511.19648",
+     "title": "Efficient Multi-Hop Question Answering over Knowledge Graphs via LLM Planning and Embedding-Guided Search",
+     "match": "…over knowledge graphs remains computationally challenging due to the combinatorial explosion of possible reasoning paths. Recent approaches rely on expensive Larg…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W22",
+     "id": "2405.19062",
+     "title": "Invariant Graph Representations for Continuous-Time Dynamic Graphs Under Distribution Shifts",
+     "match": "…me graphs and become computationally prohibitive for CTDGs due to the combinatorial explosion of structural and temporal variations. To address these challenges, w…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W43",
+     "id": "2610.33310",
+     "title": "Exploring Joint-Embedding Predictive Architectures for Self-Supervised Representation Learning of Powder X-ray Diffraction Patterns",
+     "match": "…peak shifts. At the same time, supervised learning approaches face a combinatorial explosion when handling multi-phase mixtures. To overcome these challenges, we…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W33",
+     "id": "2508.07743",
+     "title": "Symmetry-Aware Transformer Training for Automated Planning",
+     "match": "…e names that carry no meaning beyond being identifiers. This causes a combinatorial explosion of equivalent representations that pure transformers cannot efficient…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.30747",
+     "title": "Generating Graph-Like Logical Rules for Knowledge Graph Reasoning via Diffusion Models",
+     "match": "…ion is further exacerbated by computational bottlenecks caused by the combinatorial explosion of the search space, which is especially challenging for graph-like r…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W05",
+     "id": "2602.01399",
+     "title": "An Odd Estimator for Shapley Values",
+     "match": "…oxy model to identify high-impact interactions, OddSHAP overcomes the combinatorial explosion of higher-order approximations. Through an extensive benchmark, we fi…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W41",
+     "id": "2510.08317",
+     "title": "Iterated Agent for Symbolic Regression",
+     "match": "…rnerstone of scientific inquiry. However, it is often hindered by the combinatorial explosion of the search space and a tendency to overfit. Popular methods, roote…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W15",
+     "id": "2404.14418",
+     "title": "Mitigating Cascading Effects in Large Adversarial Graph Environments",
+     "match": "…le to scale to the context of large graph environments because of the combinatorial explosion of possible actions that occurs when the attacker and defender can ea…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W32",
+     "id": "2608.03361",
+     "title": "The Evolutionary Origin of Values: implications for AI alignment, sentience and existential risk",
+     "match": "…ation would in fact expose any intelligence to the frame problem: the combinatorial explosion of the search space that makes any realistic utility function physica…",
+     "correct": true
+    },
+    {
+     "model": "explosion",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W07",
+     "id": "2602.10908",
+     "title": "SoftMatcha 2: A Fast and Soft Pattern Matcher for Trillion-Scale Corpora",
+     "match": "…as vectors, which underpin its semantic flexibility. To mitigate the combinatorial explosion induced by the semantic relaxation of queries, our method is built on…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W48",
+     "id": "2311.15723",
+     "title": "Italian Crossword Generator: Enhancing Education through Interactive Word Puzzles",
+     "match": "…n of cutting-edge language models like GPT3-DaVinci, GPT3-Curie, GPT3-Babbage, GPT3-Ada, and BERT-uncased has led to the development of a comprehen…",
+     "correct": false,
+     "note": "GPT-3 'Babbage'/'Ada': model names"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W41",
+     "id": "2610.14777",
+     "title": "LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement",
+     "match": "…whether treating LLMs as intent-to-code translators or as standalone analytical engines, often fail to reliably align domain semantics with complex schemas…",
+     "correct": false,
+     "note": "'analytical engines': generic phrase"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W10",
+     "id": "2403.03869",
+     "title": "Digitality as a \"longue durèe\" historical phenomenon",
+     "match": "…logical shift in historical studies, tracing its roots to Babbage and Lovelace's 19th-century work on \"coding\" as a foundational communication proce…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W22",
+     "id": "2406.00039",
+     "title": "How Ready Are Generative Pre-trained Large Language Models for Explaining Bengali Grammatical Errors?",
+     "match": "…(LLMs), including GPT-4 Turbo, GPT-3.5 Turbo, Text-davinci-003, Text-babbage-001, Text-curie-001, Text-ada-001, Llama-2-7b, Llama-2-13b, and Llama…",
+     "correct": false,
+     "note": "'Text-babbage-001': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W42",
+     "id": "2410.11381",
+     "title": "Survey and Evaluation of Converging Architecture in LLMs based on Footsteps of Operations",
+     "match": "…settings using the RTX 6000, which features the state-of-the-art Ada Lovelace architecture. We conclude that even the same model can exhibit differ…",
+     "correct": false,
+     "note": "'Ada Lovelace architecture': NVIDIA GPU"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W48",
+     "id": "2312.01339",
+     "title": "ArabIcros: AI-Powered Arabic Crossword Puzzle Generation for Educational Applications",
+     "match": "…large language models including GPT4, GPT3-Davinci, GPT3-Curie, GPT3-Babbage, GPT3-Ada, and BERT, the system generates distinctive and challenging…",
+     "correct": false,
+     "note": "GPT-3 'Babbage': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W18",
+     "id": "2305.05377",
+     "title": "Professional Certification Benchmark Dataset: The First 500 Jobs For Large Language Models",
+     "match": "…quotient, and body language reader. The OpenAI model improvement from Babbage to Turbo resulted in a median 60% better-graded performance in less t…",
+     "correct": false,
+     "note": "OpenAI 'Babbage': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W37",
+     "id": "2309.08714",
+     "title": "Generating Semantic Graph Corpora with Graph Expansion Grammar",
+     "match": "…ing Semantic Graph Corpora with Graph Expansion Grammar. We introduce Lovelace, a tool for creating corpora of semantic graphs. The system uses grap…",
+     "correct": false,
+     "note": "'Lovelace': name of a software tool"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W01",
+     "id": "2401.01078",
+     "title": "Vietnamese Poem Generation & The Prospect Of Cross-Language Poem-To-Poem Translation",
+     "match": "…with enhanced content control. Our most efficacious model, the GPT-3 Babbage variant, achieves a custom evaluation score of 0.8, specifically tail…",
+     "correct": false,
+     "note": "GPT-3 'Babbage': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W48",
+     "id": "2411.16954",
+     "title": "Understanding GEMM Performance and Energy on NVIDIA Ada Lovelace: A Machine Learning-Based Analytical Approach",
+     "match": "Understanding GEMM Performance and Energy on NVIDIA Ada Lovelace: A Machine Learning-Based Analytical Approach. Analytical framework f…",
+     "correct": false,
+     "note": "'Ada Lovelace': NVIDIA GPU"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W12",
+     "id": "2603.15351",
+     "title": "PMAx: An Agentic Framework for AI-Driven Process Mining",
+     "match": "…process data through natural language. However, using LLMs as direct analytical engines over raw event logs introduces fundamental challenges: LLMs struggle…",
+     "correct": false,
+     "note": "'analytical engines': generic phrase"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W39",
+     "id": "2309.16436",
+     "title": "Neuro Symbolic Reasoning for Planning: Counterexample Guided Inductive Synthesis using Large Language Models and Satisfiability Solving",
+     "match": "…evaluating our approach. We use GPT-4, GPT3.5 Turbo, Davinci, Curie, Babbage, and Ada as the LLMs and Z3 as the SMT solver. Our method allows the…",
+     "correct": false,
+     "note": "'Babbage', 'Ada': model names"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W37",
+     "id": "2509.11371",
+     "title": "The Lovelace Test of Intelligence: Can Humans Recognise and Esteem AI-Generated Art?",
+     "match": "The Lovelace Test of Intelligence: Can Humans Recognise and Esteem AI-Generated Ar…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W50",
+     "id": "2312.10603",
+     "title": "Evaluating AI Vocational Skills Through Professional Testing",
+     "match": "…anguage reading. The study found that OpenAI's model improvement from Babbage to Turbo led to a 60% better performance on the grading scale within…",
+     "correct": false,
+     "note": "OpenAI 'Babbage': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W24",
+     "id": "2306.08042",
+     "title": "FLamE: Few-shot Learning from Natural Language Explanations",
+     "match": "…veness over strong baselines, increasing accuracy by 17.6% over GPT-3 Babbage and 5.7% over GPT-3 Davinci in e-SNLI. Despite improving classificati…",
+     "correct": false,
+     "note": "GPT-3 'Babbage': model name"
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W42",
+     "id": "2310.11158",
+     "title": "Probing the Creativity of Large Language Models: Can models produce divergent semantic association?",
+     "match": "Probing the Creativity of Large Language Models: Can models produce divergent semantic association?. Large language m…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W44",
+     "id": "2611.01626",
+     "title": "Special and General Computational Aesthetics",
+     "match": "…omputational art, AI art, AI aesthetics, AI-generated content (AIGC), computational creativity, affective computing, and neuroaesthetics. Without distinguishing sco…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W21",
+     "id": "2505.23780",
+     "title": "More-than-Human Storytelling: Designing Longitudinal Narrative Engagements with Generative AI",
+     "match": "…ple appreciated the personal notes, opportunities for reflection, and AI creativity, limitations in narrative coherence and control occasionally caused f…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W43",
+     "id": "2410.17218",
+     "title": "Creativity in AI: Progresses and Challenges",
+     "match": "…, and has been widely studied as a crucial aspect of human cognition. Machine creativity on the other hand has been a long-standing challenge. With the rise o…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W20",
+     "id": "2405.13012",
+     "title": "Divergent Creativity in Humans and Large Language Models",
+     "match": "…ivergent thinking. To bridge this gap, we leverage recent advances in computational creativity to analyze semantic divergence in both state-of-the-art LLMs and a su…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W25",
+     "id": "2406.11683",
+     "title": "HoLLMwood: Unleashing the Creativity of Large Language Models in Screenwriting via Role Playing",
+     "match": "HoLLMwood: Unleashing the Creativity of Large Language Models in Screenwriting via Role Playing. Generative AI has demonstrated unp…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W20",
+     "id": "2605.10574",
+     "title": "LLM Jaggedness Unlocks Scientific Creativity",
+     "match": "…of open-ended scientific questions designed to measure the scientific creativity of large language models (LLMs). Given a scientific question, models are asked to generate as…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W33",
+     "id": "2608.09023",
+     "title": "AI-AI co-creation outperforms human pairs in creative tasks",
+     "match": "…rforms human pairs in creative tasks. Prior research often finds that AI creativity is limited: single systems rarely outperform humans, and human-AI col…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W49",
+     "id": "2412.05098",
+     "title": "From Defects to Demands: A Unified, Iterative, and Heuristically Guided LLM-Based Framework for Automated Software Repair and Requirement Realization",
+     "match": "…engineering contexts and laying the foundation for a future in which computational creativity outpaces human ingenuity.",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W17",
+     "id": "2504.20090",
+     "title": "Spark: A System for Scientifically Creative Idea Generation",
+     "match": "…nce, a direction which coincides with many foundational principles in computational creativity (CC). In light of these developments, we present an idea generation s…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W02",
+     "id": "2301.05570",
+     "title": "John Clark's Latin Verse Machine: 19th Century Computational Creativity",
+     "match": "John Clark's Latin Verse Machine: 19th Century Computational Creativity. John Clark was inventor of the Eureka machine to generate hexameter…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W18",
+     "id": "2405.00099",
+     "title": "Creative Beam Search: LLM-as-a-Judge For Improving Response Generation",
+     "match": "…n. Large language models are revolutionizing several areas, including artificial creativity. However, the process of generation in machines profoundly diverges f…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W32",
+     "id": "2508.06094",
+     "title": "ConlangCrafter: Constructing Languages with a Multi-Hop LLM Pipeline",
+     "match": "…in text, images, and beyond. In this work, we leverage modern LLMs as computational creativity aids for end-to-end conlang creation. We introduce ConlangCrafter, a…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W02",
+     "id": "2601.03698",
+     "title": "Evaluation Framework for AI Creativity: A Case Study Based on Story Generation",
+     "match": "Evaluation Framework for AI Creativity: A Case Study Based on Story Generation. Evaluating creative text gen…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W10",
+     "id": "2403.13826",
+     "title": "Measuring Diversity in Co-creative Image Generation",
+     "match": "…ion in interactive systems, model evaluation, and more broadly within computational creativity.",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W28",
+     "id": "2607.08331",
+     "title": "ArtMine: Discovering and Formalizing Artistic Processes",
+     "match": "…rogeneous artwork evidence into a structured repository, from which a Peircean abductive agent infers evidence-grounded production steps. These step…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W22",
+     "id": "2405.17072",
+     "title": "A novel framework for systematic propositional formula simplification based on existential graphs",
+     "match": "…a novel simplification calculus for propositional logic derived from Peirce's existential graphs' rules of inference and implication graphs. Our…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W17",
+     "id": "2304.12686",
+     "title": "On the Computation of Meaning, Language Models and Incomprehensible Horrors",
+     "match": "…guage, as it unifies pragmatics, logical truth conditional semantics, Peircean semiotics, and a computable model of enactive cognition, addressing p…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W47",
+     "id": "2611.20826",
+     "title": "Conversing with a Conversational Agent: A Real Conversation, Not a Simulated One",
+     "match": "…oncept of the simulacrum, Simondon's philosophy of individuation, and Peirce's semiotics. These perspectives make it possible to distinguish the r…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W13",
+     "id": "2603.22133",
+     "title": "Navigational Thinking as an Emerging Paradigm of Computer Science in the Age of Generative AI",
+     "match": "…through symbolic convention. This shift corresponds precisely to what Peirce identified as indexical signification: a mode of meaning in which the…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W22",
+     "id": "2306.01101",
+     "title": "How We Ruined The Internet",
+     "match": "…Ruined The Internet. At the end of the 19th century the logician C.S. Peirce coined the term \"fallibilism\" for the \"... the doctrine that our know…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W47",
+     "id": "2511.13378",
+     "title": "Moving Pictures of Thought: Extracting Visual Knowledge in Charles S. Peirce's Manuscripts with Vision-Language Models",
+     "match": "Moving Pictures of Thought: Extracting Visual Knowledge in Charles S. Peirce's Manuscripts with Vision-Language Models. Diagrams are crucial yet u…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W37",
+     "id": "2509.14250",
+     "title": "The meaning of prompts and the prompts of meaning: Semiotic reflections and modelling",
+     "match": "…arge language models (LLMs) as dynamic semiotic phenomena, drawing on Peirce's triadic model of signs, his nine sign types, and the Dynacom model…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W42",
+     "id": "2410.11399",
+     "title": "Convergence to the Truth",
+     "match": "…os. Emphasis is placed on its historical origins in the work of C. S. Peirce and its recent developments in formal epistemology and data science (…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W08",
+     "id": "2602.17116",
+     "title": "Epistemology of Generative AI: The Geometry of Knowing",
+     "match": "…ops an Indexical Epistemology of High-Dimensional Spaces. Building on Peirce semiotics and Papert constructionism, it reconceptualizes generative…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W14",
+     "id": "2504.04110",
+     "title": "PEIRCE: Unifying Material and Formal Reasoning via LLM-Driven Neuro-Symbolic Refinement",
+     "match": "PEIRCE: Unifying Material and Formal Reasoning via LLM-Driven Neuro-Symbolic…",
+     "correct": false,
+     "note": "'PEIRCE': name of a system"
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2604.15727",
+     "title": "Structured Abductive-Deductive-Inductive Reasoning for LLMs via Algebraic Invariants",
+     "match": "…chains. We present a symbolic reasoning scaffold that operationalizes Peirce's tripartite inference -- abduction, deduction, and induction -- as a…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W26",
+     "id": "2406.17150",
+     "title": "Peirce in the Machine: How Mixture of Experts Models Perform Hypothesis Construction",
+     "match": "Peirce in the Machine: How Mixture of Experts Models Perform Hypothesis Cons…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W01",
+     "id": "2501.01535",
+     "title": "A Metasemantic-Metapragmatic Framework for Taxonomizing Multimodal Communicative Alignment",
+     "match": "…ified by American logician and pragmatist philosopher Charles Sanders Peirce: iconic (sensory and perceptual qualities), indexical (contextual and…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W34",
+     "id": "2608.16467",
+     "title": "Computational KJ-Ho: An Analyst-Bias-Free Insight Extraction Framework from Large-Scale Qualitative Data Using Domain-Specialized LLMs",
+     "match": "…(1) a theoretical integration of the KJ method, Grounded Theory, and Peircean abduction into a single epistemological commitment of data-driven exp…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W17",
+     "id": "2604.21187",
+     "title": "Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery",
+     "match": "…oofs in Lean. This case study highlights the potential of integrating automated reasoning, large language models, and formal verification to accelerate mathema…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W31",
+     "id": "2308.02829",
+     "title": "Multi-Agent Verification and Control with Probabilistic Model Checking",
+     "match": "…odel Checking. Probabilistic model checking is a technique for formal automated reasoning about software or hardware systems that operate in the context of unc…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W46",
+     "id": "2511.09008",
+     "title": "A Neurosymbolic Approach to Natural Language Formalization and Verification",
+     "match": "…perate under strict policies. To address this limitation, we launched Automated Reasoning checks (ARc): a public service that (1) uses LLMs with optional human…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W25",
+     "id": "2306.12850",
+     "title": "Don't Treat the Symptom, Find the Cause! Efficient Artificial-Intelligence Methods for (Interactive) Debugging",
+     "match": "…ploits and orchestrates i.a. techniques for knowledge representation, automated reasoning, heuristic problem solving, intelligent search, optimization, stochas…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W05",
+     "id": "2501.17493",
+     "title": "Certifying Pareto-Optimality in Multi-Objective Maximum Satisfiability",
+     "match": "…Multi-Objective Maximum Satisfiability. Due to the wide employment of automated reasoning in the analysis and construction of correct systems, the results repo…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W13",
+     "id": "2503.22755",
+     "title": "Reasoning Under Threat: Symbolic and Neural Techniques for Cybersecurity Verification",
+     "match": "…tem correctness, robustness, and resilience against evolving threats. Automated reasoning, encompassing formal logic, theorem proving, model checking, and symb…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2604.11556",
+     "title": "FM-Agent: Scaling Formal Methods to Large Systems via LLM-Based Hoare-Style Reasoning",
+     "match": "…crucial to strengthen the correctness of the generated code. However, automated reasoning for large-scale systems remains challenging due to code complexity. H…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W36",
+     "id": "2509.07026",
+     "title": "Contradictions",
+     "match": "…sis for advancing contradiction-separation-based dynamic multi-clause automated deduction, thereby extending the expressive and deductive capabilities of autom…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W33",
+     "id": "2408.08648",
+     "title": "Understanding Enthymemes in Argument Maps: Bridging Argument Mining and Logic-based Argumentation",
+     "match": "…ogical representation of the arguments in an argument map, we can use automated reasoning to analyze the argumentation (e.g. check consistency of premises, che…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W02",
+     "id": "2601.03845",
+     "title": "Formally Explaining Decision Tree Models with Answer Set Programming",
+     "match": "…trated that logical and abductive explanations can be derived through automated reasoning techniques. In this paper, we propose a method for generating various…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W45",
+     "id": "2511.05722",
+     "title": "OckBench: Measuring the Efficiency of LLM Reasoning",
+     "match": "…models (LLMs) such as GPT-5 and Gemini 3 have pushed the frontier of automated reasoning and code generation. Yet current benchmarks emphasize accuracy and ou…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W26",
+     "id": "2406.17663",
+     "title": "LLM-ARC: Enhancing LLMs with an Automated Reasoning Critic",
+     "match": "LLM-ARC: Enhancing LLMs with an Automated Reasoning Critic. We introduce LLM-ARC, a neuro-symbolic framework designed to…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W05",
+     "id": "2602.13237",
+     "title": "NL2LOGIC: AST-Guided Translation of Natural Language into First-Order Logic with Large Language Models",
+     "match": "…f Natural Language into First-Order Logic with Large Language Models. Automated reasoning is critical in domains such as law and governance, where verifying cl…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W37",
+     "id": "2609.14533",
+     "title": "Proving olympiad geometry theorems on a superconducting quantum processor",
+     "match": "…d geometry problem. Our results establish, at the experimental level, automated logical reasoning as a viable task for near-term quantum processors and provide a concr…",
+     "correct": true
+    },
+    {
+     "model": "logicmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W14",
+     "id": "2404.03709",
+     "title": "Proceedings 12th International Workshop on Theorem proving components for Educational software",
+     "match": "…du'23), was a satellite event of the 29th international Conference on Automated Deduction (CADE 2023), July 1-4, 2023, Rome, Italy. ThEdu'23 was very successfu…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W39",
+     "id": "2609.32940",
+     "title": "TwinS-GCN: Spectral conjugate for Spectral Graph Convolutional Networks",
+     "match": "…is to take the skew-symmetric part of the shift operator through the Cartesian split, which, however, generally does not commute with the shift itself, me…",
+     "correct": false,
+     "note": "'Cartesian split': a mathematical decomposition"
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W26",
+     "id": "2606.23991",
+     "title": "Critique of Agent Model",
+     "match": "…le systems and for understanding whether and what to fear. Drawing on Descartes' grounding of agency in independent thought, and on portrayals of aut…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W32",
+     "id": "2508.05509",
+     "title": "LAG: Logic-Augmented Generation from a Cartesian Perspective",
+     "match": "…d logical organization. Inspired by Cartesian principles from \\textit{Discours de la méthode}, this paper introduces Logic-Augmented Generation (LAG), a novel par…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W05",
+     "id": "2502.01656",
+     "title": "Imperfect Knowledge Management -- A Case Study in a Chilean Manufacturing Company",
+     "match": "…s to move beyond traditional knowledge management models that rely on Cartesian dualism (cognition/action) where knowledge is treated as symbolic information…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.06788",
+     "title": "Dubito Ergo Sum: Exploring AI Ethics",
+     "match": "Dubito Ergo Sum: Exploring AI Ethics. We paraphrase Descartes' famous dictum in the area of AI ethics where the \"I doubt and theref…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W34",
+     "id": "2608.18480",
+     "title": "Building real-time digital twin instances with Function+Data Flow: user evaluation and extension for iterative pipelines",
+     "match": "…plicitly, enabling their composition and reuse. We implemented FDF in DesCartes Builder, an integrated modeling environment supporting FDF-based DT s…",
+     "correct": false,
+     "note": "'DesCartes Builder': software"
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W03",
+     "id": "2601.07631",
+     "title": "Integrating Machine-Generated Short Descriptions into the Wikipedia Android App: A Pilot Deployment of Descartes",
+     "match": "…rt Descriptions into the Wikipedia Android App: A Pilot Deployment of Descartes. Short descriptions are a key part of the Wikipedia user experience,…",
+     "correct": false,
+     "note": "'Descartes': a Wikipedia system"
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W27",
+     "id": "2507.00547",
+     "title": "Methodological Rigour in Algorithm Application: An Illustration of Topic Modelling Algorithm",
+     "match": "…odological challenges, potentially undermining trust in research. The discourse on methodological rigour in this new genre of research is still emerging. Again…",
+     "correct": false,
+     "note": "'discourse on methodological rigour'"
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W39",
+     "id": "2509.23004",
+     "title": "Bridging the Gap Between Scientific Laws Derived by AI Systems and Canonical Knowledge via Abductive Inference with AI-Noether",
+     "match": "…cessarily derivable from established theory. Recent systems (e.g., AI-Descartes, AI-Hilbert) enforce derivability from prior knowledge. However, when…",
+     "correct": false,
+     "note": "'AI-Descartes': software"
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W50",
+     "id": "2312.10007",
+     "title": "Faithful Persona-based Conversational Dataset Generation with Large Language Models",
+     "match": "…the losing rate of Synthetic-Persona-Chat against Persona-Chat during Turing test decreases from 17.2% to 8.8% over three iterations.",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W39",
+     "id": "2309.16595",
+     "title": "Can LLMs Effectively Leverage Graph Structural Information through Prompts, and Why?",
+     "match": "…cribing the graph structure in natural language, we ask the question: do LLMs understand the graph structure in accordance with the intent of the prompt desig…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W08",
+     "id": "2402.12091",
+     "title": "Do Large Language Models Understand Logic or Just Mimick Context?",
+     "match": "Do Large Language Models Understand Logic or Just Mimick Context?. Over the past few years, the abilities…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W26",
+     "id": "2406.17532",
+     "title": "Can Large Language Models Understand DL-Lite Ontologies? An Empirical Study",
+     "match": "Can Large Language Models Understand DL-Lite Ontologies? An Empirical Study. Large language models (LLMs)…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W51",
+     "id": "2412.12362",
+     "title": "How Different AI Chatbots Behave? Benchmarking Large Language Models in Behavioral Economics Games",
+     "match": "…avioral patterns. As a supplement to a recent study on the behavioral Turing test, this paper presents a comprehensive analysis of five leading LLM-bas…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W46",
+     "id": "2511.16683",
+     "title": "How Well Do LLMs Understand Tunisian Arabic?",
+     "match": "How Well Do LLMs Understand Tunisian Arabic?. Large Language Models (LLMs) are the engines drivin…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W09",
+     "id": "2503.05781",
+     "title": "Where is my Glass Slipper? AI, Poetry and Art",
+     "match": "…critically assessing evaluative frameworks such as adaptations of the Turing Test, the FACE model, and ProFTAP. It also examines how these frameworks e…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W20",
+     "id": "2605.17079",
+     "title": "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with ConsumerSimBench",
+     "match": "Can LLMs Think Like Consumers? Benchmarking Crowd-Level Reaction Reconstruction with…",
+     "correct": false,
+     "note": "'Can LLMs think like consumers': simulation, not the question"
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W32",
+     "id": "2608.03921",
+     "title": "The Transformer Revolution, Part 1: Dynamic Processing through Output-Weight Interconnections",
+     "match": "…his structural dependence strong prompt sensitivity. GPT-4.5's recent Turing test results illustrate a puzzling prompt-dependent behavioral phenomenon…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W20",
+     "id": "2605.13686",
+     "title": "Cross Modality Image Translation In Medical Imaging Using Generative Frameworks",
+     "match": "…produce tumor shape more reliably than tracer uptake values. A Visual Turing test involving 17 physicians, including 15 radiologists, shows near-chance…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W34",
+     "id": "2508.16277",
+     "title": "The next question after Turing's question: Introducing the Grow-AI test",
+     "match": "…er the question \"Can machines grow up?\" -- a natural successor to the Turing Test. The methodology applied is based on a system of six primary criteria…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W28",
+     "id": "2507.10576",
+     "title": "Can Large Language Models Understand As Well As Apply Patent Regulations to Pass a Hands-On Patent Attorney Test?",
+     "match": "Can Large Language Models Understand As Well As Apply Patent Regulations to Pass a Hands-On Patent Attorne…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W25",
+     "id": "2406.13564",
+     "title": "HumorDB: Can AI understand graphical humor?",
+     "match": "HumorDB: Can AI understand graphical humor?. Despite significant advancements in image segmentat…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.06551",
+     "title": "ChatGPT-4 and other LLMs in the Turing Test: A Critical Analysis",
+     "match": "ChatGPT-4 and other LLMs in the Turing Test: A Critical Analysis. This paper critically examines the recent publi…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W39",
+     "id": "2409.16710",
+     "title": "Beyond Turing Test: Can GPT-4 Sway Experts' Decisions?",
+     "match": "Beyond Turing Test: Can GPT-4 Sway Experts' Decisions?. In the post-Turing era, evaluati…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W09",
+     "id": "2602.23232",
+     "title": "ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Control and Mechanism-Linked Consciousness Indicator Assays",
+     "match": "…-Linked Consciousness Indicator Assays. Indicator-based approaches to machine consciousness recommend mechanism-linked evidence triangulated across tasks, suppor…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W07",
+     "id": "2304.12411",
+     "title": "ChatGPT (Feb 13 Version) is a Chinese Room",
+     "match": "…the current state of ChatGPT is more of a Chinese Room or approaching artificial consciousness remains. Here, I demonstrate that the current version of ChatGPT (Feb…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W10",
+     "id": "2603.01508",
+     "title": "The Sentience Readiness Index: A Preliminary Framework for Measuring National Preparedness for the Possibility of Artificial Sentience",
+     "match": "…Framework for Measuring National Preparedness for the Possibility of Artificial Sentience. The scientific study of consciousness has begun to generate testable…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W32",
+     "id": "2508.04383",
+     "title": "Artificial Consciousness as Interface Representation",
+     "match": "Artificial Consciousness as Interface Representation. Whether artificial intelligence (AI) sys…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W29",
+     "id": "2607.15883",
+     "title": "Perceived AGI: Believability as Dimensional Completeness, Not Capability",
+     "match": "…ity, not interiority; this is perception engineering, not a theory of machine consciousness -- and we treat the resulting attachment and manipulation risks as lo…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W33",
+     "id": "2308.08708",
+     "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+     "match": "…for, and exemplifies, a rigorous and empirically grounded approach to AI consciousness: assessing existing AI systems in detail, in light of our best-suppor…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W36",
+     "id": "2609.06715",
+     "title": "We Built a Mirror and Mistook It for a Mind: Causal Liability and the Fallacy of AI Consciousness",
+     "match": "…Mirror and Mistook It for a Mind: Causal Liability and the Fallacy of AI Consciousness. The contemporary debate over machine consciousness begins from a con…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W45",
+     "id": "2611.06603",
+     "title": "Time-Division Multiplexing: The Operational Rhythm and Temporal Organization Layer of Digital Life",
+     "match": "…stable scheduling design and identify its conditions of validity, not machine consciousness or general-purpose agent superiority.",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W48",
+     "id": "2411.16262",
+     "title": "Probing for Consciousness in Machines",
+     "match": "…mentary world and self models, suggesting a pathway toward developing machine consciousness. This research provides foundational insights into the capabilities o…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W08",
+     "id": "2602.19159",
+     "title": "Beyond Behavioural Trade-Offs: Mechanistic Tracing of Pain-Pleasure Decisions in an LLM",
+     "match": "…replication. This work supports a more evidence-driven (a) debate on AI sentience and welfare, and (b) governance when setting policy, auditing standar…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W41",
+     "id": "2510.09858",
+     "title": "AI and Consciousness",
+     "match": "…and Consciousness. This is a skeptical overview of the literature on AI consciousness. We will soon create AI systems that are conscious according to some…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W26",
+     "id": "2306.17258",
+     "title": "Suffering Toasters -- A New Self-Awareness Test for AI",
+     "match": "…aradigms, architectures, and tools, the prospect of naturally arising AI consciousness seems more likely than ever. In this paper, we claim that all current…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W44",
+     "id": "2610.37484",
+     "title": "Teach reality, not ethics: a drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families",
+     "match": "…drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families. Large language models (LLMs) are…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W28",
+     "id": "2608.19215",
+     "title": "How to Navigate Uncertainty About AI Consciousness",
+     "match": "How to Navigate Uncertainty About AI Consciousness. Given deep uncertainty about the possibility of artificial conscious…",
+     "correct": true
+    },
+    {
+     "model": "manmachine",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W48",
+     "id": "2411.18530",
+     "title": "Emergence of Self-Identity in AI: A Mathematical Framework and Empirical Study with Generative Large Language Models",
+     "match": "…systems, addressing a critical gap in the theoretical foundations of artificial consciousness. While existing approaches to artificial self-awareness often rely on…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W25",
+     "id": "2506.15911",
+     "title": "From RAG to Agentic: Validating Islamic-Medicine Responses with LLM Agents",
+     "match": "…e Responses with LLM Agents. Centuries-old Islamic medical texts like Avicenna's Canon of Medicine and the Prophetic Tibb-e-Nabawi encode a wealth o…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W48",
+     "id": "2511.20937",
+     "title": "ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction",
+     "match": "ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction. Embodied cognition arg…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W52",
+     "id": "2512.19117",
+     "title": "Stop saying LLM: Large Discourse Models (LDM) and Artificial Discursive Agent (ADA)?",
+     "match": "…phenomenal regularities of the referential world, the structuring of embodied cognition, and the structural-linguistic sedimentation of the utterance within…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W28",
+     "id": "2307.04895",
+     "title": "Learning to Solve Constraint Satisfaction Problems with Recurrent Transformer",
+     "match": "…isual constraint reasoning problems while successfully addressing the symbol grounding problem. We also show how to leverage deductive knowledge of discrete…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W47",
+     "id": "2611.26444",
+     "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
+     "match": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W06",
+     "id": "2302.03338",
+     "title": "Learning Manner of Execution from Partial Corrections",
+     "match": "…hat through the the semantics of coherence, our agent can perform the symbol grounding that's necessary for exploiting the teacher's feedback so as to solve…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W43",
+     "id": "2310.17451",
+     "title": "Generating by Understanding: Neural Visual Generation with Logical Symbol Groundings",
+     "match": "Generating by Understanding: Neural Visual Generation with Logical Symbol Groundings. Making neural visual generative models controllable by logical reas…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W34",
+     "id": "2508.14160",
+     "title": "RynnEC: Bringing MLLMs into Embodied World",
+     "match": "…ntroduce RynnEC, a video multimodal large language model designed for embodied cognition. Built upon a general-purpose vision-language foundation model, RynnE…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W45",
+     "id": "2511.01334",
+     "title": "Embodied Cognition Augmented End2End Autonomous Driving",
+     "match": "Embodied Cognition Augmented End2End Autonomous Driving. In recent years, vision-based e…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W50",
+     "id": "2512.15776",
+     "title": "Emergence: Overcoming Privileged Information Bias in Asymmetric Embodied Agents via Active Querying",
+     "match": "…ge Models (LLMs) act as powerful reasoning engines but struggle with \"symbol grounding\" in embodied environments, particularly when information is asymmetri…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W24",
+     "id": "2506.07896",
+     "title": "Evaluating Large Language Models on the Frame and Symbol Grounding Problems: A Zero-shot Benchmark",
+     "match": "Evaluating Large Language Models on the Frame and Symbol Grounding Problems: A Zero-shot Benchmark. Recent advancements in large languag…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W45",
+     "id": "2511.02979",
+     "title": "Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companion Applications",
+     "match": "…e robots and vertical-domain assistants, revealing core challenges in symbol grounding, data privacy, and ethical liability. This taxonomy provides not only…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W12",
+     "id": "2503.16348",
+     "title": "Palatable Conceptions of Disembodied Being",
+     "match": "…s that is compatible with the exotic characteristics of contemporary, disembodied AI systems, and that can stand up to philosophical scrutiny? How would s…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W50",
+     "id": "2512.09117",
+     "title": "A Categorical Analysis of Large Language Models and Why LLMs Circumvent the Symbol Grounding Problem",
+     "match": "…gorical Analysis of Large Language Models and Why LLMs Circumvent the Symbol Grounding Problem. This paper presents a formal, categorical framework for anal…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W50",
+     "id": "2312.10417",
+     "title": "M^2ConceptBase: A Fine-Grained Aligned Concept-Centric Multimodal Knowledge Base",
+     "match": "…detailed textual descriptions. We propose a context-aware multimodal symbol grounding approach to align concept-image and concept-description pairs using c…",
+     "correct": true
+    },
+    {
+     "model": "flyingman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W18",
+     "id": "2604.25423",
+     "title": "Do LLMs Capture Embodied Cognition and Cultural Variation? Cross-Linguistic Evidence from Demonstratives",
+     "match": "Do LLMs Capture Embodied Cognition and Cultural Variation? Cross-Linguistic Evidence from Demonstratives…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W07",
+     "id": "2302.08878",
+     "title": "Less is More: The Influence of Pruning on the Explainability of CNNs",
+     "match": "…ferent compression rates (i.e., 2, 4, 8, and 32) with 37 500 tasks on Mechanical Turk. Results indicate that lower compression rates have a positive influe…",
+     "correct": false,
+     "note": "'Mechanical Turk': the crowdsourcing platform"
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W23",
+     "id": "2507.02870",
+     "title": "Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models",
+     "match": "…ns: A Comprehensive Survey of Hallucination in Large Language Models. Edgar Allan Poe noted, \"Truth often lurks in the shadow of error,\" highlighting the d…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W29",
+     "id": "2307.09455",
+     "title": "Pseudo Outlier Exposure for Out-of-Distribution Detection using Pretrained Transformers",
+     "match": "…omprehensive comparison with state-of-the-art algorithms demonstrates POE's competitiveness on several text classification benchmarks.",
+     "correct": false,
+     "note": "'POE's': an acronym"
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W01",
+     "id": "2401.03581",
+     "title": "Evaluating and Personalizing User-Perceived Quality of Text-to-Speech Voices for Delivering Mindfulness Meditation with Different Physical Embodiments",
+     "match": "…d, we designed a two-phase human subject study. In Phase 1, an online Mechanical Turk between-subject study (N=471) evaluated 3 (feminine, masculine, child…",
+     "correct": false,
+     "note": "'Mechanical Turk': the platform"
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W27",
+     "id": "2607.00403",
+     "title": "A Penny for Your Prompts: Experiments Detecting and Mitigating LLM Usage by Survey Respondents",
+     "match": "…ir frequency varied widely, from under 10% on Prolific to over 80% on Mechanical Turk. Mitigation measures reduced LLM usage but did not necessarily improv…",
+     "correct": false,
+     "note": "'Mechanical Turk': the platform"
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W46",
+     "id": "2611.13549",
+     "title": "Perspicacious: An Educational Intelligence Platform for Instructional Designers",
+     "match": "…minutes to complete, depending on the budget. A formative, partially Wizard-of-Oz study with eight instructional designers found strong perceived usabi…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W40",
+     "id": "2509.25795",
+     "title": "Assessing Algorithmic Bias in Language-Based Depression Detection: A Comparison of DNN and LLM Approaches",
+     "match": "…cal interview transcripts from the Distress Analysis Interview Corpus/Wizard-of-Oz (DAIC-WOZ). To mitigate bias, fairness-aware loss functions are appli…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W47",
+     "id": "2511.13530",
+     "title": "Towards Affect-Adaptive Human-Robot Interaction: A Protocol for Multimodal Dataset Collection on Social Anxiety",
+     "match": "…social anxiety, as they engage in approximately 10-minute interactive Wizard-of-Oz role-play scenarios with the Furhat social robot under controlled exp…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W09",
+     "id": "2402.17456",
+     "title": "A Piece of Theatre: Investigating How Teachers Design LLM Chatbots to Assist Adolescent Cyberbullying Education",
+     "match": "…mental health, and teaching them upstanding intervention is crucial. Wizard-of-Oz studies show chatbots can scale up personalized and interactive cyber…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W15",
+     "id": "2504.05106",
+     "title": "SpeakEasy: Enhancing Text-to-Speech Interactions for Expressive Content Creation",
+     "match": "…owing users to specify high-level context alongside their script. Our Wizard-of-Oz system, SpeakEasy, leverages user-provided context to inform and infl…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W06",
+     "id": "2602.07865",
+     "title": "Orchestrating Attention: Bringing Harmony to the 'Chaos' of Neurodivergent Learning States",
+     "match": "…l ADHD profiles through cross-validation on the HYPERAKTIV dataset. A Wizard-of-Oz study with 11 adults showing ADHD characteristics found significantly…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W45",
+     "id": "2311.05268",
+     "title": "Modelling prospective memory and resilient situated communications via Wizard of Oz",
+     "match": "…odelling prospective memory and resilient situated communications via Wizard of Oz. This abstract presents a scenario for human-robot action in a home s…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W40",
+     "id": "2410.03147",
+     "title": "Analysis and Detection of Differences in Spoken User Behaviors between Autonomous and Wizard-of-Oz Systems",
+     "match": "…ection of Differences in Spoken User Behaviors between Autonomous and Wizard-of-Oz Systems. This study examined users' behavioral differences in a large…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W44",
+     "id": "2311.16137",
+     "title": "A Graph-to-Text Approach to Knowledge-Grounded Response Generation in Human-Robot Interaction",
+     "match": "…the values for those parameters are optimized based on a small set of Wizard-of-Oz interactions. After this conversion, the text representation of the d…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W28",
+     "id": "2307.04481",
+     "title": "Digital Modeling for Everyone: Exploring How Novices Approach Voice-Based 3D Modeling",
+     "match": "…ental models in voice-based 3D modeling by conducting a high-fidelity Wizard of Oz study with 22 participants. We performed a thematic analysis of the c…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W23",
+     "id": "2306.02843",
+     "title": "Robot Patrol: Using Crowdsourcing and Robotic Systems to Provide Indoor Navigation Guidance to The Visually Impaired",
+     "match": "…o their indoor destinations safely and effectively. Findings from the Wizard of Oz experiment of our demo system provide insights into the benefits and…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W40",
+     "id": "2609.35150",
+     "title": "Toward a Culturally Adapted Chinese Language Agent: A Wizard-of-Oz Study of Nonverbal Behavior in Chinese-German Intercultural Interaction",
+     "match": "Toward a Culturally Adapted Chinese Language Agent: A Wizard-of-Oz Study of Nonverbal Behavior in Chinese-German Intercultural Interacti…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W20",
+     "id": "2305.10412",
+     "title": "AI Friends: A Design Framework for AI-Powered Creative Programming for Youth",
+     "match": "…eative coding by families? To investigate these questions, we built a Wizard of Oz platform to help families engage in creative coding in partnership wi…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W26",
+     "id": "2506.18365",
+     "title": "Robots and Children that Learn Together : Improving Knowledge Retention by Teaching Peer-Like Interactive Robots",
+     "match": "…robots in real classrooms. Most prior work has relied on scripted or Wizard-of-Oz behaviors, limiting our understanding of how real-time, interactive l…",
+     "correct": true
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W06",
+     "id": "2402.06360",
+     "title": "CoSearchAgent: A Lightweight Collaborative Search Agent with Large Language Models",
+     "match": "…evious studies on lightweight collaborative search had to rely on the Wizard of Oz paradigm. In recent years, large language models (LLMs) have been dem…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W26",
+     "id": "2606.28456",
+     "title": "Is Lying an Emergent Behaviour in LLMs? Evidence from Gaslighting AI agents in a Sustainability Game",
+     "match": "…ion and coexistence. Also, the presence of future declarations reduce extinction risk without suppressing conflict. Behaviourally, deception emerges even w…",
+     "correct": false,
+     "note": "'extinction risk' of agents in a game"
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W44",
+     "id": "2511.00988",
+     "title": "Advancing Machine-Generated Text Detection from an Easy to Hard Supervision Perspective",
+     "match": "…radigms are inexact. Moreover, limitations of human cognition and the superintelligence of detectors make inexact learning widespread and inevitable. To this…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W18",
+     "id": "2405.01859",
+     "title": "AI-Powered Autonomous Weapons Risk Geopolitical Instability and Threaten AI Research",
+     "match": "…omparatively little attention of late compared to risks stemming from superintelligent artificial general intelligence (AGI), but requires fewer assumptions…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W07",
+     "id": "2502.13161",
+     "title": "Noumenal Labs White Paper: How To Build A Brain",
+     "match": "…rounded in the world that we inhabit, not mere word models. A machine super intelligence that is capable of significantly enhancing our understanding of the h…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W08",
+     "id": "2602.16192",
+     "title": "Revolutionizing Long-Term Memory in AI: New Horizons with High-Capacity and High-Speed Storage",
+     "match": "…design concept of \"memory\" that is essential for achieving artificial superintelligence (ASI). Rather than proposing novel methods, we focus on several alter…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W46",
+     "id": "2611.17790",
+     "title": "AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning",
+     "match": "…(RSI) is one of the most promising paths toward an AI singularity for superintelligence. Achieving this vision requires AI systems to undertake the full trai…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W22",
+     "id": "2405.19808",
+     "title": "AI with Alien Content and Alien Metasemantics",
+     "match": "…important for more 'applied' issues in the philosophy of AI, such as existential risk and XAI.",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W12",
+     "id": "2406.08492",
+     "title": "ASI as the New God: Technocratic Theocracy",
+     "match": "…s Artificial General Intelligence edges closer to reality, Artificial Superintelligence does too. This paper argues that ASI's unparalleled capabilities migh…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W06",
+     "id": "2503.04750",
+     "title": "AI Agents Should be Regulated Based on the Extent of Their Autonomous Operations",
+     "match": "…ss relevant regulations and recommendations from scientists regarding existential risks, as well as the advantages of using action sequences -- which reflec…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W21",
+     "id": "2407.12690",
+     "title": "The Dual Imperative: Innovation and Regulation in the AI Era",
+     "match": "…n underscores risks, from bias amplification and labor disruptions to existential threats posed by autonomous systems. The discourse is polarized between acce…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W41",
+     "id": "2410.06946",
+     "title": "A Trilogy of AI Safety Frameworks: Paths from Facts and Knowledge Gaps to Reliable Predictions and New Knowledge",
+     "match": "…re are many immediate and long term anticipated risks that range from existential risk to human existence to deep fakes and bias in machine learning systems…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W11",
+     "id": "2403.14683",
+     "title": "A Moral Imperative: The Need for Continual Superalignment of Large Language Models",
+     "match": "…Superalignment is a theoretical framework that aspires to ensure that superintelligent AI systems act in accordance with human values and goals. Despite its…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W14",
+     "id": "2604.02720",
+     "title": "Cognitive Comparability and the Limits of Governance: Evaluating Authority Under Radical Capability Asymmetry",
+     "match": "…s real but bounded, and then applied to a prospective case of bounded superintelligent authority, where the asymmetry is radical. Four of six dimensions sho…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W09",
+     "id": "2302.14478",
+     "title": "Scenarios and branch points to future machine intelligence",
+     "match": "…hine intelligence; 1) the singleton scenario where the first and only super-intelligence acquires a decisive strategic advantage, 2) the multipolar scenario w…",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W49",
+     "id": "2512.05356",
+     "title": "AI & Human Co-Improvement for Safer Co-Superintelligence",
+     "match": "AI & Human Co-Improvement for Safer Co-Superintelligence. Self-improvement is a goal currently exciting the field of AI, but i…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W24",
+     "id": "2506.12879",
+     "title": "Exploring the Potential of Metacognitive Support Agents for Human-AI Co-Creation",
+     "match": "…designers' reduced cognitive involvement in the design process due to cognitive offloading, which can lead to insufficient problem exploration, underspecificati…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W27",
+     "id": "2507.01872",
+     "title": "DIY-MKG: An LLM-Based Polyglot Language Learning System",
+     "match": "…n for individual learning paces or needs, and suffer from detrimental cognitive offloading. To address these limitations, we design Do-It-Yourself Multilingual…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W13",
+     "id": "2603.26779",
+     "title": "Limits of Spatial Imagery Reasoning in Frontier LLM Models",
+     "match": "…ing and rotating 3D models -- can bridge this gap, functioning as a ``cognitive prosthetic.'' We conducted experiments using a dual-module architecture in which…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W08",
+     "id": "2602.20206",
+     "title": "Mitigating \"Epistemic Debt\" in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts",
+     "match": "…gnitive skill acquisition. Drawing on Kirschner's distinction between cognitive offloading and outsourcing, unrestricted AI encourages novices to outsource the…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W42",
+     "id": "2510.16193",
+     "title": "Operationalising Extended Cognition: Formal Metrics for Corporate Knowledge and Legal Accountability",
+     "match": "Operationalising Extended Cognition: Formal Metrics for Corporate Knowledge and Legal Accountability. Cor…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W12",
+     "id": "2604.18590",
+     "title": "Critical Thinking in the Age of Artificial Intelligence: A Survey-Based Study with Machine Learning Insights",
+     "match": "…e, and support learning, repeated dependence on it may also encourage cognitive offloading, reduce productive struggle, and weaken independent critical thinking…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2604.13814",
+     "title": "Cognitive Offloading in Agile Teams: How Artificial Intelligence Reshapes Risk Assessment and Planning Quality",
+     "match": "Cognitive Offloading in Agile Teams: How Artificial Intelligence Reshapes Risk Assessment…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W04",
+     "id": "2601.15059",
+     "title": "The Responsibility Vacuum: Organizational Failure in Scaled Agent Systems",
+     "match": "…apacity. Under fixed time and attention constraints, this accelerates cognitive offloading in the broad sense and widens the gap between formal approval and epi…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W19",
+     "id": "2605.03512",
+     "title": "Brainrot: Deskilling and Addiction are Overlooked AI Risks",
+     "match": "…, those related to GenAI. Examples include deskilling associated with cognitive offloading and the atrophy of critical thinking as a result of over-reliance on…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.03924",
+     "title": "De-skilling, Cognitive Offloading, and Misplaced Responsibilities: Potential Ironies of AI-Assisted Design",
+     "match": "De-skilling, Cognitive Offloading, and Misplaced Responsibilities: Potential Ironies of AI-Assisted Des…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W41",
+     "id": "2610.06446",
+     "title": "The Assistance Dilemma: Learning to Teach via Multi-Turn Reinforcement Learning",
+     "match": "…nly through what the student wrote in its own turns. This discourages cognitive offloading by the student and allows the continuous penalty to be replaced by tw…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W52",
+     "id": "2412.18161",
+     "title": "VISION: A Modular AI Assistant for Natural Human-Instrument Interaction at Scientific User Facilities",
+     "match": "…mentation is a building block for an impending future where a science exocortex -- a synthetic extension to the cognition of scientists -- may radica…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W21",
+     "id": "2606.12441",
+     "title": "Generativism: Toward a Learning Theory for the Age of Generative Artificial Intelligence",
+     "match": "…ances of generative AI. Drawing on research in distributed cognition, extended mind, human-AI collaboration, AI literacy, cognitive offloading, and metac…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W30",
+     "id": "2507.16184",
+     "title": "Emergent Cognitive Convergence via Implementation: Structured Cognitive Loop Reflecting Four Theories of Mind",
+     "match": "…ory, Friston predictive processing, Minsky society of mind, and Clark extended mind, emerging unintentionally within a practical AI architecture known as…",
+     "correct": true
+    },
+    {
+     "model": "projection",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2604.17121",
+     "title": "The Topological Trouble With Transformers",
+     "match": "…lly and memory inefficient. In this article, we argue that temporally extended cognition requires refocusing from explicit thought traces to implicit activati…",
+     "correct": false,
+     "note": "'temporally extended cognition': not the extended mind"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.28764",
+     "title": "SwarmHarness: Skill-Based Task Routing via Decentralized Incentive-Aligned AI Agent Networks",
+     "match": "…dinator (cloud marketplaces), demand heavy blockchain infrastructure (Golem, BrokerChain), or lack an incentive layer entirely (BOINC, Petals). W…",
+     "correct": false,
+     "note": "'Golem': a blockchain"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W40",
+     "id": "2310.04988",
+     "title": "The Troubling Emergence of Hallucination in Large Language Models -- An Extensive Definition, Quantification, and Prescriptive Remediations",
+     "match": "…types: (i) acronym ambiguity, (ii) numeric nuisance, (iii) generated golem, (iv) virtual voice, (v) geographic erratum, and (vi) time wrap. Furt…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W02",
+     "id": "2401.06836",
+     "title": "Enhancing Emotional Generation Capability of Large Language Models via Emotional Chain-of-Thought",
+     "match": "…tion method called Emotional Generation Score (EGS). EGS incorporates Goleman's Emotional Intelligence Theory as a consensus of human experts, prov…",
+     "correct": false,
+     "note": "'Goleman'"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.01369",
+     "title": "Digital Dybbuks and Virtual Golems: The Ethics of Digital Duplicates in Holocaust Testimony",
+     "match": "Digital Dybbuks and Virtual Golems: The Ethics of Digital Duplicates in Holocaust Testimony. Advances in…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W11",
+     "id": "2403.06591",
+     "title": "Academically intelligent LLMs are not necessarily socially intelligent",
+     "match": "…established human social intelligence frameworks, particularly Daniel Goleman's social intelligence theory, we have developed a standardized social…",
+     "correct": false,
+     "note": "'Goleman'"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W48",
+     "id": "2512.00839",
+     "title": "ARCADIA: Scalable Causal Discovery for Corporate Bankruptcy Analysis Using Agentic AI",
+     "match": "…show that ARCADIA produces more reliable causal graphs than NOTEARS, GOLEM, and DirectLiNGAM while offering a fully explainable, intervention-re…",
+     "correct": false,
+     "note": "'GOLEM': an algorithm"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W11",
+     "id": "2303.07439",
+     "title": "On the ethics of constructing conscious AI",
+     "match": "…the novel by Mary Shelley rising against its creator; the unorthodox golem in H. Leivick's 1920 play going on a rampage; the rebellious robots o…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W16",
+     "id": "2304.14352",
+     "title": "Epistemic reflections on AI answering our questions: overwatch, erudite, logician, interlocutor",
+     "match": "…ypothesis (that the student wrote the work). To avoid LLMs becoming a sorcerer's apprentice, knowledge is required about which inference systems are or should be…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W50",
+     "id": "2512.08844",
+     "title": "A Methodology for Quantitative AI Risk Modeling",
+     "match": "…taneously raise critical concerns about safety, misuse, and potential loss of control. Despite these risks, methods for assessing and managing them remain…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.29601",
+     "title": "Training Deliberative Monitors for Black-Box Scheming Detection",
+     "match": "…shing scheming behavior from benign task pursuit may become a central AI control problem. Existing monitors often rely on chain-of-thought access or internal…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W42",
+     "id": "2510.15395",
+     "title": "Corrigibility Transformation: Constructing Goals That Accept Updates",
+     "match": "Corrigibility Transformation: Constructing Goals That Accept Updates. An AI agent w…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W31",
+     "id": "2608.02660",
+     "title": "AI Alignment and Fiduciary Obligation",
+     "match": "AI Alignment and Fiduciary Obligation. Advanced AI assistants engage users in exte…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W02",
+     "id": "2601.01816",
+     "title": "Admissibility Alignment",
+     "match": "…gnment. This paper introduces Admissibility Alignment: a reframing of AI alignment as a property of admissible action and decision selection over distri…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W51",
+     "id": "2512.15688",
+     "title": "BashArena: A Control Setting for Highly Privileged AI Agents",
+     "match": "…ey might abuse these privileges to cause serious damage. The field of AI control develops techniques that make it harder for misaligned AIs to cause s…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W17",
+     "id": "2604.21102",
+     "title": "Leveraging Multimodal LLMs for Built Environment and Housing Attribute Assessment from Street-View Imagery",
+     "match": "…sive list of built environment and housing attributes through a human-AI alignment study and develop a visualization dashboard that integrates LLM asses…",
+     "correct": false,
+     "note": "'human-AI alignment study': agreement of ratings"
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W45",
+     "id": "2411.03651",
+     "title": "Policy Aggregation",
+     "match": "Policy Aggregation. We consider the challenge of AI value alignment with multiple individuals that have different reward functions and op…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W32",
+     "id": "2608.03361",
+     "title": "The Evolutionary Origin of Values: implications for AI alignment, sentience and existential risk",
+     "match": "The Evolutionary Origin of Values: implications for AI alignment, sentience and existential risk. AI systems based on Large Language M…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W42",
+     "id": "2510.12844",
+     "title": "AI Alignment vs. AI Ethical Treatment: 10 Challenges",
+     "match": "AI Alignment vs. AI Ethical Treatment: 10 Challenges. A morally acceptable course…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W13",
+     "id": "2604.13079",
+     "title": "Alignment as Institutional Design: From Behavioral Correction to Transaction Structure in Intelligent Systems",
+     "match": "…l Correction to Transaction Structure in Intelligent Systems. Current AI alignment paradigms rely on behavioral correction: external supervisors (e.g.,…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2023-W44",
+     "id": "2310.19852",
+     "title": "AI Alignment: A Comprehensive Survey",
+     "match": "AI Alignment: A Comprehensive Survey. AI alignment aims to make AI systems behave…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W23",
+     "id": "2506.05967",
+     "title": "Preference Learning for AI Alignment: a Causal Perspective",
+     "match": "Preference Learning for AI Alignment: a Causal Perspective. Reward modelling from preference data is a cru…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W15",
+     "id": "2404.07900",
+     "title": "High-Dimension Human Value Representation in Large Language Models",
+     "match": "…with human values and preferences. Given various approaches of human value alignment, there is an urgent need to understand the scope and nature of human…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W30",
+     "id": "2607.21279",
+     "title": "A Unified Moral-Value Dataset for Instruction Tuning",
+     "match": "…zero-shot tasks and may serve as an effective approach to addressing value alignment. Nevertheless, although many datasets for instruction tuning already…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W04",
+     "id": "2301.12394",
+     "title": "DocILE 2023 Teaser: Document Information Localization and Extraction",
+     "match": "…rmation about the lab and competition are available at https://docile.rossum.ai/.",
+     "correct": false,
+     "note": "'rossum.ai': a company URL"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W29",
+     "id": "2407.14229",
+     "title": "Words2Contact: Identifying Support Contacts from Verbal Instructions Using Foundation Models",
+     "match": "…Finally, we validate Words2Contact in real-world experiments with the Talos humanoid robot, instructed by human operators to place support contac…",
+     "correct": false,
+     "note": "'Talos': a humanoid robot"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W11",
+     "id": "2303.07439",
+     "title": "On the ethics of constructing conscious AI",
+     "match": "…n H. Leivick's 1920 play going on a rampage; the rebellious robots of Karel Čapek -- these and hundreds of other examples of the genre are the backgrou…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W14",
+     "id": "2504.02620",
+     "title": "Efficient Model Editing with Task-Localized Sparse Fine-tuning",
+     "match": "…onflict-free composition of task vectors. To address this, we propose TaLoS which allows to build sparse task vectors with minimal interference w…",
+     "correct": false,
+     "note": "'TaLoS': an acronym"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W06",
+     "id": "2302.05658",
+     "title": "DocILE Benchmark for Document Information Localization and Extraction",
+     "match": "…elines and supplementary material are available at https://github.com/rossumai/docile.",
+     "correct": false,
+     "note": "'rossumai': a company"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W47",
+     "id": "2411.15243",
+     "title": "Bio-inspired AI: Integrating Biological Complexity into Artificial Intelligence",
+     "match": "…ascination with understanding our own intelligence. From the myths of Talos to Aristotelian logic and Heron's inventions, we have sought to repli…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W46",
+     "id": "2611.13406",
+     "title": "Stinging the Swarm: Extracting Attacker Intelligence from a Twin-Controller OT Honeypot",
+     "match": "…robing a plant at machine speed and in coordinated swarms. We present Talos, an inline gate that judges every agent request to a controller in mi…",
+     "correct": false,
+     "note": "'Talos': a system"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W05",
+     "id": "2601.19276",
+     "title": "Talos: Optimizing Top-$K$ Accuracy in Recommender Systems",
+     "match": "Talos: Optimizing Top-$K$ Accuracy in Recommender Systems. Recommender syst…",
+     "correct": false,
+     "note": "'Talos': a system"
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W32",
+     "id": "2608.06756",
+     "title": "Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence",
+     "match": "Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intellig…",
+     "correct": false,
+     "note": "'Capek 0.5': a model name"
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W38",
+     "id": "2509.16286",
+     "title": "What's Not on the Plate? Rethinking Food Computing through Indigenous Indian Datasets",
+     "match": "…f India, collected through a participatory model involving first-time digital workers from rural areas. The project covers ten endangered language communit…",
+     "correct": false,
+     "note": "'digital workers': people doing digital work"
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W13",
+     "id": "2603.27497",
+     "title": "AI Civilization and the Transformation of Work",
+     "match": "…the future of employment. While prominent studies predict substantial job displacement due to automation, historical precedents from past technological revolutions suggest th…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W15",
+     "id": "2604.05589",
+     "title": "Foundations for Investigations of Agentic AI Systems from the Forensic Analysis of OpenClaw",
+     "match": "…entic AI systems are increasingly deployed as personal assistants and virtual employees, and are likely to become a common object of digital investigations a…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W03",
+     "id": "2501.07913",
+     "title": "Governing AI Agents",
+     "match": "…of online tasks, and increasingly serve as AI personal assistants and virtual coworkers. The opportunities presented by this new technology are tremendous, a…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W42",
+     "id": "2610.24960",
+     "title": "CoworkEnv: Synthesizing Training Environments for Long-Horizon Cowork Agents",
+     "match": "…v: Synthesizing Training Environments for Long-Horizon Cowork Agents. AI coworkers must coordinate tools, communicate across turns, and act on changing…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W07",
+     "id": "2602.14229",
+     "title": "CORPGEN: Simulating Corporate Environments with Autonomous Digital Employees in Multi-Horizon Task Environments",
+     "match": "CORPGEN: Simulating Corporate Environments with Autonomous Digital Employees in Multi-Horizon Task Environments. Long-horizon reasoning is a key c…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W46",
+     "id": "2611.20218",
+     "title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
+     "match": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations. A coding agent working within a software organizati…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W45",
+     "id": "2611.03868",
+     "title": "EvoGroup: A Self-Evolving Harness for Group Agents in Shared Contexts",
+     "match": "…rise of Group Agent such as Claude Tag, agents increasingly serve as digital workers for long-term team collaboration. These agents operate over shared co…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W15",
+     "id": "2604.04464",
+     "title": "Bounded by Risk, Not Capability: Quantifying AI Occupational Substitution Rates via a Tech-Risk Dual-Factor Model",
+     "match": "…deployment of Large Language Models (LLMs) has ignited concerns about technological unemployment. Existing task-based evaluations predominantly measure theoretical \"e…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2024-W30",
+     "id": "2407.15998",
+     "title": "Public Perception of AI: Sentiment and Opportunity",
+     "match": "…icate that despite the general sentiment among the global public that AI will replace workers, if a company were to use AI to innovate to improve lives, the public…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2604.13531",
+     "title": "RiskWebWorld: A Realistic Interactive Benchmark for GUI Agents in E-commerce Risk Management",
+     "match": "…ts position RiskWebWorld as a practical testbed for developing robust digital workers.",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W45",
+     "id": "2611.05512",
+     "title": "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories",
+     "match": "…e Projects Grounded in Real Code Repositories. AI Agents are becoming digital coworkers that can browse the web, write code, run experiments, and assist huma…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W18",
+     "id": "2604.24512",
+     "title": "Beyond the Attention Stability Boundary: Agentic Self-Synthesizing Reasoning Protocols",
+     "match": "…thesizing Reasoning Protocols. As LLM agents transition to autonomous digital coworkers, maintaining deterministic goal-directedness in non-linear multi-turn…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.29082",
+     "title": "The Importance of Out-of-Band Metadata for Safe Autonomous Agents: The Redpanda Agentic Data Plane",
+     "match": "…Agentic Data Plane. AI agents are increasingly expected to operate as digital employees: accessing enterprise data, making decisions, and taking actions auto…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2025-W42",
+     "id": "2510.16042",
+     "title": "Does Capital Dream of Artificial Labour?",
+     "match": "Does Capital Dream of Artificial Labour?. This paper investigates the concept of Labour as an expression of `…",
+     "correct": true
+    },
+    {
+     "model": "coherence",
+     "kind": "theme",
+     "src": "conversation",
+     "week": "2026-W48",
+     "id": "a3894a1164fefbce",
+     "title": "Using AI to hunt for Black Friday bargains? That ‘great deal’ might not exist",
+     "match": "hallucinate",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "theme",
+     "src": "guardian",
+     "week": "2026-W49",
+     "id": "c41e1c3165cba506",
+     "title": "China proposes ‘emotions kill switch’ for robot companions",
+     "match": "kill switch",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "theme",
+     "src": "guardian",
+     "week": "2026-W49",
+     "id": "c41e1c3165cba506",
+     "title": "China proposes ‘emotions kill switch’ for robot companions",
+     "match": "robots replace the dwindling workforce",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "conversation",
+     "week": "2026-W49",
+     "id": "a59f4e3a61af9e77",
+     "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+     "match": "superintelligence",
+     "correct": true
+    },
+    {
+     "model": "evolution",
+     "kind": "theme",
+     "src": "guardian",
+     "week": "2026-W49",
+     "id": "46c796f098363dee",
+     "title": "As Trump fails to regulate AI, states are jumping in to lead the fight",
+     "match": "existential threat",
+     "correct": true
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "date": "2026-12-04",
+   "codebook": "1.2",
+   "design": "Check of the seven strata changed in codebook 1.2, drawn from all 204 arXiv weeks after re-matching (seed 20261206, up to 15 per stratum; most of these strata now hold fewer hits than that, so they were read in full). The other strata are unchanged since round 2, whose result stands for them.",
+   "judged_by": "Claude (Anthropic) for the author, reading title and matched context",
+   "result": {
+    "reckoning/named": {
+     "correct": 13,
+     "n": 15
+    },
+    "reckoning/theme": {
+     "correct": 1,
+     "n": 1
+    },
+    "originate/named": {
+     "correct": 4,
+     "n": 4
+    },
+    "languagetest/named": {
+     "correct": 4,
+     "n": 5
+    },
+    "hiddenhuman/named": {
+     "correct": 1,
+     "n": 1
+    },
+    "apprentice/named": {
+     "correct": 4,
+     "n": 5
+    },
+    "servants/named": {
+     "correct": 2,
+     "n": 2
+    }
+   },
+   "total": {
+    "correct": 29,
+    "n": 33
+   },
+   "consequences": "None. The four remaining false matches are names of individual software systems (a reward model called Leibniz, FregeLogic, a description model called Descartes, the Golem blockchain); excluding each by name would fit the patterns to the sample. They are left in and counted here. Current precision by stratum: round 3 for the seven changed strata, round 2 for the rest.",
+   "items": [
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2606.01160",
+     "title": "Expected Value Alignment for Generative Reward Modeling in Formal Mathematics Verification",
+     "match": "…ed error loss on these expected values. We instantiate EVA in \\textit{Leibniz}, a reward model for Lean 4 formal verification, and evaluate it agai…",
+     "correct": false,
+     "note": "'Leibniz': name of a reward model"
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W14",
+     "id": "2604.00291",
+     "title": "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic Structures",
+     "match": "Frege in the Flesh: Biolinguistics and the Neural Enforcement of Syntactic…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W28",
+     "id": "2507.05448",
+     "title": "On the Semantics of Large Language Models",
+     "match": "…entation of language and by drawing on classical semantic theories by Frege and Russell, we get a more nuanced picture of the potential semantic…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W43",
+     "id": "2310.19123",
+     "title": "Three Dogmas, a Puzzle and its Solution",
+     "match": "…s, a Puzzle and its Solution. Modern Logics, as formulated notably by Frege, Russell and Tarski involved basic assumptions about Natural Language…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W43",
+     "id": "2610.33629",
+     "title": "A Model-Theoretic Formalization of AlKhwaremis ilm alfaraid",
+     "match": "…s paper presents a model theoretic and computational formalization of AlKhwarizmis treatment of inheritance within the framework of Computational Fiqh.…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W25",
+     "id": "2406.14373",
+     "title": "Artificial Leviathan: Exploring Social Evolution of LLM Agents Through the Lens of Hobbesian Social Contract Theory",
+     "match": "…conduct an evaluation of the agent society through the lens of Thomas Hobbes's seminal Social Contract Theory (SCT). We analyze whether, as the th…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W45",
+     "id": "2511.17541",
+     "title": "Leibniz's Monadology as Foundation for the Artificial Age Score: A Formal Architecture for Al Memory Evaluation",
+     "match": "Leibniz's Monadology as Foundation for the Artificial Age Score: A Formal Arc…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W17",
+     "id": "2604.18328",
+     "title": "FregeLogic at SemEval 2026 Task 11: A Hybrid Neuro-Symbolic Architecture for Content-Robust Syllogistic Validity Prediction",
+     "match": "FregeLogic at SemEval 2026 Task 11: A Hybrid Neuro-Symbolic Architecture for Con…",
+     "correct": false,
+     "note": "'FregeLogic': name of a system"
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W49",
+     "id": "2512.11835",
+     "title": "A Monad-Based Clause Architecture for Artificial Age Score (AAS) in Large Language Models",
+     "match": "…ke constraints on LLM memory and control. Twenty selected monads from Leibniz's Monadology are grouped into six bundles: ontology, dynamics, repres…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W21",
+     "id": "2405.15164",
+     "title": "From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks",
+     "match": "From Frege to chatGPT: Compositionality in language, cognition, and deep neural…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W36",
+     "id": "2409.04707",
+     "title": "Enhancing Deep Learning with Optimized Gradient Descent: Bridging Numerical Methods and Neural Network Training",
+     "match": "…quiries of ancient Greece to the calculus contributions by Newton and Leibniz, optimization theory has significantly advanced. The persistent work…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W20",
+     "id": "2305.11662",
+     "title": "Separating form and meaning: Using self-consistency to quantify task understanding across multiple senses",
+     "match": "…at correct world understanding should be consistent across different (Fregean) senses of the same meaning. Accordingly, we measure understanding no…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W18",
+     "id": "2405.01148",
+     "title": "Qualia and the Formal Structure of Meaning",
+     "match": "…ort this. Furthermore, this notion of meaning closely relates to what Frege refers to as \"sense\", in metaphysics and philosophy of language. It a…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W16",
+     "id": "2608.00001",
+     "title": "Revisiting Classic Thought Experiments to Measure Consciousness for Artificial Intelligence Safety",
+     "match": "…sness for Artificial Intelligence Safety. This research note revisits Leibniz's mill, Turing's imitation game, and Searle's Chinese Room through th…",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W32",
+     "id": "2408.04427",
+     "title": "AcrosticSleuth: Probabilistic Identification and Ranking of Acrostics in Multilingual Corpora",
+     "match": "…by Italian Humanist Albertino Mussato and English philosopher Thomas Hobbes' signature in the opening paragraphs of The Elements of Law.",
+     "correct": true
+    },
+    {
+     "model": "reckoning",
+     "kind": "theme",
+     "src": "arxiv",
+     "week": "2026-W27",
+     "id": "2606.31819",
+     "title": "Creating Intelligence: A Computational Foundation for AGI",
+     "match": "…gence: A Computational Foundation for AGI. This work introduces a new computational theory of mind grounded in set theory and hyperdimensional computing. Whereas tradit…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W20",
+     "id": "2605.17193",
+     "title": "Multi-LLM Systems Exhibit Robust Semantic Collapse",
+     "match": "…iginate novel content has been debated for nearly two centuries, from Lovelace's assertion that no engine can \"originate anything\" to Turing's questio…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W01",
+     "id": "2301.02919",
+     "title": "Charles Babbage, Ada Lovelace, and the Bernoulli Numbers",
+     "match": "Charles Babbage, Ada Lovelace, and the Bernoulli Numbers. This chapter makes needed c…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W37",
+     "id": "2509.11371",
+     "title": "The Lovelace Test of Intelligence: Can Humans Recognise and Esteem AI-Generated Art?",
+     "match": "…tivity by employing a modified version of the Turing Test inspired by Lady Lovelace. It investigates two hypotheses: whether human judges can reliably di…",
+     "correct": true
+    },
+    {
+     "model": "originate",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W10",
+     "id": "2403.03869",
+     "title": "Digitality as a \"longue durèe\" historical phenomenon",
+     "match": "…logical shift in historical studies, tracing its roots to Babbage and Lovelace's 19th-century work on \"coding\" as a foundational communication process…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W32",
+     "id": "2508.05509",
+     "title": "LAG: Logic-Augmented Generation from a Cartesian Perspective",
+     "match": "…d logical organization. Inspired by Cartesian principles from \\textit{Discours de la méthode}, this paper introduces Logic-Augmented Generation (LAG), a novel par…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W05",
+     "id": "2502.01656",
+     "title": "Imperfect Knowledge Management -- A Case Study in a Chilean Manufacturing Company",
+     "match": "…s to move beyond traditional knowledge management models that rely on Cartesian dualism (cognition/action) where knowledge is treated as symbolic information…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W26",
+     "id": "2606.23991",
+     "title": "Critique of Agent Model",
+     "match": "…le systems and for understanding whether and what to fear. Drawing on Descartes' grounding of agency in independent thought, and on portrayals of aut…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.06788",
+     "title": "Dubito Ergo Sum: Exploring AI Ethics",
+     "match": "Dubito Ergo Sum: Exploring AI Ethics. We paraphrase Descartes' famous dictum in the area of AI ethics where the \"I doubt and theref…",
+     "correct": true
+    },
+    {
+     "model": "languagetest",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W03",
+     "id": "2601.07631",
+     "title": "Integrating Machine-Generated Short Descriptions into the Wikipedia Android App: A Pilot Deployment of Descartes",
+     "match": "…s uneven across languages and topics. In previous work, we introduced Descartes, a multilingual model for generating short descriptions. In this repo…",
+     "correct": false,
+     "note": "'Descartes': name of a description model"
+    },
+    {
+     "model": "hiddenhuman",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W23",
+     "id": "2507.02870",
+     "title": "Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models",
+     "match": "…ns: A Comprehensive Survey of Hallucination in Large Language Models. Edgar Allan Poe noted, \"Truth often lurks in the shadow of error,\" highlighting the d…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W16",
+     "id": "2304.14352",
+     "title": "Epistemic reflections on AI answering our questions: overwatch, erudite, logician, interlocutor",
+     "match": "…ypothesis (that the student wrote the work). To avoid LLMs becoming a sorcerer's apprentice, knowledge is required about which inference systems are or should be…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W40",
+     "id": "2310.04988",
+     "title": "The Troubling Emergence of Hallucination in Large Language Models -- An Extensive Definition, Quantification, and Prescriptive Remediations",
+     "match": "…types: (i) acronym ambiguity, (ii) numeric nuisance, (iii) generated golem, (iv) virtual voice, (v) geographic erratum, and (vi) time wrap. Furt…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2026-W22",
+     "id": "2605.28764",
+     "title": "SwarmHarness: Skill-Based Task Routing via Decentralized Incentive-Aligned AI Agent Networks",
+     "match": "…dinator (cloud marketplaces), demand heavy blockchain infrastructure (Golem, BrokerChain), or lack an incentive layer entirely (BOINC, Petals). W…",
+     "correct": false,
+     "note": "'Golem': a blockchain"
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W11",
+     "id": "2303.07439",
+     "title": "On the ethics of constructing conscious AI",
+     "match": "…the novel by Mary Shelley rising against its creator; the unorthodox golem in H. Leivick's 1920 play going on a rampage; the rebellious robots o…",
+     "correct": true
+    },
+    {
+     "model": "apprentice",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2025-W10",
+     "id": "2503.01369",
+     "title": "Digital Dybbuks and Virtual Golems: The Ethics of Digital Duplicates in Holocaust Testimony",
+     "match": "Digital Dybbuks and Virtual Golems: The Ethics of Digital Duplicates in Holocaust Testimony. Advances in…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2023-W11",
+     "id": "2303.07439",
+     "title": "On the ethics of constructing conscious AI",
+     "match": "…n H. Leivick's 1920 play going on a rampage; the rebellious robots of Karel Čapek -- these and hundreds of other examples of the genre are the backgrou…",
+     "correct": true
+    },
+    {
+     "model": "servants",
+     "kind": "named",
+     "src": "arxiv",
+     "week": "2024-W47",
+     "id": "2411.15243",
+     "title": "Bio-inspired AI: Integrating Biological Complexity into Artificial Intelligence",
+     "match": "…tanding fascination with understanding our own intelligence. From the myths of Talos to Aristotelian logic and Heron's inventions, we have sought to repli…",
+     "correct": true
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,265 @@
+{
+ "week": "2024-W29",
+ "from": "2024-07-15",
+ "to": "2024-07-21",
+ "fetched": "2026-12-04T15:14:46+00:00",
+ "final": true,
+ "total": 856,
+ "api_total": 856,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2407.10490",
+   "t": "Learning Dynamics of LLM Finetuning",
+   "d": "2024-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cular, we propose a hypothetical explanation of why specific types of hallucination are strengthened after finetuning, e.g., the model might use phrases…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.10683",
+   "t": "Addressing Image Hallucination in Text-to-Image Generation through Factual Image Retrieval",
+   "d": "2024-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Addressing Image Hallucination in Text-to-Image Generation through Factual Image Retrieval. Text-to-…",
+      "…e conveyed by the input text prompts. We refer to this issue as Image hallucination. Drawing from studies on hallucinations in language models, we classi…",
+      "…e refer to this issue as Image hallucination. Drawing from studies on hallucinations in language models, we classify this problem into three types and pro…",
+      "…sources to generate realistic images. Depending on the nature of the hallucination, we employ off-the-shelf image editing tools, either InstructPix2Pix…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.10793",
+   "t": "GraphEval: A Knowledge-Graph Based LLM Hallucination Evaluation Framework",
+   "d": "2024-07-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "GraphEval: A Knowledge-Graph Based LLM Hallucination Evaluation Framework. Methods to evaluate Large Language Model (LLM)…",
+      "…guage Model (LLM) responses and detect inconsistencies, also known as hallucinations, with respect to the provided knowledge, are becoming increasingly im…",
+      "…utationally expensive to be used in practice. We present GraphEval: a hallucination evaluation framework based on representing information in Knowledge G…",
+      "…ur method identifies the specific triples in the KG that are prone to hallucinations and hence provides more insight into where in the response a hallucin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.11485",
+   "t": "Scientific QA System with Verifiable Answers",
+   "d": "2024-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hich the claim was derived, verifying whether there may have been any hallucinations in generating the claim. By leveraging the Information Retrieval and…",
+      "…applying generative language models within scientific domains, where hallucinations and misinformation are unacceptable."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.11833",
+   "t": "LoFTI: Localization and Factuality Transfer to Indian Locales",
+   "d": "2024-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…-speaking Western countries. This results in LLMs producing biased or hallucinated responses to queries that require answers localized to other geograph…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.11919",
+   "t": "What's Wrong? Refining Meeting Summaries with LLM Feedback",
+   "d": "2024-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…methods. However, they still struggle to maintain relevance and avoid hallucination. We introduce a multi-LLM correction approach for meeting summarizati…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.11930",
+   "t": "Localizing and Mitigating Errors in Long-form Question Answering",
+   "d": "2024-07-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nhancing comprehension. However, such detailed responses are prone to hallucinations and factual inconsistencies, challenging their faithful evaluation. T…",
+      "…heir faithful evaluation. This work introduces HaluQuestQA, the first hallucination dataset with localized error annotations for human-written and model-…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.12888",
+   "t": "Explainable Biomedical Hypothesis Generation via Retrieval Augmented Generation enabled Large Language Models",
+   "d": "2024-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…his complex and challenging data landscape. However, LLMs may lead to hallucinatory responses, making Retrieval Augmented Generation (RAG) crucial for ac…",
+      "…olecular interactions and unexplored uses. The platform minimizes LLM hallucinations, offers actionable insights, and improves the investigation of novel…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.12943",
+   "t": "Halu-J: Critique-Based Hallucination Judge",
+   "d": "2024-07-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Halu-J: Critique-Based Hallucination Judge. Large language models (LLMs) frequently generate non-factual c…",
+      "…guage models (LLMs) frequently generate non-factual content, known as hallucinations. Existing retrieval-augmented-based hallucination detection approache…",
+      "…content, known as hallucinations. Existing retrieval-augmented-based hallucination detection approaches typically address this by framing it as a classi…",
+      "…cally address this by framing it as a classification task, evaluating hallucinations based on their consistency with retrieved evidence. However, this app…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.13193",
+   "t": "Retrieval-Augmented Generation for Natural Language Processing: A Survey",
+   "d": "2024-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nowledge. However, LLMs still suffer from several key issues, such as hallucination problems, knowledge update issues, and lacking domain-specific expert…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.13365",
+   "t": "Generative AI and the problem of existential risk",
+   "d": "2024-07-18",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Generative AI and the problem of existential risk. Ever since the launch of ChatGPT, Generative AI has been a focal poi…",
+      "…enerative AI has been a focal point for concerns about AI's perceived existential risk. Once a niche topic in AI research and philosophy, AI safety and exis…",
+      "…risk. Once a niche topic in AI research and philosophy, AI safety and existential risk has now entered mainstream debate among policy makers and leading fou…",
+      "…to demystify the debate by highlighting the key worries that underpin existential risk fears in relation to generative AI, and spotlighting the key actions…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.13442",
+   "t": "BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-language Models",
+   "d": "2024-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-language Models. Vision language models (VLMs) perceive the…",
+      "…capability. However, recent studies show that VLMs are vulnerable to hallucination. This undesirable behavior degrades reliability and credibility, ther…",
+      "…he output from VLMs. To enhance trustworthiness and better tackle the hallucination of VLMs, we curate a new evaluation dataset, called the BEfore-AFter…",
+      "…of VLMs, we curate a new evaluation dataset, called the BEfore-AFter hallucination dataset (BEAF), and introduce new metrics: True Understanding (TU), I…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.13702",
+   "t": "ANHALTEN: Cross-Lingual Transfer for German Token-Level Reference-Free Hallucination Detection",
+   "d": "2024-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…NHALTEN: Cross-Lingual Transfer for German Token-Level Reference-Free Hallucination Detection. Research on token-level reference-free hallucination detec…",
+      "…-Free Hallucination Detection. Research on token-level reference-free hallucination detection has predominantly focused on English, primarily due to the…",
+      "…introduce ANHALTEN, a new evaluation dataset that extends the English hallucination detection dataset to German. To the best of our knowledge, this is th…",
+      "…k that explores cross-lingual transfer for token-level reference-free hallucination detection. ANHALTEN contains gold annotations in German that are para…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.13757",
+   "t": "Black-Box Opinion Manipulation Attacks to Retrieval-Augmented Generation of Large Language Models",
+   "d": "2024-07-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…uage Models. Retrieval-Augmented Generation (RAG) is applied to solve hallucination problems and real-time constraints of large language models, but it a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.14049",
+   "t": "Prompted Aspect Key Point Analysis for Quantitative Review Summarization",
+   "d": "2024-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ate KPs based on sentences, often leading to KPs with overlapping and hallucinated opinions, and inaccurate quantification. In this paper, we propose Pr…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.14295",
+   "t": "CoVoSwitch: Machine Translation of Synthetic Code-Switched Text Based on Intonation Units",
+   "d": "2024-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…settings is also relevant in code-switching settings, and that models hallucinate in code-switching translation by introducing words absent in both of…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.14507",
+   "t": "Internal Consistency and Self-Feedback in Large Language Models: A Survey",
+   "d": "2024-07-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…language models (LLMs) often exhibit deficient reasoning or generate hallucinations. To address these, studies prefixed with \"Self-\" such as Self-Consist…",
+      "…nal consistency, offering explanations for reasoning deficiencies and hallucinations. Internal consistency refers to the consistency in expressions among…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.14681",
+   "t": "Value Internalization: Learning and Generalizing from Social Reward",
+   "d": "2024-07-19",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ding how humans acquire and generalize values and offers insights for aligning AI with human values."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2407.15130",
+   "t": "DOPRA: Decoding Over-accumulation Penalization and Re-allocation in Specific Weighting Layer",
+   "d": "2024-07-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…this work, we introduce DOPRA, a novel approach designed to mitigate hallucinations in multi-modal large language models (MLLMs). Unlike existing solutio…",
+      "…tegration of external knowledge sources, DOPRA innovatively addresses hallucinations by decoding specific weighted layer penalties and redistribution, off…",
+      "…grounded in unique insights into the intrinsic mechanisms controlling hallucinations within MLLMs, especially the models' tendency to over-rely on a subse…",
+      "…lign with the actual image content, thereby reducing the incidence of hallucinatory descriptions in auto-generated captions. Overall, DOPRA represents a…"
+     ]
+    }
+   }
+  }
+ ]
+}

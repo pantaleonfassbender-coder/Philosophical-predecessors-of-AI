@@ -1,0 +1,46 @@
+{
+ "week": "2023-W01",
+ "from": "2023-01-02",
+ "to": "2023-01-08",
+ "fetched": "2026-12-04T14:38:03+00:00",
+ "final": true,
+ "total": 270,
+ "api_total": 270,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2301.02401",
+   "t": "You Truly Understand What I Need: Intellectual and Friendly Dialogue Agents grounding Knowledge and Persona",
+   "d": "2023-01-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s knowledge and persona at the same time is still limited, leading to hallucination and a passive way of using personas. We propose an effective dialogue…",
+      "…h a poly-encoder. Then, our model generates the utterance with lesser hallucination and more engagingness utilizing retrieval augmented generation with k…",
+      "…metrics. Moreover, we validate the answers from the models regarding hallucination and engagingness through human evaluation and qualitative results. We…"
+     ]
+    },
+    "languagetest": {
+     "theme": [
+      "You Truly Understand What I Need: Intellectual and Friendly Dialogue Agents grounding Knowledge…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2301.02919",
+   "t": "Charles Babbage, Ada Lovelace, and the Bernoulli Numbers",
+   "d": "2023-01-07",
+   "m": {
+    "originate": {
+     "named": [
+      "Charles Babbage, Ada Lovelace, and the Bernoulli Numbers. This chapter makes needed c…",
+      "…nce with two highly accomplished figures in 19th century mathematics, Charles Babbage and Augustus De Morgan, establish her mathematical background and sop…",
+      "…ovelace each had important contributions to the famous 1843 Sketch of Babbage's Analytical Engine and the accompanying Notes. Further, Lovelace's cor…",
+      "Charles Babbage, Ada Lovelace, and the Bernoulli Numbers. This chapter makes needed corrections to…"
+     ]
+    }
+   }
+  }
+ ]
+}

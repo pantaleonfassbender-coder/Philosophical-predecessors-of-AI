@@ -1,0 +1,354 @@
+{
+ "week": "2024-W15",
+ "from": "2024-04-08",
+ "to": "2024-04-14",
+ "fetched": "2026-12-04T15:06:29+00:00",
+ "final": true,
+ "total": 759,
+ "api_total": 759,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2404.08680",
+   "t": "Automating Research Synthesis with Domain-Specific Large Language Model Fine-Tuning",
+   "d": "2024-04-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…MA-conforming SLR. Our research proposed solutions for mitigating LLM hallucination and proposed mechanisms for tracking LLM responses to their sources o…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.05221",
+   "t": "LLM Reasoners: New Evaluation, Library, and Analysis of Step-by-Step Reasoning with Large Language Models",
+   "d": "2024-04-08",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…This paper aims to close the gap: (1) We introduce AutoRace for fully automated reasoning chain evaluation. Existing metrics rely on expensive human annotation…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.05259",
+   "t": "Cellular automata, many-valued logic, and deep neural networks",
+   "d": "2024-04-08",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "…gic, constitutes a suitable language for characterizing general CA as logical machines. This is done by interpolating CA transition functions to continuous…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.05590",
+   "t": "MedExpQA: Multilingual Benchmarking of Large Language Models for Medical Question Answering",
+   "d": "2024-04-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…in challenged by outdated knowledge and by their tendency to generate hallucinated content. Furthermore, most benchmarks to assess medical knowledge lac…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.05904",
+   "t": "The Hallucinations Leaderboard -- An Open Effort to Measure Hallucinations in Large Language Models",
+   "d": "2024-04-08",
+   "m": {
+    "coherence": {
+     "theme": [
+      "The Hallucinations Leaderboard -- An Open Effort to Measure Hallucinations in Large Lang…",
+      "The Hallucinations Leaderboard -- An Open Effort to Measure Hallucinations in Large Language Models. Large Language Models (LLMs) have transform…",
+      "…nd and generate human-like text. However, these models are prone to ``hallucinations'' -- outputs that do not align with factual reality or the input cont…",
+      "…with factual reality or the input context. This paper introduces the Hallucinations Leaderboard, an open initiative to quantitatively measure and compare…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.05980",
+   "t": "Tackling Structural Hallucination in Image Translation with Local Diffusion",
+   "d": "2024-04-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Tackling Structural Hallucination in Image Translation with Local Diffusion. Recent developments in dif…",
+      "…(OOD) images, such as unseen tumors in medical images, causing \"image hallucination\" and risking misdiagnosis. We hypothesize such hallucinations result…",
+      "…g \"image hallucination\" and risking misdiagnosis. We hypothesize such hallucinations result from local OOD regions in the conditional images. We verify th…",
+      "…g the OOD region and conducting separate image generations alleviates hallucinations in several applications. From this, we propose a training-free diffus…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.06137",
+   "t": "SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection",
+   "d": "2024-04-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection. In this paper, we present our novel systems developed for…",
+      "…is paper, we present our novel systems developed for the SemEval-2024 hallucination detection task. Our investigation spans a range of strategies to comp…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.06162",
+   "t": "Characterizing Multimodal Long-form Summarization: A Case Study on Financial Reports",
+   "d": "2024-04-09",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…meric data in LLM-generated summaries and offer a taxonomy of numeric hallucination. We employ prompt engineering to improve GPT-4's use of numbers with…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.06405",
+   "t": "Wu's Method can Boost Symbolic AI to Rival Silver Medalists and AlphaGeometry to Outperform Gold Medalists at IMO Geometry",
+   "d": "2024-04-09",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…el geometry problems is considered a notable milestone in human-level automated reasoning. The introduction of AlphaGeometry, a neuro-symbolic model trained wi…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.06809",
+   "t": "Not All Contexts Are Equal: Teaching LLMs Credibility-aware Generation",
+   "d": "2024-04-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…es external knowledge to alleviate knowledge bottlenecks and mitigate hallucinations. However, the existing RAG paradigm inevitably suffers from the impac…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.06948",
+   "t": "MetaCheckGPT -- A Multi-task Hallucination Detector Using LLM Uncertainty and Meta-models",
+   "d": "2024-04-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "MetaCheckGPT -- A Multi-task Hallucination Detector Using LLM Uncertainty and Meta-models. Hallucinations in lar…",
+      "…ti-task Hallucination Detector Using LLM Uncertainty and Meta-models. Hallucinations in large language models (LLMs) have recently become a significant pr…",
+      "…ion is a shared task at Semeval 2024 Task 6, SHROOM, a Shared-task on Hallucinations and Related Observable Overgeneration Mistakes. This paper describes…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07060",
+   "t": "Groundedness in Retrieval-augmented Long-form Generation: An Empirical Study",
+   "d": "2024-04-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…vely, a significant portion of correct answers remains compromised by hallucinations. This study provides novel insights into the groundedness challenges…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07103",
+   "t": "Graph Chain-of-Thought: Augmenting Large Language Models by Reasoning on Graphs",
+   "d": "2024-04-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…models (LLMs), while exhibiting exceptional performance, suffer from hallucinations, especially on knowledge-intensive tasks. Existing works propose to a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07204",
+   "t": "BRAVE: Broadening the visual encoding of vision-language models",
+   "d": "2024-04-10",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…f vision encoders, e.g. \"blindness\" to certain image features, visual hallucination, etc. To address these issues, we study broadening the visual encodin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07396",
+   "t": "Can Base ChatGPT be Used for Forecasting without Additional Optimization?",
+   "d": "2024-04-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ngs indicate that narrative prompts leverage the models' capacity for hallucinatory narrative construction, facilitating more effective data synthesis an…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07461",
+   "t": "An Audit on the Perspectives and Challenges of Hallucinations in NLP",
+   "d": "2024-04-11",
+   "m": {
+    "coherence": {
+     "theme": [
+      "An Audit on the Perspectives and Challenges of Hallucinations in NLP. We audit how hallucination in large language models (LLMs) is…",
+      "…he Perspectives and Challenges of Hallucinations in NLP. We audit how hallucination in large language models (LLMs) is characterized in peer-reviewed lit…",
+      "…ion of the literature, we identify a lack of agreement with the term `hallucination' in the field of NLP. Additionally, to compliment our audit, we condu…",
+      "…oners from the field of NLP and AI to capture varying perspectives on hallucination. Our analysis calls for the necessity of explicit definitions and fra…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.07900",
+   "t": "High-Dimension Human Value Representation in Large Language Models",
+   "d": "2024-04-11",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…with human values and preferences. Given various approaches of human value alignment, there is an urgent need to understand the scope and nature of human…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.08189",
+   "t": "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+   "d": "2024-04-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Reducing hallucination in structured outputs via Retrieval-Augmented Generation. A common an…",
+      "…fundamental limitation of Generative AI (GenAI) is its propensity to hallucinate. While large language models (LLM) have taken the world by storm, wit…",
+      "…ve taken the world by storm, without eliminating or at least reducing hallucinations, real-world GenAI systems may face challenges in user adoption. In th…",
+      "…our implementation of RAG, our proposed system significantly reduces hallucinations in the output and improves the generalization of our LLM in out-of-do…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.08555",
+   "t": "RLHF Deciphered: A Critical Analysis of Reinforcement Learning from Human Feedback for LLMs",
+   "d": "2024-04-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cordance with human preferences and mitigate issues like toxicity and hallucinations. Yet, an understanding of RLHF for LLMs is largely entangled with ini…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.14418",
+   "t": "Mitigating Cascading Effects in Large Adversarial Graph Environments",
+   "d": "2024-04-12",
+   "m": {
+    "explosion": {
+     "theme": [
+      "…le to scale to the context of large graph environments because of the combinatorial explosion of possible actions that occurs when the attacker and defender can ea…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.08806",
+   "t": "CreativEval: Evaluating Creativity of LLM-Based Hardware Code Generation",
+   "d": "2024-04-12",
+   "m": {
+    "originate": {
+     "theme": [
+      "CreativEval: Evaluating Creativity of LLM-Based Hardware Code Generation. Large Language Models (LLMs) have pro…",
+      "…research gap, we present CreativeEval, a framework for evaluating the creativity of LLMs within the context of generating hardware designs. We quantify four c…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.13065",
+   "t": "Intellecta Cognitiva: A Comprehensive Dataset for Advancing Academic Knowledge and Machine Reasoning",
+   "d": "2024-04-13",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…gnitiva: A Comprehensive Dataset for Advancing Academic Knowledge and Machine Reasoning. Intellecta dataset emerges as an innovative synthetic dataset, engin…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.09002",
+   "t": "WikiSplit++: Easy Data Refinement for Split and Rephrase",
+   "d": "2024-04-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…r models fine-tuned with a large-scale dataset, it still suffers from hallucinations and under-splitting. To address these issues, this paper presents a s…",
+      "…the number of splits and the entailment ratio, a proxy for measuring hallucinations."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.09077",
+   "t": "CuriousLLM: Elevating Multi-Document Question Answering with LLM-Enhanced Knowledge Graph Reasoning",
+   "d": "2024-04-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…question answering. However, they continue to face challenges such as hallucinations and knowledge cutoffs. These issues can be mitigated through in-conte…",
+      "…requires costly fine-tuning with large datasets and remains prone to hallucination. In this paper, we propose CuriousLLM, an enhancement that integrates…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.09296",
+   "t": "Cross-Data Knowledge Graph Construction for LLM-enabled Educational Question-Answering System: A Case Study at HCMUT",
+   "d": "2024-04-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…corporating new information, and addressing domain-specific issues or hallucinations. To overcome these limitations, researchers have proposed Retrieval-A…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.09338",
+   "t": "Entropy Guided Extrapolative Decoding to Improve Factuality in Large Language Models",
+   "d": "2024-04-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…LMs) exhibit impressive natural language capabilities but suffer from hallucination -- generating content ungrounded in the realities of training data. R…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2404.10019",
+   "t": "Can AI Understand Our Universe? Test of Fine-Tuning GPT by Astrophysical Data",
+   "d": "2024-04-14",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Can AI Understand Our Universe? Test of Fine-Tuning GPT by Astrophysical Data. ChatGPT…"
+     ]
+    }
+   }
+  }
+ ]
+}

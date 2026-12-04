@@ -1,0 +1,388 @@
+{
+ "week": "2025-W05",
+ "from": "2025-01-27",
+ "to": "2025-02-02",
+ "fetched": "2026-12-04T12:53:22+00:00",
+ "final": true,
+ "total": 889,
+ "api_total": 889,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2501.15727",
+   "t": "Gensors: Authoring Personalized Visual Sensors with Multimodal Foundation Models and Reasoning",
+   "d": "2025-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…des. Finally, we discuss how unique characteristics of MLLMs--such as hallucinations and inconsistent responses--can impact the sensor-creation process. T…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.15915",
+   "t": "Parametric Retrieval Augmented Generation",
+   "d": "2025-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…reliability of large language models (LLMs) by addressing issues like hallucinations, outdated knowledge, and domain adaptation. In particular, existing R…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.16033",
+   "t": "Helping Johnny Make Sense of Privacy Policies with LLMs",
+   "d": "2025-01-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…pth, but flagged some issues, particularly adversarial robustness and hallucination risks. Thus, we investigate how a retrieval-augmented generation (RAG…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.16616",
+   "t": "Few-Shot Optimized Framework for Hallucination Detection in Resource-Limited NLP Systems",
+   "d": "2025-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Few-Shot Optimized Framework for Hallucination Detection in Resource-Limited NLP Systems. Hallucination detection in…",
+      "…ramework for Hallucination Detection in Resource-Limited NLP Systems. Hallucination detection in text generation remains an ongoing struggle for natural…",
+      "…odel on these optimized annotations, enabling it to accurately detect hallucinations in resource-limited settings. Combining this fine-tuned model with en…",
+      "…ew-shot optimization, and fine-tuning in building scalable and robust hallucination detection frameworks for resource-constrained NLP systems."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.16629",
+   "t": "CHiP: Cross-modal Hierarchical Direct Preference Optimization for Multimodal LLMs",
+   "d": "2025-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…al LLMs. Multimodal Large Language Models (MLLMs) still struggle with hallucinations despite their impressive capabilities. Recent studies have attempted…",
+      "…es to align image and text representations and to distinguish between hallucinated and non-hallucinated descriptions. To address these challenges, in th…",
+      "…text representations and to distinguish between hallucinated and non-hallucinated descriptions. To address these challenges, in this work, we propose a…",
+      "…cross multiple benchmarks demonstrating its effectiveness in reducing hallucinations. On the Object HalBench dataset, CHiP outperforms DPO in hallucinatio…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.15723",
+   "t": "Balancing Content Size in RAG-Text2SQL System",
+   "d": "2025-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ever, these Text-to-SQL (Text2SQL) systems face inherent limitations, hallucinations, outdated knowledge, and untraceable reasoning. To address these chal…",
+      "…retrieval accuracy, it also introduces noise, increasing the risk of hallucinations and reducing query fidelity as the prompt size of the Text2SQL model…",
+      "…mitigate these challenges. Additionally, we explore the phenomenon of hallucinations in Text2SQL models, emphasizing the critical role of curated document…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.16946",
+   "t": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+   "d": "2025-01-28",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development. This paper examines the systemic ri…",
+      "…ss of human influence over crucial societal systems, precipitating an existential catastrophe through the permanent disempowerment of humanity. This suggests the n…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17144",
+   "t": "FactCG: Enhancing Fact Checkers with Graph-Based Multi-Hop Data",
+   "d": "2025-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…earch on training grounded factuality classification models to detect hallucinations in large language models (LLMs) has relied on public natural language…",
+      "…ted for document-level reasoning, which is critical for detecting LLM hallucinations. Recent approaches to document-level synthetic data generation involv…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17295",
+   "t": "Mitigating Hallucinated Translations in Large Language Models with Hallucination-focused Preference Optimization",
+   "d": "2025-01-28",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Mitigating Hallucinated Translations in Large Language Models with Hallucination-focused Pref…",
+      "Mitigating Hallucinated Translations in Large Language Models with Hallucination-focused Preference Optimization. Machine Translation (MT) is undergoi…",
+      "…tasks. However, LLM-based systems are at a higher risk of generating hallucinations, which can severely undermine user's trust and safety. Most prior res…",
+      "…an severely undermine user's trust and safety. Most prior research on hallucination mitigation focuses on traditional MT models, with solutions that invo…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17315",
+   "t": "A sketch of an AI control safety case",
+   "d": "2025-01-28",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "A sketch of an AI control safety case. As LLM agents gain a greater capacity to cause harm, AI…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17348",
+   "t": "Better Slow than Sorry: Introducing Positive Friction for Reliable Dialogue Systems",
+   "d": "2025-01-28",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…ction not only fosters accountable decision-making, but also enhances machine understanding of user beliefs and goals, and increases task success rates."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17493",
+   "t": "Certifying Pareto-Optimality in Multi-Objective Maximum Satisfiability",
+   "d": "2025-01-29",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…Multi-Objective Maximum Satisfiability. Due to the wide employment of automated reasoning in the analysis and construction of correct systems, the results repo…",
+      "…analysis and construction of correct systems, the results reported by automated reasoning engines must be trustworthy. For Boolean satisfiability (SAT) solvers…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17507",
+   "t": "Reflections on \"Can AI Understand Our Universe?\"",
+   "d": "2025-01-29",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Reflections on \"Can AI Understand Our Universe?\". This article briefly discusses the philosophical and…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.17629",
+   "t": "A Rigorous Turing Test: a Foundation for Evaluating Artificial General Intelligence",
+   "d": "2025-01-29",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "A Rigorous Turing Test: a Foundation for Evaluating Artificial General Intelligence. Several…",
+      "…nce. Several studies claim that large language models have passed the Turing Test and hence can \"think\", yet none follow Turing's original instructions…",
+      "…e model, indicating that claims of large language models' passing the Turing test are premature. Participants required over five minutes for both tasks…",
+      "…limits elsewhere may explain earlier positive results. We expect the Turing Test to remain central in assessing machine intelligence for years to come…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.18455",
+   "t": "Conversation Games and a Strategic View of the Turing Test",
+   "d": "2025-01-30",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Conversation Games and a Strategic View of the Turing Test. Although many game-theoretic models replicate real interactions that…",
+      "…n or a court process fall under this category. We also, show that the Turing test is an instance of verdict game, and discuss the significance of a str…",
+      "…verdict game, and discuss the significance of a strategic view of the Turing test in the age of advanced AI deception. We show the practical relevance…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.18532",
+   "t": "Differentially Private Steering for Large Language Model Alignment",
+   "d": "2025-01-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…(LLMs) with human values and away from undesirable behaviors (such as hallucination) has become increasingly important. Recently, steering LLMs towards a…",
+      "…thful) and minimising information from negative demonstrations (e.g., hallucinations). When these demonstrations come from a private dataset, the aligned…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.18724",
+   "t": "Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction",
+   "d": "2025-01-30",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…gression and rare disease prediction. While RAG shows improvements in hallucination in some cases, it does not fully address these limitations. Our work…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.18468",
+   "t": "SOK: Exploring Hallucinations and Security Risks in AI-Assisted Software Development with Insights for LLM Deployment",
+   "d": "2025-01-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "SOK: Exploring Hallucinations and Security Risks in AI-Assisted Software Development with Insights…",
+      "…tices, introduce biases, and generate incorrect or non-sensical code (hallucinations). In addition, we discuss the risks of data leaks, intellectual prope…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.19012",
+   "t": "Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities",
+   "d": "2025-01-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Importing Phantoms: Measuring LLM Package Hallucination Vulnerabilities. Large Language Models (LLMs) have become an essentia…",
+      "…an essential tool in the programmer's toolkit, but their tendency to hallucinate code can be used by malicious actors to introduce vulnerabilities to…",
+      "…wathes of the software supply chain. In this work, we analyze package hallucination behaviour in LLMs across popular programming languages examining both…",
+      "…kage references and fictional dependencies. By analyzing this package hallucination behaviour we find potential attacks and suggest defensive strategies…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.01656",
+   "t": "Imperfect Knowledge Management -- A Case Study in a Chilean Manufacturing Company",
+   "d": "2025-01-31",
+   "m": {
+    "languagetest": {
+     "named": [
+      "…s to move beyond traditional knowledge management models that rely on Cartesian dualism (cognition/action) where knowledge is treated as symbolic information…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2501.19112",
+   "t": "Logical Modalities within the European AI Act: An Analysis",
+   "d": "2025-01-31",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…Initial experiments evaluate the suitability of these embeddings for automated reasoning, and highlight key challenges on the way to more robust reasoning cap…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00136",
+   "t": "A Checks-and-Balances Framework for Context-Aware Ethical AI Alignment",
+   "d": "2025-01-31",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "A Checks-and-Balances Framework for Context-Aware Ethical AI Alignment. This paper introduces a checks-and-balances framework for ethical al…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00145",
+   "t": "Counting and Reasoning with Plans",
+   "d": "2025-01-31",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…uantitative approaches are well-established in various other areas of automated reasoning. We present the first study to quantitative and qualitative reasoning…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00196",
+   "t": "DermaSynth: Rich Synthetic Image-Text Pairs Using Open Access Dermatology Datasets",
+   "d": "2025-01-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…incorporated into the input prompts by targeting to reduce potential hallucinations. The resulting dataset builds upon open access dermatological image r…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00290",
+   "t": "Estimating LLM Uncertainty with Evidence",
+   "d": "2025-02-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…re widely applied in various domains. However, LLMs face the issue of hallucinations, generating responses that may be unreliable when the models lack rel…",
+      "…ble when the models lack relevant knowledge. To be aware of potential hallucinations, uncertainty estimation methods have been introduced, and most of the…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00388",
+   "t": "The Societal Response to Potentially Sentient AI",
+   "d": "2025-02-01",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "…he future of both humanity and AI. Currently, public skepticism about AI sentience remains high. However, as AI systems advance and become increasingly…",
+      "…ence and moral status. A key question is whether public beliefs about AI sentience will diverge from expert opinions, given the potential mismatch betwe…",
+      "…nd its outward behavior. Given the profound difficulty of determining AI sentience, society might face a period of uncertainty, disagreement, and even c…",
+      "…iod of uncertainty, disagreement, and even conflict over questions of AI sentience and rights. To navigate these challenges responsibly, further social…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.01679",
+   "t": "LIBRA: Measuring Bias of Large Language Model from a Local Context",
+   "d": "2025-02-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ing data, they produce irrelevant results in the local context due to hallucinations and overconfidence, which are not necessarily indicative of inherent…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00763",
+   "t": "Generative AI for Analyzing Participatory Rural Appraisal Data: An Exploratory Case Study in Gender Research",
+   "d": "2025-02-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…g multilingual content, maintaining contextual accuracy, and avoiding hallucinations. While the models showed promise in basic visual interpretation, they…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2502.00808",
+   "t": "Synthetic Artifact Auditing: Tracing LLM-Generated Synthetic Data Usage in Downstream Applications",
+   "d": "2025-02-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…etal biases and stereotypes, and produce erroneous outputs known as ``hallucinations'' that deviate from factual knowledge. In this paper, we aim to audit…"
+     ]
+    }
+   }
+  }
+ ]
+}

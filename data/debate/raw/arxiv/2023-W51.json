@@ -1,0 +1,220 @@
+{
+ "week": "2023-W51",
+ "from": "2023-12-18",
+ "to": "2023-12-24",
+ "fetched": "2026-12-04T14:59:04+00:00",
+ "final": true,
+ "total": 693,
+ "api_total": 693,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2312.10997",
+   "t": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+   "d": "2023-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…(LLMs) showcase impressive capabilities but encounter challenges like hallucination, outdated knowledge, and non-transparent, untraceable reasoning proce…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.11361",
+   "t": "\"Knowing When You Don't Know\": A Multilingual Relevance Assessment Dataset for Robust Retrieval-Augmented Generation",
+   "d": "2023-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…LM) output by leveraging external knowledge sources to reduce factual hallucinations. However, prior work lacks a comprehensive evaluation of different la…",
+      "…e judged relevant passage. We measure relevance assessment using: (i) hallucination rate, measuring model tendency to hallucinate, when the answer is not…",
+      "…assessment using: (i) hallucination rate, measuring model tendency to hallucinate, when the answer is not present in passages in the non-relevant subse…",
+      "…he two capacities. Models such as LLAMA-2 and Orca-2 achieve over 88% hallucination rate on the non-relevant subset. Mistral and LLAMA-3 hallucinate less…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2401.00009",
+   "t": "Turing's Test, a Beautiful Thought Experiment",
+   "d": "2023-12-18",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…e (AI), there has been a resurgence of claims and questions about the Turing test and its value, which are reminiscent of decades of practical \"Turing\"…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.11795",
+   "t": "MELO: Enhancing Model Editing with Neuron-Indexed Dynamic LoRA",
+   "d": "2023-12-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ential editing tasks (document classification, question answering and hallucination correction), while requires the least trainable parameters and comput…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.11936",
+   "t": "Exact ASP Counting with Compact Encodings",
+   "d": "2023-12-19",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…) has emerged as a promising paradigm in knowledge representation and automated reasoning owing to its ability to model hard combinatorial problems from divers…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.14183",
+   "t": "On Early Detection of Hallucinations in Factual Question Answering",
+   "d": "2023-12-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "On Early Detection of Hallucinations in Factual Question Answering. While large language models (LLMs) hav…",
+      "…taken great strides towards helping humans with a plethora of tasks, hallucinations remain a major impediment towards gaining user trust. The fluency and…",
+      "…user trust. The fluency and coherence of model generations even when hallucinating makes detection a difficult task. In this work, we explore if the art…",
+      "…model generations can provide hints that the generation will contain hallucinations. Specifically, we probe LLMs at 1) the inputs via Integrated Gradient…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.13220",
+   "t": "SISMIK for brain MRI: Deep-learning-based motion estimation and model-based motion correction in k-space",
+   "d": "2023-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…and uses a model-based approach to restore degraded images to avoid ''hallucinations''. Notable advantages are its ability to estimate motion occurring in…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.13632",
+   "t": "TraceFL: Interpretability-Driven Debugging in Federated Learning via Neuron Provenance",
+   "d": "2023-12-21",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…ation only), TraceFL is the first technique to enable highly accurate automated reasoning across a wide range of FL applications."
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.14211",
+   "t": "Experimenting with Large Language Models and vector embeddings in NASA SciX",
+   "d": "2023-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rectly prompted with questions without any context, they are prone to hallucination. At NASA SciX we have developed an experiment where we created semant…",
+      "…n-systematic human evaluation, the experiment shows a lower degree of hallucination and better responses when using Retrieval Augmented Generation. Furth…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.17256",
+   "t": "From Bytes to Biases: Investigating the Cultural Self-Perception of Large Language Models",
+   "d": "2023-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…gies based on generative artificial intelligence (GenAI) are known to hallucinate, misinform, and display biases introduced by the massive datasets on…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.14335",
+   "t": "Context-aware Decoding Reduces Hallucination in Query-focused Summarization",
+   "d": "2023-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Context-aware Decoding Reduces Hallucination in Query-focused Summarization. Query-focused summarization (QFS) aim…",
+      "…). However, applying large language models (LLM) potentially leads to hallucinations, especially when the evidence contradicts the prior belief of LLMs. T…",
+      "…eloping new decoding methods to improve generation quality and reduce hallucination. In this work, we conduct a large-scale reproducibility study on one…",
+      "…ance-wise, CAD improves QFS quality by (1) reducing factuality errors/hallucinations while (2) mostly retaining the match of lexical patterns, measured by…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.14346",
+   "t": "Don't Believe Everything You Read: Enhancing Summarization Interpretability through Automatic Identification of Hallucinations in Large Language Models",
+   "d": "2023-12-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ng Summarization Interpretability through Automatic Identification of Hallucinations in Large Language Models. Large Language Models (LLMs) are adept at t…",
+      "…on and text summarization. However, these models can also be prone to hallucination, which can be detrimental to the faithfulness of any answers that the…",
+      "…ess of any answers that the model provides. Recent works in combating hallucinations in LLMs deal with identifying hallucinated sentences and categorizing…",
+      "…ecent works in combating hallucinations in LLMs deal with identifying hallucinated sentences and categorizing the different ways in which models halluci…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.14504",
+   "t": "Theory of Hallucinations based on Equivariance",
+   "d": "2023-12-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Theory of Hallucinations based on Equivariance. This study aims to acquire knowledge for creat…",
+      "…knowledge for creating very large language models that are immune to hallucinations. Hallucinations in contemporary large language models are often attri…",
+      "…reating very large language models that are immune to hallucinations. Hallucinations in contemporary large language models are often attributed to a misun…",
+      "…able of thoroughly grasping all these relationships will be free from hallucinations. Additionally, I propose that certain types of equivariant language m…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.15106",
+   "t": "Generative AI and the History of Architecture",
+   "d": "2023-12-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…architecture? Has it learned to properly distinguish styles, or is it hallucinating information? In this chapter, we investigate this question for genera…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.15241",
+   "t": "Measuring Value Alignment",
+   "d": "2023-12-23",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Measuring Value Alignment. As artificial intelligence (AI) systems become increasingly integrat…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2312.15561",
+   "t": "README: Bridging Medical Jargon and Lay Understanding for Patient Education through Data-Centric NLP",
+   "d": "2023-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…odels and leveraged a Retrieval-Augmented Generation method to reduce hallucinations and improve the quality of model outputs. Our extensive automatic and…"
+     ]
+    }
+   }
+  }
+ ]
+}

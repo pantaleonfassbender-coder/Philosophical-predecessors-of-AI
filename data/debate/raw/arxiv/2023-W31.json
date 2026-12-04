@@ -1,0 +1,136 @@
+{
+ "week": "2023-W31",
+ "from": "2023-07-31",
+ "to": "2023-08-06",
+ "fetched": "2026-12-04T14:49:46+00:00",
+ "final": true,
+ "total": 518,
+ "api_total": 518,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2307.16525",
+   "t": "Transferable Decoding with Visual Entities for Zero-Shot Image Captioning",
+   "d": "2023-07-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…xist in the image but frequently appear during training (i.e., object hallucination). In this paper, we propose ViECap, a transferable decoding model tha…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2307.16877",
+   "t": "Evaluating Correctness and Faithfulness of Instruction-Following Models for Question Answering",
+   "d": "2023-07-31",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…r, these models struggle to stick to the provided knowledge and often hallucinate in their responses. We hope our work encourages a more holistic evalu…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.00352",
+   "t": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+   "d": "2023-08-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…wever, are complicated through logic inconsistencies due to cascading hallucinations caused by naively chaining LLMs. Here we introduce MetaGPT, an innova…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.00399",
+   "t": "Tackling Hallucinations in Neural Chart Summarization",
+   "d": "2023-08-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Tackling Hallucinations in Neural Chart Summarization. Hallucinations in text generation occu…",
+      "Tackling Hallucinations in Neural Chart Summarization. Hallucinations in text generation occur when the system produces text that is not gr…",
+      "…is not grounded in the input. In this work, we tackle the problem of hallucinations in neural chart summarization. Our analysis shows that the target sid…",
+      "…n training datasets often contains additional information, leading to hallucinations. We propose a natural language inference (NLI) based method to prepro…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.00479",
+   "t": "Retrieval Augmented Generation and Representative Vector Summarization for large unstructured textual data in Medical Education",
+   "d": "2023-08-01",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d when applying for domain specific tasks to mitigate the problems of hallucination and producing harmful answers. Retrieval Augmented Generation (RAG) a…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.01126",
+   "t": "Beyond Generic: Enhancing Image Captioning with Real-World Knowledge using Vision-Language Pre-Training Model",
+   "d": "2023-08-02",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…P models faces challenges: zero-shot inference suffers from knowledge hallucination that leads to low-quality descriptions, but the generic bias in downs…",
+      "…aithfulness of generated descriptions hence alleviating the knowledge hallucination. To evaluate knowledge-enhanced descriptions, we construct a novel ca…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.02000",
+   "t": "Bridging Neural and Symbolic Representations with Transitional Dictionary Learning",
+   "d": "2023-08-03",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…ta instead of simply exploiting visual features. Then, three tasks on symbol grounding to predefined classes of parts and relations, as well as transfer lea…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.02357",
+   "t": "Text2KGBench: A Benchmark for Ontology-Driven Knowledge Graph Generation from Text",
+   "d": "2023-08-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ics to measure fact extraction performance, ontology conformance, and hallucinations by LLMs. Furthermore, we provide results for two baseline models, Vic…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.02829",
+   "t": "Multi-Agent Verification and Control with Probabilistic Model Checking",
+   "d": "2023-08-05",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…odel Checking. Probabilistic model checking is a technique for formal automated reasoning about software or hardware systems that operate in the context of unc…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2308.03188",
+   "t": "Automatically Correcting Large Language Models: Surveying the landscape of diverse self-correction strategies",
+   "d": "2023-08-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cacy is undermined by undesired and inconsistent behaviors, including hallucination, unfaithful reasoning, and toxic content. A promising approach to rec…"
+     ]
+    }
+   }
+  }
+ ]
+}

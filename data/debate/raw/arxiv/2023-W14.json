@@ -1,0 +1,48 @@
+{
+ "week": "2023-W14",
+ "from": "2023-04-03",
+ "to": "2023-04-09",
+ "fetched": "2026-12-04T14:41:34+00:00",
+ "final": true,
+ "total": 450,
+ "api_total": 450,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2304.01481",
+   "t": "The Vector Grounding Problem",
+   "d": "2023-04-04",
+   "m": {
+    "flyingman": {
+     "theme": [
+      "…ction with the world. This leads to a modern variant of the classical symbol grounding problem in AI: can LLMs' internal states and outputs be about extra-l…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.01994",
+   "t": "Waving Goodbye to Low-Res: A Diffusion-Wavelet Approach for Image Super-Resolution",
+   "d": "2023-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…bling DDPMs to operate in the DWT domain, our DDPM models effectively hallucinate high-frequency information for super-resolved images on the wavelet s…"
+     ]
+    }
+   }
+  },
+  {
+   "id": "2304.02138",
+   "t": "Geotechnical Parrot Tales (GPT): Harnessing Large Language Models in geotechnical engineering",
+   "d": "2023-04-04",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n sometimes generate plausible-sounding but false outputs, leading to hallucinations. In this article, we discuss the importance of prompt engineering in…"
+     ]
+    }
+   }
+  }
+ ]
+}
