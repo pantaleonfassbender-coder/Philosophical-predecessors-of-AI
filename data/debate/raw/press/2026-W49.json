@@ -2420,6 +2420,116 @@
    "s": "t3n",
    "d": "2026-12-05",
    "ai": false
+  },
+  "c24dd9d0be332682": {
+   "s": "guardian",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "ed84570214287f93": {
+   "s": "guardian",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "84099a80f39a3bf6": {
+   "s": "verge",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "712ccbe6cfda1c20": {
+   "s": "zeit",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "ed3ef5aecdb9c896": {
+   "s": "faz",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "94ed50b3c0eaf5ce": {
+   "s": "faz",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "696d6c6bb25fbdd0": {
+   "s": "faz",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "416836fe6a6ee746": {
+   "s": "faz",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "70261f221dd7828a": {
+   "s": "spiegel",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "6b810a2517cee904": {
+   "s": "netzpolitik",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "1a33b38a2120cff1": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "b86abc3506a0e1be": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "d90934f0140d550f": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "ac3de77943c64a41": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "b9c8c31533a586ab": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "e76061ee179c12d7": {
+   "s": "heise",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "fb8badb52b50b3ef": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "f402ea47ac4a2119": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "e86c0d86f4d577f1": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "752b897019409577": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": false
+  },
+  "ce42cd20b8dd11ca": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "fb2d5b9b153ac2b3": {
+   "s": "t3n",
+   "d": "2026-12-05",
+   "ai": true
   }
  },
  "hits": {
@@ -2529,6 +2639,26 @@
     "coherence": {
      "v": "unrelated",
      "w": "The match is the idiom 'bullshit detector' describing a minister's judgement, not machine output that fits in form without being true."
+    }
+   }
+  },
+  "c24dd9d0be332682": {
+   "s": "guardian",
+   "d": "2026-12-05",
+   "t": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+   "u": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "existential threat"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "The report mentions the 'existential threat of artificial intelligence' only as the topic of protests and regulation campaigns, without itself asking whether machines might supplant humans."
     }
    }
   }
