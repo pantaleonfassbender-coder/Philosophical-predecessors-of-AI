@@ -2060,6 +2060,101 @@
    "s": "heise",
    "d": "2026-12-04",
    "ai": true
+  },
+  "ad78ed51f500ce90": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "190a7b57b8e54d45": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "4e02ed2490cfa889": {
+   "s": "verge",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "d11da8cbbe9cb677": {
+   "s": "ars",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "bc43c86f307822df": {
+   "s": "ars",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "2fc6b6ef407868d9": {
+   "s": "nyt",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "5cd50778c5fea5e6": {
+   "s": "nyt",
+   "d": "2026-12-01",
+   "ai": true
+  },
+  "c942050c4d6ba3f8": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "ebd3d9ac8f406f48": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "1dce6b095fd8d0cf": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "c97d29e3744ce41e": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "956bcf0d89530f61": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "e53c6562e0235fe3": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "4d0ea644daf93010": {
+   "s": "faz",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "f59a043e9eace51f": {
+   "s": "faz",
+   "d": "2026-12-03",
+   "ai": false
+  },
+  "50bcfcf9aec0e98b": {
+   "s": "spiegel",
+   "d": "2026-12-05",
+   "ai": true
+  },
+  "6bde942a1fd3149b": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": true
+  },
+  "bfb5f10162830430": {
+   "s": "heise",
+   "d": "2026-12-04",
+   "ai": false
+  },
+  "00fb551474287086": {
+   "s": "t3n",
+   "d": "2026-12-04",
+   "ai": true
   }
  },
  "hits": {
@@ -2149,6 +2244,26 @@
     "apprentice": {
      "v": "uses",
      "w": "The 'kill switch' and options for reining in AI are presented as a policy news roundup, without taking up whether the made servant can be stopped by its makers."
+    }
+   }
+  },
+  "ad78ed51f500ce90": {
+   "s": "guardian",
+   "d": "2026-12-04",
+   "t": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+   "u": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+   "l": "en",
+   "m": {
+    "coherence": {
+     "theme": [
+      "bullshit"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "unrelated",
+     "w": "The match is the idiom 'bullshit detector' describing a minister's judgement, not machine output that fits in form without being true."
     }
    }
   }
