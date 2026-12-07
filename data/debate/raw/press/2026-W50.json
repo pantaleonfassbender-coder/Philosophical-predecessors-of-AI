@@ -1,0 +1,21 @@
+{
+ "week": "2026-W50",
+ "items": {
+  "07c17a74d7e1e2df": {
+   "s": "guardian",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "f5d4765099bcacaf": {
+   "s": "conversation",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "b0e100e41c722803": {
+   "s": "heise",
+   "d": "2026-12-07",
+   "ai": false
+  }
+ },
+ "hits": {}
+}
