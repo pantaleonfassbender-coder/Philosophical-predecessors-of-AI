@@ -2,10 +2,10 @@
  "week": "2026-W49",
  "from": "2026-11-30",
  "to": "2026-12-06",
- "fetched": "2026-12-07T17:10:55+00:00",
+ "fetched": "2026-12-08T16:50:42+00:00",
  "final": false,
- "total": 1633,
- "api_total": 1633,
+ "total": 2020,
+ "api_total": 2020,
  "codebook": "1.2",
  "hits": [
   {
@@ -582,6 +582,24 @@
    }
   },
   {
+   "id": "2612.04967",
+   "t": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+   "d": "2026-12-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tions deemed unsupported then become abstention questions to test for hallucination. A deterministic parser check with Stanza, an open-source NLP tool, c…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination appears only as a category of abstention questions in a memory benchmark pipeline, a technical evaluation concern."
+    }
+   }
+  },
+  {
    "id": "2612.05245",
    "t": "Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training",
    "d": "2026-12-03",
@@ -637,6 +655,24 @@
    }
   },
   {
+   "id": "2612.08163",
+   "t": "Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs",
+   "d": "2026-12-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…textual context rather than visual evidence, potentially reinforcing hallucinations. To alleviate this issue, we propose Visual-Advantage On-Policy Disti…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is treated as language-prior bias to be reduced by a distillation method, without asking what fluent output shows about knowledge."
+    }
+   }
+  },
+  {
    "id": "2612.05930",
    "t": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "d": "2026-12-03",
@@ -651,6 +687,27 @@
     "coherence": {
      "v": "uses",
      "w": "Unsupported content in rewritten resumes is measured for its effect on hiring rankings, not on machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.10491",
+   "t": "Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models",
+   "d": "2026-12-03",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Modality-Decoupled Activation Steering for Hallucination Reduction in Audio-Visual Large Language Models. Hallucination remain…",
+      "…ng for Hallucination Reduction in Audio-Visual Large Language Models. Hallucination remains a critical challenge in audio-visual large language models (a…",
+      "…y employ a single correction vector, which cannot distinguish between hallucinations originating from the visual modality and those originating from the a…",
+      "…dality-Decoupled Activation Steering (MDAS) framework is proposed for hallucination reduction. MDAS computes steering vectors for audio and visual modali…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The paper proposes activation steering to reduce hallucination as an engineering problem measured on benchmarks."
     }
    }
   },
@@ -894,6 +951,214 @@
     "coherence": {
      "v": "uses",
      "w": "Here 'coherence' is a decoding metric between candidate tokens and image concepts, used to reduce hallucination as a technical task."
+    }
+   }
+  },
+  {
+   "id": "2612.08376",
+   "t": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+   "d": "2026-12-04",
+   "m": {
+    "originate": {
+     "theme": [
+      "…idea came from and what became of it. However, current evaluations of LLM creativity focus on the creative product, leaving the deliberative process, how…"
+     ]
+    }
+   },
+   "k": {
+    "originate": {
+     "v": "unrelated",
+     "w": "The 'origin' of ideas here refers to which human speaker first introduced an idea in a meeting, not to whether machines originate anything."
+    }
+   }
+  },
+  {
+   "id": "2612.08513",
+   "t": "XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text",
+   "d": "2026-12-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…act triples) in a source language. XFLT is challenging because of (a) hallucinatory nature of the state-of-the-art NLG models, (b) lack of good quality t…",
+      "…text or monolingual graph to text) and has made no efforts to handle hallucinations. In this paper, we contribute a novel dataset, XLALIGN with over 64,0…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is named as one challenge of a cross-lingual generation task addressed with grounded decoding and a new metric."
+    }
+   }
+  },
+  {
+   "id": "2612.08536",
+   "t": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+   "d": "2026-12-05",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models. Full-duplex spoken di…",
+      "…y and perform well on conventional question answering. However, their hallucinations and interactive behavior under adversarial conditions remain underexp…",
+      "…0 samples. Each language contains 500 attack-control pairs to measure hallucination rates and control accuracy. Our evaluation framework aligns transcrip…",
+      "…uding six open-source and four commercial models. Results reveal high hallucination rates, averaging 73.33% in English acoustic perception and 68.10% in…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The text benchmarks hallucination rates in spoken dialogue models without raising whether fitting answers amount to knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.09242",
+   "t": "Societal and organisational drivers in AI safety",
+   "d": "2026-12-05",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…e serious consequences. As AI capabilities advance towards artificial superintelligence (ASI), the risks may become considerably greater. This paper takes as…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "Advancing AI capability toward superintelligence is a premise for a governance analysis of societal feedback loops, not a discussion of machines supplanting humans."
+    }
+   }
+  },
+  {
+   "id": "2612.09258",
+   "t": "Capturing and Assessing Experimentally Altered States of Consciousness With Conversational Agents in Cognitive Neuroscience",
+   "d": "2026-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…onditions of a robotic somatomotor task, the latter inducing presence hallucinations (PHs), the sensation of a nearby presence when nobody is there. Agent…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "unrelated",
+     "w": "The 'hallucinations' are human presence hallucinations induced in a neuroscience experiment, not machine-generated output."
+    }
+   }
+  },
+  {
+   "id": "2612.09359",
+   "t": "Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM Activations",
+   "d": "2026-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Localizing Hallucinations:Weakly Supervised Spatio-Temporal Uncertainty Quantification in LLM A…",
+      "…rvised Spatio-Temporal Uncertainty Quantification in LLM Activations. Hallucinations in Large Language Models (LLMs) pose reliability risks in long-form g…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is a detection target for a new activation-based detector, treated purely technically."
+    }
+   }
+  },
+  {
+   "id": "2612.09422",
+   "t": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
+   "d": "2026-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rived from acquired contextual information, mitigating the risk of AI hallucinations. The experimental assessment of relevant academic queries yielded an…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Mitigating AI hallucinations is mentioned as a feature of a retrieval-augmented chatbot."
+    }
+   }
+  },
+  {
+   "id": "2612.09477",
+   "t": "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents",
+   "d": "2026-12-06",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents. After a user says \"stop,\"…",
+      "…try to a ledger. Task success or the final report alone can miss this loss of control. A write made before the stop request and one made afterward can leav…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The paper centres on agents that report 'Stopped' yet keep acting, and concludes on whether agents can be stopped at all, the question of the uncontrollable servant."
+    }
+   }
+  },
+  {
+   "id": "2612.09546",
+   "t": "The Dark Side of AI Creativity: Exploring the values and harms of LLM-generated solutions",
+   "d": "2026-12-06",
+   "m": {
+    "originate": {
+     "theme": [
+      "The Dark Side of AI Creativity: Exploring the values and harms of LLM-generated solutions. Large lan…"
+     ]
+    }
+   },
+   "k": {
+    "originate": {
+     "v": "uses",
+     "w": "LLM creativity is assumed and analysed for values and harms, without asking whether machines originate ideas."
+    }
+   }
+  },
+  {
+   "id": "2612.09668",
+   "t": "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
+   "d": "2026-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark. Hallucination in large language models (LLMs) is a critica…",
+      "…Sination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark. Hallucination in large language models (LLMs) is a critical challenge, particularly…",
+      "…languages where fluent outputs may lack supporting evidence. Although hallucination has been extensively studied in high-resource settings, Sinhala lacks…",
+      "…benchmark study. We introduce HalluSination, the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three conventional machine trans…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Although it notes that fluent outputs may lack evidence, the text only builds and reports a hallucination benchmark for Sinhala."
+    }
+   }
+  },
+  {
+   "id": "2612.09842",
+   "t": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
+   "d": "2026-12-06",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…fundamental challenges: zero-shot predictions are prone to structural hallucinations, boundary leakage, and lack adaptation to task-specific annotation bu…",
+      "…tive student model. To prevent the student from inheriting off-target hallucinations and false-positive segmentations, we introduce TS-DiceCE (Target-Supp…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Structural hallucinations in segmentation are an error type to be penalized by a training objective."
     }
    }
   }
