@@ -530,6 +530,111 @@
    "s": "t3n",
    "d": "2026-12-07",
    "ai": true
+  },
+  "b4d2e71bddf7cde3": {
+   "s": "guardian",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "4d9f4febe2f96e80": {
+   "s": "guardian",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "7c6e87c8ffebf590": {
+   "s": "techreview",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "3f1b15fb070afa67": {
+   "s": "verge",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "b6e5ccdd6482024e": {
+   "s": "ars",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "0ab8ce7682bac5d4": {
+   "s": "ars",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "18f42355dc37153f": {
+   "s": "nyt",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "eca6e43868df49bc": {
+   "s": "nyt",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "1bb9a1b1a90a67f4": {
+   "s": "nyt",
+   "d": "2026-12-08",
+   "ai": false
+  },
+  "cbaac858a5806a05": {
+   "s": "nyt",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "0937667ba04c272f": {
+   "s": "faz",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "679555bd11bacdc5": {
+   "s": "faz",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "b027856be3236f95": {
+   "s": "faz",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "dffd783629d11abe": {
+   "s": "faz",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "7f1d00063f4f32b8": {
+   "s": "faz",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "f52c99cf5eccdda1": {
+   "s": "heise",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "bf7e7736bb89ac59": {
+   "s": "heise",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "9fdca8a01de1cbe8": {
+   "s": "heise",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "f6dbca6a7aa43dcf": {
+   "s": "heise",
+   "d": "2026-12-07",
+   "ai": true
+  },
+  "e68292cf8d273a79": {
+   "s": "t3n",
+   "d": "2026-12-07",
+   "ai": false
+  },
+  "bec4f71c85f4fdf6": {
+   "s": "t3n",
+   "d": "2026-12-07",
+   "ai": false
   }
  },
  "hits": {}
