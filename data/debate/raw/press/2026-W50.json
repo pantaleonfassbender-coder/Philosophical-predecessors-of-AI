@@ -1525,7 +1525,598 @@
    "s": "t3n",
    "d": "2026-12-09",
    "ai": false
+  },
+  "204c03e4b3280b41": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "04e613035d9a2032": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "26fafb0f1a652d8a": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "71fb430c171125c1": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "c3184c86bff881ea": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "c019b2654075fa03": {
+   "s": "guardian",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "b098f669c844c1f5": {
+   "s": "techreview",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "967ee173229c6bb6": {
+   "s": "techreview",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "7e8e166acad001c3": {
+   "s": "wired",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "d0085e814138b940": {
+   "s": "wired",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "f7dad23ebb3da7f5": {
+   "s": "verge",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "3db4b79d8fba5f60": {
+   "s": "verge",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "05cea067717200d7": {
+   "s": "verge",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "6de4709edc950ce3": {
+   "s": "verge",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "47fc7aab10293ab0": {
+   "s": "nyt",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "ca3bd92906f7df78": {
+   "s": "nyt",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "44cce519c633896e": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "546f137cad50214f": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "b46f069809579456": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "99462e3659e9e42f": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "4c76b384ed2025f9": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "7db46c605911956a": {
+   "s": "zeit",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "4d6c0bd24c1e092f": {
+   "s": "zeit",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "d768583faeb236b8": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "fcfc61a142ba8bca": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "08107fb5fa65588d": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "1966c998fdbd551b": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "292fb4767976012f": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "f94c4a523c2538bd": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "5f9ae3773a93e508": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "b6b5e19ef3543b50": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "42d2cbd2c076ad86": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "14cc6da7bf81990c": {
+   "s": "faz",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "fa9188536c6d143f": {
+   "s": "spiegel",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "6ea724572658afbc": {
+   "s": "netzpolitik",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "8e44b088d554e888": {
+   "s": "netzpolitik",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "335128689a889c37": {
+   "s": "netzpolitik",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "df4de964800e7eab": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "084ceaf58dfed3ca": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "7889533fe43eed8b": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "625d042a0610ae3b": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "fbd36bd5d7f83cb8": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "6f0754a19bc66b49": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "8d5e95d60cf05dfa": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "422aa08790e212fc": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "0964f0f24e516da0": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "19baab858174afff": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "ffdffd10af669995": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "4ba8795727784c33": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "514e3558cf520463": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "a29ac156c5e8a093": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "ea6514a398b899de": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "f37a376cb53f3a9e": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "425fc41edeb4384a": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "44bdc77f6e275071": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "7bcc8277797057d1": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "b5b891bc2ac7f432": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "fc452706bd236094": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "4b2d86652ef92d8c": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "81850efed99e071c": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "b29bc875e317ea5c": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "0c9f4d053c97630d": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "cdc1ee6c80442201": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "5a2723fe426cd657": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "0ff35249b3267e3c": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "7d90fcff5f908227": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "2b954f5be9d30cca": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "14c7b9ed40ac9aeb": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "972c5112a1cf2eda": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "5f45570c7f68a7c2": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "f93deaaa79e5e780": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "7bed75cd441c75b2": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "448bf4b9b2a83c53": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "8b984738cb0f994f": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "ded88cab6f37836f": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "2cb03f40321d9ee9": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "c793e8234fdcf218": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "b4f750853491584c": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "e9eef84d9d839456": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "4fb64fe3786eaf39": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "2f390c4bbd6c44d3": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "5a2f5759c4718116": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "ad3ee8b67bf71da5": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "af1e86d1609b556d": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "f6dff017f5f137b6": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "9ded50ccc9cc4d9b": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "c5ec66b9ce51a057": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "907660ad71fc17c8": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "53bec70ccebe56e4": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "e8c8e21974358130": {
+   "s": "heise",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "04d5a93b12a51277": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "93130a0a1f8d9619": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "a8258f81178a9bb8": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "106da55bfd42e728": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "517f992bf2bfd936": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "6b112a66133a0863": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "af4786e55537a6e2": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "ef33dff0981acbdc": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "c62c21a2bc81bbcd": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "2bf520ee7c9f4f7c": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "e192fe6b80055ae1": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "7212b4737ec57fd7": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "bf4a69ea131c2f2e": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "c9a81134825502a3": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "802e26d9930d8ab8": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "a21e0acba8ab619d": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "ff4a78f052f75074": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
+  },
+  "bee304408f218939": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "d508893baa4bb21b": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": true
+  },
+  "ab9707a4fa4451bb": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "ai": false
   }
  },
- "hits": {}
+ "hits": {
+  "546f137cad50214f": {
+   "s": "conversation",
+   "d": "2026-12-09",
+   "t": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
+   "u": "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
+   "l": "en",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "AI consciousness"
+     ]
+    }
+   },
+   "k": {
+    "manmachine": {
+     "v": "argues",
+     "w": "The text asks what AI consciousness means, contrasting a machine's response to stimuli with having a soul or inner life."
+    }
+   }
+  },
+  "bee304408f218939": {
+   "s": "t3n",
+   "d": "2026-12-09",
+   "t": "KI-Systeme beginnen, in eigener Sprache miteinander zu kommunizieren: Microsoft warnt vor Kontrollverlust",
+   "u": "https://t3n.de/news/microsoft-warnt-ki-systeme-sprache-menschen-nicht-verstehen-1777635/",
+   "l": "de",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Kontrollverlust"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The text takes up loss of control over AI systems that communicate unnoticed by humans and asks whether development must be braked."
+    }
+   }
+  }
+ }
 }

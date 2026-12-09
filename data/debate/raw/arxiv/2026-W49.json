@@ -2,10 +2,10 @@
  "week": "2026-W49",
  "from": "2026-11-30",
  "to": "2026-12-06",
- "fetched": "2026-12-08T16:50:42+00:00",
+ "fetched": "2026-12-09T19:04:28+00:00",
  "final": false,
- "total": 2020,
- "api_total": 2020,
+ "total": 2036,
+ "api_total": 2036,
  "codebook": "1.2",
  "hits": [
   {
@@ -190,6 +190,24 @@
     "apprentice": {
      "v": "argues",
      "w": "It argues that AI agent swarms cannot be stopped even by kill switches, which takes up whether the set-going agent can be controlled."
+    }
+   }
+  },
+  {
+   "id": "2612.11810",
+   "t": "Coreference Signals in Pretrained Language Model Attention",
+   "d": "2026-12-01",
+   "m": {
+    "reckoning": {
+     "named": [
+      "…en states, on the pairwise attention features proposed in prior work (FREGE), and on both. Combining the two gives the best OntoNotes scores with…"
+     ]
+    }
+   },
+   "k": {
+    "reckoning": {
+     "v": "unrelated",
+     "w": "FREGE here is the acronym of a prior attention-feature method for coreference probing, not the logician Frege or reasoning as calculation."
     }
    }
   },
