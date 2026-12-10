@@ -2435,6 +2435,401 @@
    "s": "t3n",
    "d": "2026-12-10",
    "ai": true
+  },
+  "7cd8982bbcc4092d": {
+   "s": "guardian",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "f39868e457af4792": {
+   "s": "guardian",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "45bc32881a88434a": {
+   "s": "guardian",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "a09f35e4fdf20dee": {
+   "s": "guardian",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "82d7d52331d07f48": {
+   "s": "wired",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "ce669f95777f8a6d": {
+   "s": "wired",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "e1242e3939506a69": {
+   "s": "wired",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "d02666a7309a68d7": {
+   "s": "verge",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "59b6da046898756c": {
+   "s": "verge",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "f85277cb2d32998b": {
+   "s": "verge",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "85003d960b91438f": {
+   "s": "verge",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "63219bbe2f8f9b7d": {
+   "s": "ars",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "b2be9dc685c4c4c4": {
+   "s": "ars",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "45aa65e1e68d30f8": {
+   "s": "nyt",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "8027c524456f15a6": {
+   "s": "zeit",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "a96d142184f96c87": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "416d6c2bbf25cf36": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "e8efa9466e8c33ed": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "c3e79077aef4d7c3": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "42714362f6557664": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "9e3b15dbb451120d": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "030014f5d61905c0": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "a97ef407958a015a": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "798a75efedd88499": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "1e6aa761a429f95f": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "c005afaca3a45948": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "22b442888f4afcaf": {
+   "s": "faz",
+   "d": "2026-12-08",
+   "ai": false
+  },
+  "31612e4d8b92c4a2": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "80fcc3c0c691cc91": {
+   "s": "faz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "d6262a54a1e9ad50": {
+   "s": "spiegel",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "eaca49bdeb758aa8": {
+   "s": "spiegel",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "a952558fefb9bf87": {
+   "s": "sz",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "f7adf2c3e1b4e159": {
+   "s": "netzpolitik",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "52d39f1a4ae82a2c": {
+   "s": "netzpolitik",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "dca670e0ac8b0f1f": {
+   "s": "netzpolitik",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "44805d4744ba98ae": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "671ae43eab36cd76": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "692ce25e82756df0": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "e8596e85c04b6c2a": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "dc2f7685ac7cf2ee": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "16e45b4536ec23c1": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "57882681f137954d": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "0356ccc840bc6c0d": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "3fc5ff09209ce8ab": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "0a24881fa5b287f5": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "74975705a5564da7": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "6dcddd664fe4dd6e": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "63bbf7156b1e9231": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "7a753af37aaef908": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "ea733450640547a3": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "0fe57c2f404a513c": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "a6fac48a878ca0d3": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "3c67a1e54f626cb1": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "f5a3edad4fa81580": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "fa53a088b95ea80f": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "9a0de586ea4fe58a": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "26e72047993bcdba": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "c4b17c9b7faefb24": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "527f89814fa2344d": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "32c061818286f20c": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "ad252ca83835aa2c": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "9a929831cb597c0e": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "1ed9f7391dff0c19": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "f625a8bf98b61707": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "e2e095d9aa7df581": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "9b015d0a523aa8bd": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "ddae23860d7fd645": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "a9109f1025ef5ad5": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "0a0f3fed2db7efe7": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "50a69cfc0fee7964": {
+   "s": "heise",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "d8619f3fea80eb16": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "c8dd8a1f00385def": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "c5099d48fe081187": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "82605d2d152999a9": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "fca29752b6651978": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "41d5683c283aebb1": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "97ee97bfcb4499a1": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": true
+  },
+  "59d7533687cb9ffe": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": false
+  },
+  "608ac95c83177dde": {
+   "s": "t3n",
+   "d": "2026-12-10",
+   "ai": false
   }
  },
  "hits": {
@@ -2475,6 +2870,46 @@
     "apprentice": {
      "v": "argues",
      "w": "The text takes up loss of control over AI systems that communicate unnoticed by humans and asks whether development must be braked."
+    }
+   }
+  },
+  "f39868e457af4792": {
+   "s": "guardian",
+   "d": "2026-12-10",
+   "t": "Jimmy Kimmel on Trump’s failure to curb interest rates: ‘The art of the deal strikes again’",
+   "u": "https://www.theguardian.com/culture/2026/dec/10/jimmy-kimmel-trump-fed-interest-rates",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "existential threat"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "The existential threat of AI to humanity appears only as one topic in a late-night comedy news teaser, and the text does not consider whether machines might supplant us."
+    }
+   }
+  },
+  "b2be9dc685c4c4c4": {
+   "s": "ars",
+   "d": "2026-12-10",
+   "t": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "u": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "l": "en",
+   "m": {
+    "coherence": {
+     "theme": [
+      "hallucinations"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinations are treated as a product metric to reduce, without asking whether fluent answers amount to knowledge."
     }
    }
   }
