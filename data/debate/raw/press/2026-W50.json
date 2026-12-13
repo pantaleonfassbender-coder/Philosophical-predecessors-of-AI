@@ -3960,6 +3960,181 @@
    "s": "t3n",
    "d": "2026-12-13",
    "ai": true
+  },
+  "c47aaf8789a7f648": {
+   "s": "guardian",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "7157eb73c62e52f5": {
+   "s": "guardian",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "f8b6790da116c730": {
+   "s": "guardian",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "560b7ce49ff46592": {
+   "s": "guardian",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "cece2a20a76440a7": {
+   "s": "wired",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "378c5673e394107c": {
+   "s": "conversation",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "b95c81960d5e29e8": {
+   "s": "zeit",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "fbb3f57a4636fd52": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "6b51e2ae9389ad03": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "8122009221e6153a": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "1359adb148d9b8e8": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "d866a017d85166b4": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "7427698e3324b27d": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "1479d829b021f490": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "e3bc717a5b3c48b3": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "ed583ddf249242f2": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "bb4e9372e0392def": {
+   "s": "faz",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "ab1ea208b7d25b7f": {
+   "s": "spiegel",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "e3347d12b9b9c7fe": {
+   "s": "spiegel",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "7589f6bd60a1bc72": {
+   "s": "spiegel",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "0020497188f8a0df": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "aa20860075b9ed4a": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "059c217a874c9fe9": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "95d6a35580cd22bf": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "18e0809d6497c9e8": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "c14585d1e641abca": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "ebafa644e2141b44": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "67f3ae1fe778374c": {
+   "s": "heise",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "96cfd5c516bea8af": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "472e553247373b9c": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "24e7ed20ab863415": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "22fb297072732bdc": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": true
+  },
+  "608fb2a4b9d49679": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "7022393d8de55345": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": false
+  },
+  "25b33637411293e9": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "ai": true
   }
  },
  "hits": {
@@ -4040,6 +4215,26 @@
     "coherence": {
      "v": "uses",
      "w": "Hallucinations are treated as a product metric to reduce, without asking whether fluent answers amount to knowledge."
+    }
+   }
+  },
+  "24e7ed20ab863415": {
+   "s": "t3n",
+   "d": "2026-12-13",
+   "t": "KI entwickelt eigene Sprache: Microsoft warnt vor Kontrollverlust",
+   "u": "https://t3n.de/news/microsoft-warnt-ki-kontrollverlust-1777635/",
+   "l": "de",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Kontrollverlust"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The teaser raises whether AI development must be braked because AI tools act and communicate beyond human awareness, taking up the question of losing control over made servants."
     }
    }
   }
