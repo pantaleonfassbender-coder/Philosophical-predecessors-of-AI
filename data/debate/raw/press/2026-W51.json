@@ -260,7 +260,443 @@
    "s": "t3n",
    "d": "2026-12-14",
    "ai": true
+  },
+  "8d340e50a2ed9d8c": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "6e5c4c4dc9ef400c": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "604efc74468cbedf": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "6a752d016cc5a9d0": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "763382299a191cb0": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "f87c9385f8d3d058": {
+   "s": "techreview",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "a8221596ddca81e1": {
+   "s": "wired",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "77486fa447cec53b": {
+   "s": "wired",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "f37106d3e2789304": {
+   "s": "wired",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "0c97236efba2e87f": {
+   "s": "wired",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "a88f38f77d6d1d53": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "6766033d8d609575": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "568ba423a4c2f3bd": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "ae77276cff230bae": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "beb531d9ede50fce": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "841bfb967b9d5175": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "764fda784ae2921f": {
+   "s": "verge",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "1bea0156f7642239": {
+   "s": "ars",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "c1ef8c1715ffda79": {
+   "s": "ars",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "cd4d3d7064c9ab7a": {
+   "s": "nyt",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "122c0c4d940052ee": {
+   "s": "nyt",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "00af00f4e98ffd0f": {
+   "s": "nyt",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "94087310916ca461": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "948a81680b16b569": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "1741551461e897b5": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "7c931d8ef059e5bb": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "8afd05acab49e7ab": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "e38371ae1ce88c01": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "bd7ea917aaa9bf73": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "3c5922a6cb01c20d": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "cb317fdff0f13071": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "bfa9f52d22e305fe": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "3fb0dc26ec243ab8": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "c667b76f602b4218": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "96e3d307a00a52b8": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "950dcd85d5858731": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "2627c2d45980f336": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "1d967b582ee12522": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "8e11d35bf78834e0": {
+   "s": "faz",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "35b0979e867c390e": {
+   "s": "spiegel",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "06c3431e19ced639": {
+   "s": "spiegel",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "6145475cb10b8dbe": {
+   "s": "netzpolitik",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "04ad9a4c8f96921f": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "54aac3c369713c62": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "dc561fd1ec818073": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "8ad3552da37735c3": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "9690edb60d20993f": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "86ca7a3606fa4a4d": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "7d90fcff5f908227": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "b8d02745a3946b99": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "58fb52e040cee20d": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "6de8f072c2f0ba2a": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "67e8fb3845afb553": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "d009bce9b198be58": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "ef4121253541be82": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "50d3024cdc4743e8": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "1c5381a8ab10e057": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "f83a8ed6a4a7bf0f": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "753408db0b30e4b8": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "29b633023695edf2": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "37bc9dcf4d6826cd": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "2eecf9ad861261aa": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "849f42675a8fb84e": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "91da1d1c131299f1": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "6eeb15346bc366b5": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "c8deb89009b4ef43": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "e2886064eeb6e7ac": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "4937d982c32af864": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "ab993eaafa4100b7": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "ec8427fda84bbb61": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "c209ed41799c8073": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "bb5d0e16462315e0": {
+   "s": "heise",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "e9487f34aff94b8a": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "dcd27702e253b4b1": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "eab2c1be9f647bf9": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "2ad92105a71468c6": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "b1c8b14a9eced603": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "2839f2ec242e1c70": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "7738f9e60c467a48": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "fd873b872af79bf8": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "33831767fce16fc3": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": false
+  },
+  "8c0602b6d5307894": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": true
+  },
+  "392c358df73a66f1": {
+   "s": "t3n",
+   "d": "2026-12-14",
+   "ai": true
   }
  },
- "hits": {}
+ "hits": {
+  "6e5c4c4dc9ef400c": {
+   "s": "guardian",
+   "d": "2026-12-14",
+   "t": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "super-intelligent"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "argues",
+     "w": "The column imagines super-intelligent AIs running their own companies and hiring 'lowly humans' only when necessary, taking up the prospect of machines becoming masters and humans their servants."
+    }
+   }
+  }
+ }
 }
