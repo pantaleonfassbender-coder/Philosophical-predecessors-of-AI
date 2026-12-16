@@ -1930,6 +1930,161 @@
    "s": "t3n",
    "d": "2026-12-16",
    "ai": true
+  },
+  "89e5c34f5b2b599d": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "0f0c0fb8ebca91a4": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "8cad924babfe56cc": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "6fbab0d374f506e2": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "46bea58caf21c0be": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "73df9eda08c23f85": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "ea7daf6e72e11bfe": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "2d5e1291902f1cd0": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "b58f395e0bf10354": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "29f276b729dc1faa": {
+   "s": "ars",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "0b0d32334bf42093": {
+   "s": "ars",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "75c5a1ef40a9c946": {
+   "s": "nyt",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "ae4e4da2d1013ed6": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "bb445208ea1f082a": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "679d28850d48de9d": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "066731cf561700b1": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "de59d87650577b05": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "c3cc308fac8a33c6": {
+   "s": "netzpolitik",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "2ac61dc1984b38a8": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "77bb171a7a9e7b0e": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "429884237b1d970f": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "8c09101c8c8e399b": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "6eaa588ae0ff4206": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "1a4c181f8802b6a0": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "7fa96cb2d2a4cc81": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "aaa73d0775ade978": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "94bf686ccb0ea6e6": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "064a947e59889752": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "ba1821b8e2891d3e": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "77d083332e4fe52d": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "cbead12fa8def083": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
   }
  },
  "hits": {
@@ -1990,6 +2145,26 @@
     "languagetest": {
      "v": "argues",
      "w": "The teaser asks how much chatbots that seem to understand us really grasp, taking up whether machine replies reflect understanding."
+    }
+   }
+  },
+  "8cad924babfe56cc": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "t": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "losing control"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The editorial mentions AI bosses warning that humans risk losing control of their technologies only as one item on a list of neglected summit topics, without taking up the question."
     }
    }
   }
