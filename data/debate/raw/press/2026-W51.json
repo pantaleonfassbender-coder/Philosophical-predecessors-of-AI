@@ -1595,6 +1595,341 @@
    "s": "t3n",
    "d": "2026-12-16",
    "ai": true
+  },
+  "dba64e12b8b4ccfa": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "d9443923fe83ab54": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "a3838441ba7b3cff": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "1f4631d4473ac04e": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "c2431685fe9b92cf": {
+   "s": "techreview",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "e5d3209b734851b5": {
+   "s": "techreview",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "466db88afb323358": {
+   "s": "techreview",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "07895c5580e4c666": {
+   "s": "wired",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "466c26b8dc63a874": {
+   "s": "wired",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "abd11cb3bd40f8e3": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "c08d0e268cda34e0": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "3e457bc6400d79a1": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "91d0dd82b0c343d6": {
+   "s": "verge",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "cae0bbd1e356afa8": {
+   "s": "ars",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "3d4be6348ce6a6e8": {
+   "s": "nyt",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "02fa109916c229c7": {
+   "s": "nyt",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "9dd85cc13717f447": {
+   "s": "nyt",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "3620cbef3d804437": {
+   "s": "nyt",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "d901271e1ec8f831": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "aa9f6a494fa6949d": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "cee8d1c92aa13591": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "d49f9d1ffce3bc9e": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "c266c53edd002136": {
+   "s": "zeit",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "0756177ca00d44cb": {
+   "s": "zeit",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "c22b3a7e85f682e6": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "6f4e874dcd96b277": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "0dbfce63f45cfdc2": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "de38a1404e52f309": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "72714154c737e086": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "7f409341080acc97": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "df44ebf5d456d6af": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "3de230464353714d": {
+   "s": "faz",
+   "d": "2026-12-15",
+   "ai": false
+  },
+  "3ed0d127c714b7f5": {
+   "s": "spiegel",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "8c653db46b016e09": {
+   "s": "spiegel",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "73a745899c5d21b0": {
+   "s": "netzpolitik",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "d51e7ad84ed5013c": {
+   "s": "netzpolitik",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "6eaadece68dec327": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "96f89f1414cd2066": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "1382eab0380dd5c3": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "d3082033b7f7e9e6": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "6a2e60feb61a0b2a": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "5822a9c91b1a73fa": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "bf7bab9531909500": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "3c40c8c3c96303d3": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "f0a2ba03a3240077": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "06233bd4bbec8e0c": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "f4e3e26a0441d6f9": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "ffdf7ede9e816f49": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "75197871a0fceabe": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "ab68f89dacd0311d": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "27fc12a115043e8e": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "e57deaa39d1bc019": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "47efb598cf2d1fef": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "71268eb670296c85": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "24df0bd7b11c1aea": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "9463f29e4901c94c": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "a1379e4ec34ccb19": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "598a327dc9c7c108": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "24b082a6b8dfa6b6": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "1feb40d3bc401c19": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "43c79bbc6c9339b5": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "0da4e6400dbfdcc8": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "dc679a0adbd21e4e": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "a14e1ce4f74e0f84": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "18c2181e1cfddbf7": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "bade6145760624e1": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "4eeda66f044218c6": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
   }
  },
  "hits": {
@@ -1635,6 +1970,26 @@
     "manmachine": {
      "v": "uses",
      "w": "The teaser only lists the question of AI consciousness as one book topic in a year-end review, without taking up whether thought is a property of organised matter."
+    }
+   }
+  },
+  "0756177ca00d44cb": {
+   "s": "zeit",
+   "d": "2026-12-16",
+   "t": "»Nur eine Frage«: Verstehen Maschinen Menschen, Antonio Krüger?",
+   "u": "https://www.zeit.de/digital/2026-11/antonio-krueger-deutsches-forschungszentrum-kuenstliche-intelligenz",
+   "l": "de",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "Verstehen Maschinen"
+     ]
+    }
+   },
+   "k": {
+    "languagetest": {
+     "v": "argues",
+     "w": "The teaser asks how much chatbots that seem to understand us really grasp, taking up whether machine replies reflect understanding."
     }
    }
   }

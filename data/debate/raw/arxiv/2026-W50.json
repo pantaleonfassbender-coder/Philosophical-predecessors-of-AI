@@ -2,10 +2,10 @@
  "week": "2026-W50",
  "from": "2026-12-07",
  "to": "2026-12-13",
- "fetched": "2026-12-16T01:19:28+00:00",
+ "fetched": "2026-12-16T16:04:47+00:00",
  "final": false,
- "total": 1861,
- "api_total": 1861,
+ "total": 1874,
+ "api_total": 1874,
  "codebook": "1.2",
  "hits": [
   {
@@ -412,12 +412,12 @@
   },
   {
    "id": "2612.14954",
-   "t": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+   "t": "Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context",
    "d": "2026-12-09",
    "m": {
     "coherence": {
      "theme": [
-      "…ctions with those already chosen. Across four models and four traits (hallucination, evil, sycophancy, and humor), these contexts, typically 5-10 example…"
+      "…nal activations toward the trait. Across four models and four traits (hallucination, evil, sycophancy, and humor), we find that contexts of typically 5-1…"
      ]
     }
    },
