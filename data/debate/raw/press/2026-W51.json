@@ -1380,6 +1380,111 @@
    "s": "heise",
    "d": "2026-12-16",
    "ai": false
+  },
+  "a95665c6cec7d1da": {
+   "s": "guardian",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "edb596cf7164a909": {
+   "s": "conversation",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "30c5a2d7c6a57c1e": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "4783d45e474a028c": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "db8b38b52df83553": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "3cf90d030619feed": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "4a8db0c8334fb22f": {
+   "s": "netzpolitik",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "553e1e2c1201935b": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "f080819b6cde6c87": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "11fb8ea7221d4837": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "72f1b0804ce5e3ea": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "ab0ce8be2d8862d5": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "a5fcb9b59febe5f8": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "50aa3fa6b23d442a": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "e97e498a36bb1074": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "970d78d489bbd2e8": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "93eb1bced7196fc9": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "1df84dec2ff32072": {
+   "s": "heise",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "10ce2ad83f40931f": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": true
+  },
+  "b2e46cfc3c378758": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
+  },
+  "08a4d88ca6828e1e": {
+   "s": "t3n",
+   "d": "2026-12-16",
+   "ai": false
   }
  },
  "hits": {
@@ -1400,6 +1505,26 @@
     "evolution": {
      "v": "argues",
      "w": "The column imagines super-intelligent AIs running their own companies and hiring 'lowly humans' only when necessary, taking up the prospect of machines becoming masters and humans their servants."
+    }
+   }
+  },
+  "3cf90d030619feed": {
+   "s": "faz",
+   "d": "2026-12-16",
+   "t": "F.A.Z.-Jahresrückblick: Die wichtigsten Sachbücher des Jahres 2026",
+   "u": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/die-10-wichtigsten-sachbuecher-des-jahres-2026-accg-201764141.html",
+   "l": "de",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "Bewusstsein von KI"
+     ]
+    }
+   },
+   "k": {
+    "manmachine": {
+     "v": "uses",
+     "w": "The teaser only lists the question of AI consciousness as one book topic in a year-end review, without taking up whether thought is a property of organised matter."
     }
    }
   }
