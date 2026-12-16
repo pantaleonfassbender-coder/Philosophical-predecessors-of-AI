@@ -2,10 +2,10 @@
  "week": "2026-W50",
  "from": "2026-12-07",
  "to": "2026-12-13",
- "fetched": "2026-12-14T22:52:00+00:00",
+ "fetched": "2026-12-16T01:19:28+00:00",
  "final": false,
- "total": 1552,
- "api_total": 1552,
+ "total": 1861,
+ "api_total": 1861,
  "codebook": "1.2",
  "hits": [
   {
@@ -800,7 +800,7 @@
     "logicmachine": {
      "theme": [
       "…e rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficu…",
-      "…pen-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas acr…"
+      "…en-ended exploration task. To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas acr…"
      ]
     }
    },
@@ -808,6 +808,193 @@
     "logicmachine": {
      "v": "uses",
      "w": "Automated reasoning tools serve only as benchmark infrastructure for evaluating models' mathematical exploration, not as a claim about inference built into mechanism."
+    }
+   }
+  },
+  {
+   "id": "2612.19555",
+   "t": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…odels (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Logical hallucinations are treated as an engineering problem solved by a verifier agent, without asking whether fluent output is knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.19821",
+   "t": "Research Through Imagination",
+   "d": "2026-12-12",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…conservative, 'good enough' outputs at scale. We argue this poses an existential threat to consensus-driven, convergent intellectual domains, swamping the br…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "It defends human agency against generative banality in research methodology but does not take up machines as successors to whom humans become servants."
+    }
+   }
+  },
+  {
+   "id": "2612.19882",
+   "t": "AI Agent Governance with Formal Verification",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…d prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification c…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is named as a compliance risk addressed by formal verification of the harness, a technical governance matter."
+    }
+   }
+  },
+  {
+   "id": "2612.19986",
+   "t": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…xpected file and directory modifications, such as those caused by LLM hallucinations. Existing approaches roll back all effects after a checkpoint, includ…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "LLM hallucinations appear only as a cause of unwanted file changes that the rollback system undoes."
+    }
+   }
+  },
+  {
+   "id": "2612.20129",
+   "t": "Sindhi-English Conversational Parallel Corpus for Low-Resource Neural Machine Translation",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…tive analysis further shows that adaptation reduces the generation of hallucinated and archaic English observed for idiomatic Sindhi inputs. We release…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated English output is mentioned only as a translation error that adaptation reduces."
+    }
+   }
+  },
+  {
+   "id": "2612.20130",
+   "t": "Probe-Guided Reinforcement Learning for Vision-Language Models",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…for Vision-Language Models. Vision-language models (VLMs) frequently hallucinate, generating objects, attributes, and relations that are not grounded…",
+      "…ow that SPIRO is highly effective and generalizable, where it reduces hallucinations by 37.14% on MSCOCO. Furthermore, it demonstrates strong cross-datase…",
+      "…emonstrates strong cross-dataset generalization, achieving an average hallucination reduction of 32.23% on out-of-distribution images from DOCCI. We also…",
+      "…g on DOCCI and Open Images, yielding a 42.59% and 41.14% reduction in hallucinations respectively. Notably, SPIRO achieves these results using only 1,200…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Ungrounded generation is measured and reduced via RL rewards with no claim about what it shows about machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.20240",
+   "t": "BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages",
+   "d": "2026-12-12",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…on targets cultural knowledge that a reference model omits, flattens, hallucinates, or answers only after substantial human correction. These questions…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated cultural answers are a benchmark category, not a question about whether fitting output is knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.20803",
+   "t": "One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models",
+   "d": "2026-12-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models. Large vision-language mod…",
+      "…in Large Vision-Language Models. Large vision-language models (LVLMs) hallucinate objects in two regimes: open generation (free-form captioning) and fa…",
+      "…own. Here we give a geometric answer. Across three architectures, the hallucination subspace of open generation and the evidence subspace of factual prob…",
+      "…model family or method design, is the first-order variable in object-hallucination mitigation."
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is analysed geometrically and mitigated, treated purely as a technical failure mode."
+    }
+   }
+  },
+  {
+   "id": "2612.20962",
+   "t": "QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model",
+   "d": "2026-12-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…sparently document v1.0 limitations--specifically 30s Whisper padding hallucination in zero-shot Audio-In ASR and single-character over-decomposition on…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Whisper padding hallucination is listed as a model limitation to fix in the next version."
+    }
+   }
+  },
+  {
+   "id": "2612.21055",
+   "t": "JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures",
+   "d": "2026-12-13",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…rom 58.5 to 66.6 on average across three alignment scenarios spanning hallucination, helpfulness, and safety, while preserving downstream visual-task per…",
+      "…er semantic relevance and question-answering but not preference, so a plausible yet incorrect or unaligned response can rank as highly as a correct one. We introdu…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Plausible yet incorrect responses are handled as a preference-ranking problem, without asking what plausibility versus truth means for machines."
     }
    }
   }
