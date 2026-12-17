@@ -2125,6 +2125,26 @@
    "s": "t3n",
    "d": "2026-12-16",
    "ai": true
+  },
+  "6f1e8c2eee645c40": {
+   "s": "conversation",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "dda6d2bd0f6bf01f": {
+   "s": "conversation",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "f1578db23aed0c84": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "aeebd9d0973f5354": {
+   "s": "spiegel",
+   "d": "2026-12-16",
+   "ai": true
   }
  },
  "hits": {
