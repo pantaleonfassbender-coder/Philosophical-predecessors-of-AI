@@ -2145,6 +2145,331 @@
    "s": "spiegel",
    "d": "2026-12-16",
    "ai": true
+  },
+  "eb75ac07df8727e0": {
+   "s": "guardian",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "e36e1dc619212c57": {
+   "s": "guardian",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "559fc16076293982": {
+   "s": "guardian",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "ae85e8ca46ca3597": {
+   "s": "techreview",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "361327182c64aece": {
+   "s": "wired",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "a28f0fe7a7cffda7": {
+   "s": "nyt",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "d5e057dc17d9d99f": {
+   "s": "nyt",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "b0ad83edadc5e158": {
+   "s": "nyt",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "f15b1bace96704cb": {
+   "s": "conversation",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "fae95c053a185565": {
+   "s": "conversation",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "3da9a0fe6de3e0fa": {
+   "s": "zeit",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "3b551616dcc7eef7": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "54b660884b8e7570": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "2d8f12058a3ad1b2": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "f51be19be948a6b4": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "c0278d40a8d49359": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "a5f5e9790b500fa6": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "4c7e90ebef6432fa": {
+   "s": "faz",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "2e65c89287da77bf": {
+   "s": "spiegel",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "876e71297291753b": {
+   "s": "spiegel",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "db6056ad47eb796f": {
+   "s": "netzpolitik",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "04a6988c223a7574": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "a4399a60d3d5b3b4": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "e27a757feb569dd1": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "631af0422023d6a9": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "c154bb3a7388f231": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "8127a52e554fad6a": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "35dd9349411d3b06": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "c38129e19cd093bf": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "e32a6561489de5bb": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "0521ed220310412c": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "14771e16199411e8": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "105ee32668af6750": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "38883941ad9bfe79": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "0ff41d342c160f9e": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "3ce9efe704697a9a": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "d03a5bc1bd77c9a8": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "7921ee01c28c463d": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "d834a52f4111f681": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "7bca3309ac062f06": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "e5237de6167128b8": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "1dcbeeb5120a564c": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "601f69399e45bdae": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "20e8bc68ff60abc0": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "a0e1bbf81e17f2ac": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "f1d6fcfd75931c3a": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "e30d7cbfc1f06253": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "b9f50e4b7217c058": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "b0463c912d632992": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "6977c7c30c5e805b": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "39842ca069aaaec3": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "7114df7321e3beac": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "b86586d5939a319f": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "8c523dbad541bc38": {
+   "s": "heise",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "50540d5f50c1828f": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "5711298bfc734902": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "ec9e81eedfdf99ad": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "35962811a45a0b82": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "5c387242c596796a": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "a68cd5e35c016e69": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "a9214df7dfeb6a51": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "df279175175aabca": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": true
+  },
+  "2b01a5adcfb9fad3": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "49c04ad4ef13914e": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": false
+  },
+  "e0f279e79565a695": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "ai": true
   }
  },
  "hits": {
@@ -2225,6 +2550,26 @@
     "apprentice": {
      "v": "uses",
      "w": "The editorial mentions AI bosses warning that humans risk losing control of their technologies only as one item on a list of neglected summit topics, without taking up the question."
+    }
+   }
+  },
+  "35962811a45a0b82": {
+   "s": "t3n",
+   "d": "2026-12-17",
+   "t": "KI-Halluzination oder absichtlicher Betrug? Wie eine KI-Analyse Hunderte Forschungsarbeiten unter Verdacht stellt",
+   "u": "https://t3n.de/news/ki-analyse-forschungsarbeiten-verdacht-1779082/",
+   "l": "de",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Halluzination"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The teaser names 'KI-Halluzination' only as a news item about an AI screening tool that flags suspicious figures in papers, without asking whether fluent output counts as knowledge."
     }
    }
   }

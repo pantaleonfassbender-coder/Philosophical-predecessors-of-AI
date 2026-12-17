@@ -2,10 +2,10 @@
  "week": "2026-W50",
  "from": "2026-12-07",
  "to": "2026-12-13",
- "fetched": "2026-12-16T16:04:47+00:00",
- "final": false,
- "total": 1874,
- "api_total": 1874,
+ "fetched": "2026-12-17T11:45:25+00:00",
+ "final": true,
+ "total": 1876,
+ "api_total": 1876,
  "codebook": "1.2",
  "hits": [
   {
