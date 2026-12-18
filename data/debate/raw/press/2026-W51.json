@@ -3245,6 +3245,281 @@
    "s": "t3n",
    "d": "2026-12-18",
    "ai": true
+  },
+  "c6dacd8825f07aea": {
+   "s": "guardian",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "8b0f41d012e29188": {
+   "s": "guardian",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "6fcaad83a4bba18b": {
+   "s": "guardian",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "f1023e593836bfb3": {
+   "s": "wired",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "de7814dd6243ee7c": {
+   "s": "wired",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "2d01740fb775e6fe": {
+   "s": "verge",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "a733323c217d5fdd": {
+   "s": "ars",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "4b7249f615fefcf8": {
+   "s": "nyt",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "1c761df2af9880b6": {
+   "s": "nyt",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "379749731e2b40f8": {
+   "s": "conversation",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "02df128aaf1b01db": {
+   "s": "zeit",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "0ac2896ca360bdf4": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "ffc6a5ca33ada787": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "b48ea1b0c474e464": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "2744667da490b998": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "52c27e00d477029c": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "9bcd483ca5d80f7e": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "05eafd1e3fb09bcb": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "3a2b75959238f125": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "b28a21384a32ac89": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "ca393520571556f4": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "562acabd17de010f": {
+   "s": "faz",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "eb6f6dd28603e758": {
+   "s": "sz",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "c8803220b54c445c": {
+   "s": "netzpolitik",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "ae88f585443168ca": {
+   "s": "netzpolitik",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "9c0ce9be114dbd14": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "14b418fdc003d0dd": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "aeb3cfbb3a291e7c": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "6aab24490e4e8f8d": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "9a9fe28c0fbacbea": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "e527da9e022ce501": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "2caa14c849389d85": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "959b69e9c84aefcd": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "938c127bdaf4e280": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "87082a5991e1c67d": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "30fdc1df92b5e737": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "a70cbd8a65132a87": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "ee0e9fcc29307037": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "5cd482678d108d41": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "e34ca2603ac2dc4c": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "f475dcf564438f38": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "4cf4453f6583b5b0": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "b58d22b760dc312f": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "3e0ba23becc04507": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "0fe1835f232f457c": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "08580d3746fdc624": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "564bf1c0c887c63e": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "d0147ecd6509036b": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "d307f92f3adf3e92": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "3d82060131bae16f": {
+   "s": "heise",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "2ef51e2665270373": {
+   "s": "t3n",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "5534cda40d304c23": {
+   "s": "t3n",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "a7cd9709679eeb10": {
+   "s": "t3n",
+   "d": "2026-12-18",
+   "ai": true
+  },
+  "e48160c86ea1f269": {
+   "s": "t3n",
+   "d": "2026-12-18",
+   "ai": false
+  },
+  "3085f9112a2a60ae": {
+   "s": "t3n",
+   "d": "2026-12-18",
+   "ai": true
   }
  },
  "hits": {
@@ -3345,6 +3620,26 @@
     "coherence": {
      "v": "uses",
      "w": "The teaser names 'KI-Halluzination' only as a news item about an AI screening tool that flags suspicious figures in papers, without asking whether fluent output counts as knowledge."
+    }
+   }
+  },
+  "f1023e593836bfb3": {
+   "s": "wired",
+   "d": "2026-12-18",
+   "t": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "u": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Kill Switch"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The kill switch is a policy and security measure for chip export control, not a question about whether a made servant can be stopped once set going."
     }
    }
   }
