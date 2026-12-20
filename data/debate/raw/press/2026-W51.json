@@ -4135,6 +4135,56 @@
    "s": "t3n",
    "d": "2026-12-20",
    "ai": true
+  },
+  "b84751871b58538e": {
+   "s": "conversation",
+   "d": "2026-12-20",
+   "ai": true
+  },
+  "39cecc568cbfb3b5": {
+   "s": "zeit",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "8478b03a1340b810": {
+   "s": "faz",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "283716d4c7be6eda": {
+   "s": "faz",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "1f9e131f9ce16ce7": {
+   "s": "spiegel",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "7d5b211ea9286d4f": {
+   "s": "netzpolitik",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "bfb726d22c5e7a40": {
+   "s": "heise",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "1b4f11bfeccb0f82": {
+   "s": "heise",
+   "d": "2026-12-20",
+   "ai": false
+  },
+  "c9cfb1d6754fb568": {
+   "s": "heise",
+   "d": "2026-12-20",
+   "ai": true
+  },
+  "f78bc6a58711098e": {
+   "s": "t3n",
+   "d": "2026-12-20",
+   "ai": true
   }
  },
  "hits": {
