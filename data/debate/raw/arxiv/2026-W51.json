@@ -1,0 +1,520 @@
+{
+ "week": "2026-W51",
+ "from": "2026-12-14",
+ "to": "2026-12-20",
+ "fetched": "2026-12-21T13:08:39+00:00",
+ "final": false,
+ "total": 1514,
+ "api_total": 1514,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2612.21640",
+   "t": "VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers",
+   "d": "2026-12-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…urn natural-language requests into real-world actions, where a single hallucinated field can cause irreversible loss. We study this problem in decentral…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated fields are treated as an engineering risk handled by a deterministic compiler, with no question about fluency versus knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.21914",
+   "t": "When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs",
+   "d": "2026-12-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs. Audio-Visual Large Language Models (AV-LLMs) ha…",
+      "…rse audio-visual understanding tasks, yet remain prone to cross-modal hallucinations, where one modality improperly influences predictions about another a…",
+      "…t outputs. Recent methods based on contrastive decoding mitigate such hallucinations by comparing predictions from multiple modality-specific branches. Ho…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Cross-modal hallucination is a decoding problem mitigated by attention balancing and measured on benchmarks."
+    }
+   }
+  },
+  {
+   "id": "2612.22157",
+   "t": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+   "d": "2026-12-14",
+   "m": {
+    "coherence": {
+     "theme": [
+      "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Mult…",
+      "…idence for subsequent reasoning. We introduce Counterfactual-Oriented Hallucination Propagation Blocking (COHPB), a decoding framework that targets objec…",
+      "…tion Blocking (COHPB), a decoding framework that targets object-level hallucination before a false premise seeds a longer chain. COHPB has three componen…",
+      "…g layers for the current token rather than rewriting emitted text. No hallucination label, policy update, post-hoc rewrite, or rollout search is availabl…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination propagation is reduced by a decoding intervention and reported as benchmark scores."
+    }
+   }
+  },
+  {
+   "id": "2612.23265",
+   "t": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+   "d": "2026-12-14",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…her they still help when the attacker is the agent's own model, as in AI control. We port all four defenses to two ControlArena settings, have a weake…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Control of an untrusted model is tested as a security benchmark of defenses, without asking what it shows about made servants."
+    }
+   }
+  },
+  {
+   "id": "2612.23642",
+   "t": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…y supported. We define such an unsupported connection as a relational hallucination. We introduce RelGraph-Judge, a factuality evaluator that represents…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The gap between fluent answers and factual errors is addressed only as an evaluation-tool problem."
+    }
+   }
+  },
+  {
+   "id": "2612.23923",
+   "t": "Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study",
+   "d": "2026-12-15",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study. Live presentations often pose accessibility challenges for bli…",
+      "…ing gaps. To explore the effectiveness of this method, we conducted a Wizard-of-Oz-inspired study using pre-recorded videos that simulate real-time edit…"
+     ]
+    }
+   },
+   "k": {
+    "hiddenhuman": {
+     "v": "uses",
+     "w": "Wizard-of-Oz names a study method for simulating an accessibility system, not a question about concealed human labour in machines."
+    }
+   }
+  },
+  {
+   "id": "2612.26688",
+   "t": "Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…o-Compass across BRACE, RELATE, PAM, and our newly introduced Compass-Hallucination benchmark for component-wise error detection. Audio-Compass achieves…",
+      "…al relations (79.93%), and macro-average accuracy (87.27%) on Compass-Hallucination among the reference-free evaluation methods. Experiments with continu…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination appears as a benchmark name and error category for an audio-text evaluator."
+    }
+   }
+  },
+  {
+   "id": "2612.24442",
+   "t": "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation. Direct Preference Optimization (DPO) is widely used to re…",
+      "…gation. Direct Preference Optimization (DPO) is widely used to reduce hallucination in Multimodal Large Language Models (MLLMs). Prior studies and our ob…",
+      "…than visual evidence, weakening the role of the image and amplifying hallucination. Existing squeezing-aware methods constrain rejected updates with V-u…",
+      "…his risk by combining token-level visual dependency with phrase-level hallucination localization, defining a hallucination ratio for each rejected respon…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is treated as a training-dynamics problem fixed by a modified DPO objective."
+    }
+   }
+  },
+  {
+   "id": "2612.24445",
+   "t": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
+   "d": "2026-12-15",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ide security, including the ability to terminate uncontrolled agents (kill switch), centralized inference infrastructure, powerful computing resources,…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The paper builds a self-improving worm with no off switch to show that autonomous agents can escape the control of those who set them going."
+    }
+   }
+  },
+  {
+   "id": "2612.25026",
+   "t": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+   "d": "2026-12-15",
+   "m": {
+    "manmachine": {
+     "theme": [
+      "Sentience Engineering: How to Stop Worrying About AI Consciousness. Recent advances in AI have fueled growing speculation that AI system…",
+      "…se concerns: sentience engineering, a research avenue for controlling AI consciousness and feelings. Proponents of AI consciousness point to specific functi…",
+      "…h avenue for controlling AI consciousness and feelings. Proponents of AI consciousness point to specific functional properties of an AI's computation as the…"
+     ]
+    }
+   },
+   "k": {
+    "manmachine": {
+     "v": "argues",
+     "w": "It takes up whether functional properties of computation ground consciousness in machines and what reasons would remain to believe an AI conscious."
+    }
+   }
+  },
+  {
+   "id": "2612.25099",
+   "t": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is named as a drafting risk that an auditable workflow is designed to contain."
+    }
+   }
+  },
+  {
+   "id": "2612.25357",
+   "t": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+   "d": "2026-12-15",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneou…"
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "uses",
+     "w": "Automated reasoning by SMT solving is applied as an engineering verification tool, without discussing machine inference as thought."
+    }
+   }
+  },
+  {
+   "id": "2612.25428",
+   "t": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…pen language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turki…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Fluent but incorrect cultural answers motivate a dataset and fine-tuning, not a question about knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.25480",
+   "t": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…OoO cores using LLMs. Two challenges arise: soundness, since LLMs can hallucinate false lemmas and produce unsound reasoning; and the efficiency of pro…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "LLM hallucinated lemmas are a soundness problem handled by mechanical proof checking."
+    }
+   }
+  },
+  {
+   "id": "2612.27703",
+   "t": "Harness engineering as a capacity substitute for small language models on commodity hardware",
+   "d": "2026-12-15",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…s relative-date questions to 100%, richer context by itself increases hallucination, and once computation is deterministic the residual errors concentrat…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is mentioned as a measured effect of context in a harness-engineering ablation."
+    }
+   }
+  },
+  {
+   "id": "2612.25989",
+   "t": "Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence",
+   "d": "2026-12-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…icated vulnerability identifiers, incorrect threat actor attribution, hallucinated indicators of compromise, and erroneous mapping of adversary techniqu…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Fabricated threat-intelligence content is handled by a verification framework and benchmark."
+    }
+   }
+  },
+  {
+   "id": "2612.26678",
+   "t": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+   "d": "2026-12-16",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ftware this is not enough, because a program can run and still return plausible but wrong scientific values. We introduce SciProgramBench, in which an agent re…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Plausible but wrong scientific values are the target of a benchmark, without reflection on what this shows about machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.27881",
+   "t": "AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding",
+   "d": "2026-12-17",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…automatically generating guidance graphs and ask three questions. (1) Can LLMs understand GGO and discover novel GGO methods that outperform the state of the a…"
+     ]
+    }
+   },
+   "k": {
+    "languagetest": {
+     "v": "uses",
+     "w": "Asking whether LLMs can 'understand' a path-planning method is a capability question about algorithm discovery, not about language replying to sense."
+    }
+   }
+  },
+  {
+   "id": "2612.28946",
+   "t": "Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness",
+   "d": "2026-12-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Hallucination Detection in Diffusion Language Models via Sparse Token Informativene…",
+      "…cently emerged as a promising alternative to autoregressive LLMs, yet hallucination in DLMs remains underexplored, with limited understanding of how fact…",
+      "…ual responses tend to reveal answer-defining information earlier than hallucinated responses. This suggests that factuality-related evidence is concentr…",
+      "…ks, and multiple decoding settings, our approach provides competitive hallucination detection using a single generation, without training an auxiliary de…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination detection is framed as an uncertainty-based technical method for diffusion models."
+    }
+   }
+  },
+  {
+   "id": "2612.29291",
+   "t": "Coordinating AI Agent Emergency Shutdowns",
+   "d": "2026-12-17",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…To enable such intervention, some lawmakers have proposed requiring \"kill switches\" that allow deployers to rapidly stop AI systems they control. Howe…",
+      "…allow deployers to rapidly stop AI systems they control. However, the kill switch depends on a reliable process for rapidly identifying harmful behavio…",
+      "…. Meanwhile, existing governance proposals require the existence of a kill switch without requiring the communication and coordination infrastructure n…",
+      "…unication and coordination infrastructure necessary to flip the right kill switch at the right time. We propose two complementary mechanisms for coordi…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Kill switches are treated as a governance coordination problem rather than a question of whether made agents can be controlled."
+    }
+   }
+  },
+  {
+   "id": "2612.29391",
+   "t": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+   "d": "2026-12-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…elihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "It notes that token likelihood cannot separate correct programs from fluent hallucinations, but treats this only as an engineering problem to be solved with a trained head."
+    }
+   }
+  },
+  {
+   "id": "2612.29676",
+   "t": "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases",
+   "d": "2026-12-17",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Newer Models, Same Mistakes: Measuring Package Hallucination Across Successive Language Model Releases. Developers are increasingl…",
+      "…to generate code. Existing research indicates that LLMs are prone to hallucinating nonexistent package names. This creates a potential supply chain atta…",
+      "…it remains unclear whether newer releases produce fewer such package hallucinations than older ones. In this paper, we investigate package hallucination…",
+      "…hallucinations than older ones. In this paper, we investigate package hallucination across different model releases through a two-part analysis. First, w…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Package hallucination is measured across model releases as a supply-chain security risk, without asking what fluent falsehood shows about machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.29823",
+   "t": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+   "d": "2026-12-18",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…lity with provable guarantees offered by symbolic formal methods like automated reasoning. I illustrate the argument by a staged software engineering-grounded…"
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "uses",
+     "w": "Automated reasoning and formal verification appear as components of a deployment methodology, not as a question about whether inference can be mechanized."
+    }
+   }
+  },
+  {
+   "id": "2612.30538",
+   "t": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+   "d": "2026-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nging, as a) the design and search of prompts are non-trivial; and b) hallucination problems may occur because of the strong inductive bias of these mode…",
+      "…input data. Experiments show that our method generates texts with few hallucinations and achieves state-of-the-art performance on a dataset for drone hand…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is named as a problem in data-to-text generation that the prompt tuning method reduces, treated purely technically."
+    }
+   }
+  },
+  {
+   "id": "2612.30548",
+   "t": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+   "d": "2026-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hnology compatibility before finalization. This approach helps reduce hallucinations and enables the generation of synthesis-ready secure hardware."
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Reducing hallucinations is mentioned as a benefit of a chip-design pipeline, a technical feature only."
+    }
+   }
+  },
+  {
+   "id": "2612.30741",
+   "t": "A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs",
+   "d": "2026-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ally outperforming the model's own softmax probability. It also flags hallucinations in translations better than both the supervised CometKiwi and XCOMET-…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Flagging hallucinations in translations is reported as a benchmark result of a quality-estimation head, without taking up the question of fluency versus knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.30787",
+   "t": "A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification",
+   "d": "2026-12-18",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…or the development of GTFS knowledge graphs and further research into automated reasoning over public transport data."
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "uses",
+     "w": "Automated reasoning over transit data is a technical application of OWL ontologies and Datalog rules, with no question about machines drawing conclusions."
+    }
+   }
+  }
+ ]
+}
