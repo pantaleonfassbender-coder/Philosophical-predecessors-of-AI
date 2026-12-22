@@ -1240,6 +1240,81 @@
    "s": "t3n",
    "d": "2026-12-22",
    "ai": true
+  },
+  "c8e6d13d924c44aa": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "b805ed85c5d92aca": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "17308d4c212a4b00": {
+   "s": "verge",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "689c517df4e500ee": {
+   "s": "nyt",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "faf07277d534c18d": {
+   "s": "nyt",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "4a9e247bdcbb988b": {
+   "s": "nyt",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "fd10a90f63464f92": {
+   "s": "conversation",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "357894a3fe769196": {
+   "s": "conversation",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "99e631f3f52b39ef": {
+   "s": "zeit",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "8cd304ad71249cd9": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "b7ead5fe47307e8c": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "510b8693296fa159": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "c2c6ffaff2f4ca37": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "dc322547c41c7c84": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "9930129811a54056": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
   }
  },
  "hits": {
@@ -1280,6 +1355,26 @@
     "apprentice": {
      "v": "argues",
      "w": "The text asks whether a self-improving AI is about to get out of control and how this could still be prevented, which is the question of controlling the made servant."
+    }
+   }
+  },
+  "c8e6d13d924c44aa": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "t": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "paperclip maximizer"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The column asks whether machines told to do a task can be stopped before it is too late, invoking the paperclip maximizer doing what it was told in an unintended way."
     }
    }
   }
