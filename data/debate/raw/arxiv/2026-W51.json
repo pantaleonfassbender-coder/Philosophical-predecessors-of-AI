@@ -2,10 +2,10 @@
  "week": "2026-W51",
  "from": "2026-12-14",
  "to": "2026-12-20",
- "fetched": "2026-12-21T13:08:39+00:00",
+ "fetched": "2026-12-22T12:46:44+00:00",
  "final": false,
- "total": 1514,
- "api_total": 1514,
+ "total": 1911,
+ "api_total": 1911,
  "codebook": "1.2",
  "hits": [
   {
@@ -513,6 +513,270 @@
     "logicmachine": {
      "v": "uses",
      "w": "Automated reasoning over transit data is a technical application of OWL ontologies and Datalog rules, with no question about machines drawing conclusions."
+    }
+   }
+  },
+  {
+   "id": "2612.31653",
+   "t": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+   "d": "2026-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…6,000 human evaluation ratings spanning figurative adequacy, fluency, hallucination and omission. Our results reveal that even with explicit idiomatic kn…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination and fluency appear only as human evaluation criteria in a translation benchmark, with no question about whether fluent output is knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.31735",
+   "t": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+   "d": "2026-12-18",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and Nus…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Domain hallucination is listed as one deployment failure that an engineering suite addresses."
+    }
+   }
+  },
+  {
+   "id": "2612.31936",
+   "t": "Skill2Env: Reinforcing Agents with Collective Skills",
+   "d": "2026-12-19",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…gned and scalable data recipe for modern agentic RL. The path to safe superintelligence requires behavioral alignment with collective human values and expert…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "'Safe superintelligence' appears only as a motivating phrase for an RL data pipeline, without asking whether machines will succeed humans."
+    }
+   }
+  },
+  {
+   "id": "2612.31995",
+   "t": "AI Alignment: Incomplete Communication and Guardrail Design",
+   "d": "2026-12-19",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfec…",
+      "AI Alignment: Incomplete Communication and Guardrail Design. We model AI as an age…",
+      "…be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preference…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Alignment and guardrails are treated as a formal principal-agent optimization problem, not as the question of whether a made servant can be controlled."
+    }
+   }
+  },
+  {
+   "id": "2612.32055",
+   "t": "FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs",
+   "d": "2026-12-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nd-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs. Video Large Language Models (Video-LLMs) reliably reco…",
+      "…bly recognize objects and scenes. Yet they often suffer from temporal hallucinations: they assert temporal information, such as the order or direction of…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Temporal hallucination is handled as a decoding defect to be fixed by a training-free method, with benchmark gains."
+    }
+   }
+  },
+  {
+   "id": "2612.32342",
+   "t": "COMPASS: A Human-in-the-Loop Framework for Academic Advising in Computing",
+   "d": "2026-12-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…fair share of challenges such as privacy risks, weak generalization, hallucinations, and responses that are not grounded in source material or factual ev…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Ungrounded responses and hallucinations are named as practical risks in an advising framework."
+    }
+   }
+  },
+  {
+   "id": "2612.32432",
+   "t": "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse",
+   "d": "2026-12-19",
+   "m": {
+    "coherence": {
+     "theme": [
+      "$π_0$ Does Not Lie: Caustic and Kernel-Checked Hallucination Certificates from the Topology of Answer Collapse. When a language mo…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The paper certifies lower bounds on wrong answers as a formal technical result and does not ask what this shows about machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.32829",
+   "t": "ModelRx: A Structured and Auditable Weight-Space Programming Framework for LLM Repair",
+   "d": "2026-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…airs recurring LLM failure modes, such as overthinking loops, factual hallucination, and language/formatting errors, via localized weight edits. Yet earl…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Factual hallucination is one failure mode repaired by weight edits in an engineering framework."
+    }
+   }
+  },
+  {
+   "id": "2612.32842",
+   "t": "Stale Cache Weakens Live Safety Interventions",
+   "d": "2026-12-20",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…e effect. For the latter, we consider four safety interventions and a kill switch (an update that must stop the agent's output immediately, even mid-an…",
+      "…stale cache compared with 3% after a full recomputation. Under RL, a kill switch that arrives mid-answer is ignored in 94--100% of cases on 11 of the…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "An ignored kill switch is measured as a cache-staleness engineering issue, without taking up whether the made agent can be controlled."
+    }
+   }
+  },
+  {
+   "id": "2612.32971",
+   "t": "ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval",
+   "d": "2026-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…nt as rigid classifiers or judges frequently induces \"over-reasoning\" hallucinations and catastrophic recall degradation in multi-label scenarios. This pa…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "'Over-reasoning' hallucinations are a technical failure that a retrieval pipeline is designed to avoid."
+    }
+   }
+  },
+  {
+   "id": "2612.33093",
+   "t": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
+   "d": "2026-12-20",
+   "m": {
+    "hiddenhuman": {
+     "theme": [
+      "…ChatGPT from pandemic overhiring and rate hikes, before shifting to \"AI-washing\" and 14%-20% U.S. entry-level contraction. Sri Lanka combines South A…"
+     ]
+    }
+   },
+   "k": {
+    "hiddenhuman": {
+     "v": "uses",
+     "w": "The review reports labour-market and productivity statistics, including 'AI-washing' of layoffs, as news-like data, without arguing that hidden humans do the machine's work."
+    }
+   }
+  },
+  {
+   "id": "2612.33133",
+   "t": "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
+   "d": "2026-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models. Hallucination in large language models pose…",
+      "…-Agent Debate for Mitigating Hallucinations in Large Language Models. Hallucination in large language models poses a substantial barrier to their reliabl…",
+      "…k offers a lightweight, model-agnostic, and interpretable solution to hallucination mitigation, with potential applications in knowledge-intensive artifi…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is treated as an accuracy problem to be reduced by a debate framework, with no question about form versus truth."
+    }
+   }
+  },
+  {
+   "id": "2612.33263",
+   "t": "CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals",
+   "d": "2026-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals. Large vision-…",
+      "…s information sources and training data, but still suffer from object hallucination, where captions mention absent objects. Most existing mitigation meth…",
+      "…objects. Most existing mitigation methods intervene whether or not a hallucination occurs, rather than fixing only errors while preserving correct conte…",
+      "…odels: internal generation states, which are highly discriminative of hallucination as objects are written, and internal visual evidence, which distingui…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Object hallucination is corrected by a decoding method and evaluated on benchmarks."
+    }
+   }
+  },
+  {
+   "id": "2612.33513",
+   "t": "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
+   "d": "2026-12-20",
+   "m": {
+    "coherence": {
+     "theme": [
+      "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination. The emergence of large language models (LLMs) has reshaped the lands…",
+      "…Arabic. Despite the breakthroughs of LLMs, they remain susceptible to hallucination, which is the generation of fabricated, distorted, or unsupported inf…",
+      "…the reliability and trustworthiness of AI-generated content. Although hallucination has become an active area of research, existing efforts have predomin…",
+      "…mparatively underexplored. This survey consolidates the literature on hallucination in LLM-generated Arabic content, providing a comprehensive perspectiv…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The survey covers Arabic hallucination benchmarks and mitigation as a reliability problem, without asking whether fluent output is knowledge."
     }
    }
   }

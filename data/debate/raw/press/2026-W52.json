@@ -680,7 +680,363 @@
    "s": "verge",
    "d": "2026-12-21",
    "ai": true
+  },
+  "040fc71a77668ef8": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "e61c792cf336df17": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "be82086b4ee9cb9d": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "30bba5a56bc35d51": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "7634c330980f1f9f": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "7db900b8f71406bd": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "454545459dcac2b5": {
+   "s": "techreview",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "1276c88183ba4c27": {
+   "s": "wired",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "ea13722bb6763dac": {
+   "s": "verge",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "615301fa9f49cf57": {
+   "s": "conversation",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "7082c2c237f04c0c": {
+   "s": "zeit",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "522102f9a5e17765": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "504a0e554926d74c": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "1e4f186b78ba9d40": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "95a29548de93c101": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "0d5efabe7bfcab13": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "59da2d97373177ab": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "45d87ed0aea1ae05": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "b95cd4c0d686d434": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "0069f1acd9f0b9c7": {
+   "s": "faz",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "36b28a04e27ec515": {
+   "s": "spiegel",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "b1ae678e377caac5": {
+   "s": "sz",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "b82ae561453d7d17": {
+   "s": "sz",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "9b3653656eed5a4a": {
+   "s": "netzpolitik",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "2b5b1bcaad358809": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "099a7da7af25505a": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "9e9429a832ee7dcb": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "cbd48df68c58b9e0": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "1969540489fca90f": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "8408cd71fa4d6e2e": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "b351fc205dececa2": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "0d9f5eb8b4ceafe5": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "6d0b94a7a7fb4a09": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "9a0615a5f3bd968e": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "62557bc7dda96a20": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "7829d34b5b23f7ac": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "10bf0a5e97833bee": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "e35761e92a5d0da5": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "dccba01bd9d4ee50": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "59c944e1ca085945": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "6548013f6e4d2017": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "e7b7396b2765993b": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "d731160ebf67b0f4": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "2c386420a34b4b85": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "c9851963b6de5c4a": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "978944f03e96e839": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "7da22ac44af843be": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "046328aa740883e1": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "f10eae367394cbc8": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "e48197ad8fc938f0": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "8d1313514654615e": {
+   "s": "heise",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "8e41ebeb56228916": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "eefa3507be473de8": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "41e93a615197d113": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "75b164ad46a38250": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "eb377834a9a1fd75": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "a4c9d1732752b254": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "209b8f569af56900": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "3f66e3ebb49d060b": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "cac438ab99359aea": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
+  },
+  "881032cdc00227e0": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "85cf300418355542": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": true
+  },
+  "6f547dd6e8a39d48": {
+   "s": "t3n",
+   "d": "2026-12-22",
+   "ai": false
   }
  },
- "hits": {}
+ "hits": {
+  "7db900b8f71406bd": {
+   "s": "guardian",
+   "d": "2026-12-22",
+   "t": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+   "u": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "super-intelligence"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "argues",
+     "w": "The text treats Herbert's Butlerian Jihad, named after Butler's line of thought, as a warning that machines in the likeness of mind may overtake and destroy humanity and that we are now fighting to keep thinking for ourselves."
+    }
+   }
+  },
+  "b82ae561453d7d17": {
+   "s": "sz",
+   "d": "2026-12-22",
+   "t": "Maschinen: Steht die KI kurz davor, außer Kontrolle zu geraten?",
+   "u": "https://www.sueddeutsche.de/wissen/kuenstliche-intelligenz-rekursive-selbstverbesserung-anthropic-openai-li.3597914",
+   "l": "de",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "außer Kontrolle"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The text asks whether a self-improving AI is about to get out of control and how this could still be prevented, which is the question of controlling the made servant."
+    }
+   }
+  }
+ }
 }
