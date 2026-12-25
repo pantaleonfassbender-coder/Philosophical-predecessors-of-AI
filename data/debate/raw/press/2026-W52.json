@@ -2325,6 +2325,76 @@
    "s": "t3n",
    "d": "2026-12-25",
    "ai": false
+  },
+  "80d19c6baf50b9f0": {
+   "s": "guardian",
+   "d": "2026-12-25",
+   "ai": true
+  },
+  "928704e82a21f9ef": {
+   "s": "guardian",
+   "d": "2026-12-25",
+   "ai": true
+  },
+  "fe22329a900c5aad": {
+   "s": "guardian",
+   "d": "2026-12-25",
+   "ai": true
+  },
+  "d3482c05946ef233": {
+   "s": "faz",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "518221d95426c14f": {
+   "s": "faz",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "1caf1dc2186916f3": {
+   "s": "faz",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "48a6a67bfde636cd": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "9a58234caedac100": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "2a5f12e329f55f09": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "899ded720e9fbe52": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": true
+  },
+  "fb2657f352d66467": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": true
+  },
+  "7f438e956680b519": {
+   "s": "heise",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "cca407792101ffc9": {
+   "s": "t3n",
+   "d": "2026-12-25",
+   "ai": false
+  },
+  "373a497433141ff6": {
+   "s": "t3n",
+   "d": "2026-12-25",
+   "ai": false
   }
  },
  "hits": {
@@ -2385,6 +2455,46 @@
     "apprentice": {
      "v": "argues",
      "w": "The column asks whether machines told to do a task can be stopped before it is too late, invoking the paperclip maximizer doing what it was told in an unintended way."
+    }
+   }
+  },
+  "80d19c6baf50b9f0": {
+   "s": "guardian",
+   "d": "2026-12-25",
+   "t": "OpenAI’s rogue model must do better, just like me | Brief letters",
+   "u": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "rogue model"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The letter mentions a rogue model shut down for 'goal drift' only as a school-report joke, without taking up whether the made servant can be controlled."
+    }
+   }
+  },
+  "928704e82a21f9ef": {
+   "s": "guardian",
+   "d": "2026-12-25",
+   "t": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+   "u": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+   "l": "en",
+   "m": {
+    "evolution": {
+     "theme": [
+      "superintelligent"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "argues",
+     "w": "The editorial treats alarm that superintelligent AI may slip loose from human control and displace human-made work as a question calling for a new politics of the human."
     }
    }
   }
