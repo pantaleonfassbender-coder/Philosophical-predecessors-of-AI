@@ -1,0 +1,543 @@
+{
+ "week": "2026-W52",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "fetched": "2026-12-28T14:29:16+00:00",
+ "final": false,
+ "total": 1255,
+ "api_total": 1255,
+ "codebook": "1.2",
+ "hits": [
+  {
+   "id": "2612.33857",
+   "t": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+   "d": "2026-12-21",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps…",
+      "…Competitive Incentives. Would AI agents trade off economic growth and existential risk like their human principals? We extend the growth vs existential risk…",
+      "…existential risk like their human principals? We extend the growth vs existential risk framework from Jones (2024) to AI delegation, and examine 1.3+ millio…",
+      "…gress in capabilities will improve some inference-related channels of existential risk misalignment, but not necessarily others related to communication and…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "Existential risk appears as an economic tradeoff in simulated AI delegation, not as machines displacing or succeeding humans."
+    }
+   }
+  },
+  {
+   "id": "2612.33934",
+   "t": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+   "d": "2026-12-21",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…t thinking and from 55.2% to 73.4% with thinking, while also reducing loss of control and improving safe termination on Forge-Bench. Across five backbones,…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Loss of control is treated as a safety benchmark metric that an architecture improves."
+    }
+   }
+  },
+  {
+   "id": "2612.34306",
+   "t": "When More Advice Is Worse",
+   "d": "2026-12-21",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…ore Advice Is Worse. Can a user protect herself against a potentially misaligned AI by consulting a second one? We study the payoff a decision maker can…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Misaligned AI advisers are a game-theoretic setting for the value of advice, not a question about controlling a made servant."
+    }
+   }
+  },
+  {
+   "id": "2612.34434",
+   "t": "Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Detecting Contextual Hallucinations by Pooling and Probing Attention-Head Outputs. Retrieval-augmented la…",
+      "…y their supplied context, motivating methods for detecting contextual hallucinations. Prior work has shown that truthfulness and hallucination can be pred…",
+      "…contextual hallucinations. Prior work has shown that truthfulness and hallucination can be predicted from internal model representations, suggesting that…",
+      "…o a response-level representation and train a linear probe to learn a hallucination-discriminating axis. Across multiple RAG hallucination benchmarks and…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Contextual hallucination is a detection problem solved with linear probes, with no claim about fluency versus knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.34436",
+   "t": "Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…for LTCF; Cohen's d = 0.692 and 0.708; P < 0.0001) and reduced major hallucinations by 35-39%. RAG gave no consistent additional benefit, slightly reduci…",
+      "…%. RAG gave no consistent additional benefit, slightly reducing major hallucinations in HC but increasing them in LTCF. Care staff summaries scored higher…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinations are counted as an error rate in clinical summary evaluation."
+    }
+   }
+  },
+  {
+   "id": "2612.34542",
+   "t": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Detecting Hallucinations on the Fly with Ensembles of Linear Probes. Automatically detecting h…",
+      "…s on the Fly with Ensembles of Linear Probes. Automatically detecting hallucinations in large language models (LLMs) is essential for the reliability and…",
+      "…often require costly post-generation processing. We propose FLEET, a hallucination detection method that selectively ensembles linear probes trained on…",
+      "…linear detectors. FLEET also enables early prediction of answer-level hallucinations using only a small fraction of each generated answer. Across batch si…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination detection is presented as an efficiency engineering task."
+    }
+   }
+  },
+  {
+   "id": "2612.34578",
+   "t": "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Statistics",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…igners than for nationals. GPT-5 models eliminate refusals but return hallucinated values. These findings show that pluralistic evaluation must distingu…",
+      "Plausible but Wrong: A Statistical Evaluation of GPT Models on High-Stakes Migration Stat…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "argues",
+     "w": "The paper frames its results as a gap between structural plausibility and accuracy, an 'illusion of competence' in fluent output."
+    }
+   }
+  },
+  {
+   "id": "2612.34617",
+   "t": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…en3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Consonant hallucination is a benchmark failure mode that a symbolic guard fixes."
+    }
+   }
+  },
+  {
+   "id": "2612.35267",
+   "t": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity",
+   "d": "2026-12-21",
+   "m": {
+    "originate": {
+     "theme": [
+      "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity. One psychological account defines creativity as constrained problem…"
+     ]
+    }
+   },
+   "k": {
+    "originate": {
+     "v": "uses",
+     "w": "LLM creativity is measured as benchmark accuracy under constraints, without asking whether machines originate anything."
+    }
+   }
+  },
+  {
+   "id": "2612.35320",
+   "t": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…cost, or latency) Fusion Optimizer, the system mitigates LLM-induced hallucinations and achieves high accuracy even on large Bi-dimensional tables levera…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "LLM-induced hallucinations are mitigated as a data fusion accuracy problem."
+    }
+   }
+  },
+  {
+   "id": "2612.35735",
+   "t": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ly. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinatory behavior is cited as a motivation for supplying data context to agents."
+    }
+   }
+  },
+  {
+   "id": "2612.35870",
+   "t": "Formalizing the Babylonian Talmud: Two-Layer Kernel Verification and Multi-Pass Consensus Across an Entire Legal Corpus",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…zation from individual arguments to an entire canon while suppressing hallucinated mappings, we combine domain routing with three-pass provenance-checke…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated mappings are suppressed by consensus as an engineering step in legal formalization."
+    }
+   }
+  },
+  {
+   "id": "2612.35915",
+   "t": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…processing tasks on unstructured text. Since LLMs are susceptible to `hallucination', Retrieval Augmented Generation (RAG) guided by vector indexes has e…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is mentioned only as the motivation for RAG in a database evaluation."
+    }
+   }
+  },
+  {
+   "id": "2612.35984",
+   "t": "Jevons reconsidered: does the coal question apply to digital services in road transport?",
+   "d": "2026-12-21",
+   "m": {
+    "logicmachine": {
+     "named": [
+      "Jevons reconsidered: does the coal question apply to digital services in roa…",
+      "…e coal question apply to digital services in road transport?. In 1865 Jevons argued that a more economical use of coal would raise its consumption…",
+      "…keep apart three ideas that are often merged: rebound, backfire, and Jevons's claim about a whole economy. Jevons's own mechanism, growth across…",
+      "…merged: rebound, backfire, and Jevons's claim about a whole economy. Jevons's own mechanism, growth across an economy, does not carry over. Backf…"
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "unrelated",
+     "w": "Jevons appears for his coal-consumption paradox in economics, not his logic machine."
+    }
+   }
+  },
+  {
+   "id": "2612.36217",
+   "t": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+   "d": "2026-12-22",
+   "m": {
+    "servants": {
+     "theme": [
+      "…pendent Conflict Detection and Resolution for Long-Term Agent Memory. AI coworkers in a team's chat channels need one shared memory for many people over…"
+     ]
+    }
+   },
+   "k": {
+    "servants": {
+     "v": "uses",
+     "w": "'AI coworkers' names a product setting for a memory system, without raising the question of artificial workers."
+    }
+   }
+  },
+  {
+   "id": "2612.36607",
+   "t": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
+   "d": "2026-12-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ll until utterance completion while stripping paralinguistic cues and hallucinating on transcription errors, and dual-backbone speech models suffer audio…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinating on transcription errors is a technical drawback of ASR cascades."
+    }
+   }
+  },
+  {
+   "id": "2612.37771",
+   "t": "Decision Assistants",
+   "d": "2026-12-22",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vis…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "Superintelligence is invoked as a goal for decision assistance, not as machines superseding humans."
+    }
+   }
+  },
+  {
+   "id": "2612.37883",
+   "t": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
+   "d": "2026-12-22",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ausa text with open models (topic drift, truncation, language mixing, hallucination) and the controls we adopted."
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is listed among quality problems in generating Hausa text."
+    }
+   }
+  },
+  {
+   "id": "2612.38128",
+   "t": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+   "d": "2026-12-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…hat purpose. When an agent over-requests because of reasoning errors, hallucinated dependencies, or adversarial tool metadata, the user cannot verify th…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated dependencies are one cause of over-disclosure that zero-knowledge proofs guard against."
+    }
+   }
+  },
+  {
+   "id": "2612.39056",
+   "t": "Shutdownable Agents through Length-Neutral Policy Optimization",
+   "d": "2026-12-23",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…sts that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introduce Length-Neutral Policy Opt…",
+      "…ained with two variants of LNPO and observe that both variants reduce shutdown resistance by 42-76% without degrading performance in a control environment. In…",
+      "…orizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk. To address this problem, we introdu…",
+      "…e gridworld environments that stand in for scenarios where agents can resist shutdown by scheming, sandbagging, avoiding monitoring, or acting differently…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Shutdown resistance and loss of control are addressed as a training algorithm problem with benchmark results."
+    }
+   }
+  },
+  {
+   "id": "2612.39655",
+   "t": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+   "d": "2026-12-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…has hardened this into formal bounds: calibrated language models must hallucinate at rates bounded below by training-data singleton statistics; generat…",
+      "…er abstention; and under general computability-theoretic assumptions, hallucination is formally inevitable. Fabrication is therefore a structural propert…",
+      "…ata and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretical work has hardened this into formal bounds…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "argues",
+     "w": "It argues that fluent, plausible continuation is structurally bound to produce fabrication, so surface fit is not grounded knowledge, and it proposes a different kind of cognition."
+    }
+   }
+  },
+  {
+   "id": "2612.39815",
+   "t": "Safe Automated Research",
+   "d": "2026-12-23",
+   "m": {
+    "evolution": {
+     "theme": [
+      "…rch. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work th…",
+      "…By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transi…"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "It treats AI approaching human-level capability as an engineering problem of aligning automated research assistants, without asking whether machines become our successors."
+    }
+   }
+  },
+  {
+   "id": "2612.40200",
+   "t": "Enhancing LLM Factuality for Structured Data",
+   "d": "2026-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…these scenarios remains an open challenge, given their propensity to hallucinate or generate incorrect responses. In this work, we propose a methodolo…",
+      "…isticated adversarial paragraphs that improve the LLM's resilience to hallucination and help detect factual errors in current solutions."
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination is treated as a factuality defect to be reduced through data verbalization, with no claim about fluent output and knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.40355",
+   "t": "Design and Evaluation of an On-Premises Verifiable AI Feedback System for Handwritten College English Writing",
+   "d": "2026-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…naround to the same day at near-zero marginal cost while intercepting hallucinated quotes in 26.7% of graded records (216/808) and resolving 262 of 808…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinated quotes appear only as an error rate that a grading pipeline intercepts."
+    }
+   }
+  },
+  {
+   "id": "2612.40377",
+   "t": "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models",
+   "d": "2026-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Attending Yet Hallucinating: Inhibitory Evidence Deficits in Vision-language Models. Large Vision…",
+      "…ls (LVLMs) combine visual understanding with language generation, yet hallucinated responses continue to limit their reliability. Recent studies show th…",
+      "…ns, whose average count and regional proportion are markedly lower in hallucinated answers despite substantial remaining direct support. Motivated by th…",
+      "…der a bounded distributional change. Experiments show improved object hallucination mitigation, compositional discrimination, open-ended answer quality,…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "It analyses and mitigates hallucination mechanistically in vision-language models without saying what this shows about machines and knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.40621",
+   "t": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
+   "d": "2026-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization. Even thou…",
+      "…till pose daunting challenges. Generated SQLs may contain topological hallucinations, e.g. fabricated schema entities and attributes, and disconnected joi…",
+      "…ning question, and may even need to execute candidate SQL queries for hallucination detection. Unfortunately, in real applications, frequently executing…",
+      "…a preference fine-tuning method that can effectively tame topological hallucinations without the need for gold SQLs or SQL execution. Specifically, RM-DPO…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Topological hallucinations in SQL are a technical error class reduced by preference optimization."
+    }
+   }
+  },
+  {
+   "id": "2612.40834",
+   "t": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+   "d": "2026-12-24",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution bounda…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "The gap between perceptual realism and physical fidelity is handled as a world-model training problem, not as a question about knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.41391",
+   "t": "CoreCalc: A Core Sequent Calculus Tool",
+   "d": "2026-12-24",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students."
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "uses",
+     "w": "It presents a formalized sequent-calculus teaching tool without raising whether mechanized inference amounts to thought."
+    }
+   }
+  }
+ ]
+}
