@@ -695,6 +695,196 @@
    "s": "t3n",
    "d": "2026-12-29",
    "ai": true
+  },
+  "26b295a4abdcf81d": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "a7a72a43f57240a6": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "e4ee183736eb8acf": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "f81ceaf7f01b3fdb": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "e90b31c5e1504f62": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "c1a5ccc965f803c6": {
+   "s": "guardian",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "91e4d69ff76f2535": {
+   "s": "verge",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "6f68cda16aa0f41d": {
+   "s": "nyt",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "ffacee97abc4507e": {
+   "s": "nyt",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "db199ab633933991": {
+   "s": "nyt",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "421090effa66aabd": {
+   "s": "conversation",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "e01dfe5ece55c140": {
+   "s": "zeit",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "ae668a8294c62c22": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "3a5e9f117c1feb5f": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "ec711e4bcb368ae2": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "e933f199cdb93335": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "8f5ba519aebba239": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "bf3ea730517dbf23": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "95b9eb4f1f2ed5a6": {
+   "s": "faz",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "9f98e3d8faa8b7e9": {
+   "s": "spiegel",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "8e9917d527173a29": {
+   "s": "netzpolitik",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "ff5d11c98233cddf": {
+   "s": "netzpolitik",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "33e5e131e0df49f9": {
+   "s": "netzpolitik",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "f0b599df145e00bf": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "f6d107133a0db2ea": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "9182e2a0ed36925f": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "60a8ee145b417f68": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "5478436e7d7be791": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "cf3f2409ecce4773": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "9402d81b0431a32f": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "aee48d53f775456b": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "c7e37e7436e825ae": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "fb79a1f16d4507dd": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "dd0ed6b2da29b9dc": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "bb1effb39578e5ed": {
+   "s": "heise",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "b6013be8221426cf": {
+   "s": "t3n",
+   "d": "2026-12-29",
+   "ai": true
+  },
+  "e97d027c4c5a0339": {
+   "s": "t3n",
+   "d": "2026-12-29",
+   "ai": false
+  },
+  "9bd644ca88130e25": {
+   "s": "t3n",
+   "d": "2026-12-29",
+   "ai": true
   }
  },
  "hits": {}
