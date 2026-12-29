@@ -2,10 +2,10 @@
  "week": "2026-W52",
  "from": "2026-12-21",
  "to": "2026-12-27",
- "fetched": "2026-12-28T14:29:16+00:00",
+ "fetched": "2026-12-29T13:39:23+00:00",
  "final": false,
- "total": 1255,
- "api_total": 1255,
+ "total": 1638,
+ "api_total": 1638,
  "codebook": "1.2",
  "hits": [
   {
@@ -293,24 +293,6 @@
    }
   },
   {
-   "id": "2612.36607",
-   "t": "Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent",
-   "d": "2026-12-22",
-   "m": {
-    "coherence": {
-     "theme": [
-      "…ll until utterance completion while stripping paralinguistic cues and hallucinating on transcription errors, and dual-backbone speech models suffer audio…"
-     ]
-    }
-   },
-   "k": {
-    "coherence": {
-     "v": "uses",
-     "w": "Hallucinating on transcription errors is a technical drawback of ASR cascades."
-    }
-   }
-  },
-  {
    "id": "2612.37771",
    "t": "Decision Assistants",
    "d": "2026-12-22",
@@ -361,6 +343,25 @@
     "coherence": {
      "v": "uses",
      "w": "Hallucinated dependencies are one cause of over-disclosure that zero-knowledge proofs guard against."
+    }
+   }
+  },
+  {
+   "id": "2612.43164",
+   "t": "An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space",
+   "d": "2026-12-23",
+   "m": {
+    "coherence": {
+     "theme": [
+      "An Autonomous Discovery Agent for Detecting Text-to-Image Entity Hallucination in Weight Space. Prompted to depict a maraca, FLUX.1-dev can render a…",
+      "…ev can render a realistic-looking pear. Can we anticipate such entity hallucinations before generating an image? We introduce a weight-space agent that au…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Entity hallucination in image generators is treated as a detection problem, with benchmark AUROC scores, not as a question about knowledge."
     }
    }
   },
@@ -536,6 +537,210 @@
     "logicmachine": {
      "v": "uses",
      "w": "It presents a formalized sequent-calculus teaching tool without raising whether mechanized inference amounts to thought."
+    }
+   }
+  },
+  {
+   "id": "2612.41599",
+   "t": "A Tractable Circuit Zoo",
+   "d": "2026-12-24",
+   "m": {
+    "logicmachine": {
+     "theme": [
+      "…complete with thorough references to the literature, performs simple automated reasoning (e.g., using the transitivity of succinctness), and has an interface…"
+     ]
+    }
+   },
+   "k": {
+    "logicmachine": {
+     "v": "uses",
+     "w": "It catalogues Boolean circuit representations with simple automated reasoning as a technical resource, without asking whether mechanised inference is thought."
+    }
+   }
+  },
+  {
+   "id": "2612.42120",
+   "t": "The Impact of Input Quality and Structure on Factual Accuracy in Neural Data-to-Text Generation from Complex Data",
+   "d": "2026-12-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…al language models generate fluent text, but their output can contain hallucinations (factual errors): statements that the data does not support. The effe…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Fluent but unsupported output is measured and reduced through input structure as an engineering issue, without asking what it shows about machine knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.42315",
+   "t": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
+   "d": "2026-12-25",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…n a near-daily basis, mainly for writing, learning, and coding, while hallucinations and the erosion of research skills are their main concerns. However,…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinations appear only as a concern in a survey of AI use in wireless research."
+    }
+   }
+  },
+  {
+   "id": "2612.42512",
+   "t": "LLMs and Formal Grammar",
+   "d": "2026-12-26",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…guage models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that this is a false dichotomy. Externally, the…",
+      "LLMs and Formal Grammar. Do large language models (LLMs) genuinely understand language, or are they merely stochastic parrots? We take the position that thi…"
+     ]
+    }
+   },
+   "k": {
+    "languagetest": {
+     "v": "argues",
+     "w": "It explicitly asks whether LLMs genuinely understand language or are stochastic parrots and argues a position on that question."
+    }
+   }
+  },
+  {
+   "id": "2612.42876",
+   "t": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
+   "d": "2026-12-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG…",
+      "…the use of small local models. We ask whether an agentic RAG pipeline hallucinates less than a vanilla single-pass baseline while still answering answer…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Fabricated answers are reduced through a RAG pipeline design and judged by metrics, as a technical problem."
+    }
+   }
+  },
+  {
+   "id": "2612.42958",
+   "t": "Beyond Deepfakes: Mechanisms, Harms and Controls in Documented Generative-AI Misinformation",
+   "d": "2026-12-26",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…ncidents), the speaker (impersonation, 42), a system's own statement (confabulation, 25) or the claim that authentic content is synthetic (denial, 12). A…",
+      "…ds frozen by banks or police. Professional sanctions occurred only in confabulation and fell on lawyers who had filed invented content. Detection tools,…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Confabulation is one coded category of misinformation incidents, analysed for harms and controls rather than as a question about knowledge."
+    }
+   }
+  },
+  {
+   "id": "2612.43320",
+   "t": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance",
+   "d": "2026-12-27",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…e), approval (human gate above impact thresholds), and an out-of-band kill switch. In a labelled simulation of 40,000 proposed actions across 2,000 ses…",
+      "…to 91.1% at 91.8% legitimate completion, routing 22.6% to a human. A kill switch at three violations blocked 93.2% but cut legitimate completion to 81…",
+      "…nt. Each control buys safety at a measurable price; an over-sensitive kill switch becomes a denial-of-service mechanism against legitimate work."
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Stopping autonomous agents is handled as a kill-switch and approval architecture evaluated in simulation, not as a question of whether made servants can be controlled."
+    }
+   }
+  },
+  {
+   "id": "2612.43363",
+   "t": "Human-Centered Reinforcement Learning",
+   "d": "2026-12-27",
+   "m": {
+    "languagetest": {
+     "theme": [
+      "…intuitive behavior, we design the first RL agent to pass a navigation Turing test and investigate why people perceive its behavior as human-like. Towar…"
+     ]
+    }
+   },
+   "k": {
+    "languagetest": {
+     "v": "uses",
+     "w": "A navigation Turing test serves as a benchmark for human-like RL behaviour, without taking up whether machines can reply to sense."
+    }
+   }
+  },
+  {
+   "id": "2612.43380",
+   "t": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+   "d": "2026-12-27",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "…mately, PhysAdapt offers a path toward a more situated form of human--AI alignment, in which language models learn to adapt not only to what users commu…"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "Alignment is framed as a reward-modelling framework for adaptive responses, not as a question of an uncontrollable servant."
+    }
+   }
+  },
+  {
+   "id": "2612.43753",
+   "t": "Theory-Guided Encoding with Large Language Models for Fake Review Detection",
+   "d": "2026-12-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…icit. Large language models (LLMs) can make these links explicit, yet hallucinations and stochastic generation may introduce unsupported information and i…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "LLM hallucinations are a reliability issue to be mitigated in a fake-review detection pipeline."
+    }
+   }
+  },
+  {
+   "id": "2612.43800",
+   "t": "Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA",
+   "d": "2026-12-27",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA. Do more complex agentic workflows reduce hallucinations in…",
+      "…for Hallucination-Aware VQA. Do more complex agentic workflows reduce hallucinations in visual question answering? This paper examines the question in gro…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucination in VQA is addressed through a premise-check method evaluated on a challenge benchmark."
     }
    }
   }
