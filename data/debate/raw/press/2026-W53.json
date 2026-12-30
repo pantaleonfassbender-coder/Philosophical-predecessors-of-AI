@@ -1155,6 +1155,201 @@
    "s": "t3n",
    "d": "2026-12-30",
    "ai": true
+  },
+  "cc60937352167b36": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "495da5c6454a7679": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "682a3d25eb86fd19": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "6faeeb4333fc0998": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "cbb9f8e25f6fdb74": {
+   "s": "verge",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "14b2d5809146cac6": {
+   "s": "verge",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "e8489d1ec8dbeebb": {
+   "s": "nyt",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "7637db57bb083736": {
+   "s": "nyt",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "c85360e4b475bb65": {
+   "s": "zeit",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "1e91d53f2a7e31d7": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "7a932dd582ed4a82": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "caff57d714dddce7": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "61152b3dea455e7a": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "e5915a6d705f55ac": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "a5ec50e187e4d034": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "4cc4e42a5b2bd675": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "7f5a2f272b14f7bd": {
+   "s": "spiegel",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "def850ce42d23dec": {
+   "s": "spiegel",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "79c58d1522732fa9": {
+   "s": "spiegel",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "c0bd9a9e9cbb2e4c": {
+   "s": "netzpolitik",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "162cd87891bd901b": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "91e3d7718b98d467": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "8b6a10ad1864751f": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "a81a3e48a59f975d": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "49a4f3b5c350be4a": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "13577007a9468a14": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "2259c393115885c6": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "447e606e121f171b": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "0c0ac394c542c1dc": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "fe070630af5ba122": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "30304d724027e69e": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "f8ff1b0e916f0ddc": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "e4a355b0dbe6e4d5": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "ea2c6e3a3959624a": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "624c0fe3631e26f7": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "c68def59db8665f4": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "d0eff08d7ed79a75": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "7c47660a7c7f186e": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "7e36f9443a73a070": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
   }
  },
  "hits": {
@@ -1196,6 +1391,26 @@
     "coherence": {
      "v": "unrelated",
      "w": "'KI-Bullshit' is a pejorative for workplace surveillance and replacement tools, not a claim about fluent output passing for knowledge."
+    }
+   }
+  },
+  "a81a3e48a59f975d": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "t": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+   "u": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "l": "de",
+   "m": {
+    "evolution": {
+     "theme": [
+      "Superintelligenz"
+     ]
+    }
+   },
+   "k": {
+    "evolution": {
+     "v": "uses",
+     "w": "The teaser reports a leaked remark about superintelligence and job loss as a news item without itself taking up whether machines are overtaking or succeeding humans."
     }
    }
   }
