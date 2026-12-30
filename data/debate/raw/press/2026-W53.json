@@ -945,7 +945,259 @@
    "s": "guardian",
    "d": "2026-12-30",
    "ai": true
+  },
+  "63a22b3cf46b1066": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "782e88b45adc2b97": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "aaf19e0011664896": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "d31e9c473cb56413": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "9c6a4c7d940379d9": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "2c39b318f962a44f": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "780939bc43b5f654": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "40943452b710c72f": {
+   "s": "wired",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "8914a7e818718d3d": {
+   "s": "verge",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "b0383381971fbc62": {
+   "s": "verge",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "77d0ec7832324a81": {
+   "s": "nyt",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "ae331f9361d77276": {
+   "s": "zeit",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "a76661d97e8227e1": {
+   "s": "zeit",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "45d150dd5b4ee0f2": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "3a8407eaef3ecc09": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "76f1f376f8569736": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "5ba3c6d2cb3d861f": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "524efee53e876c8f": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "0119a139d9fb175f": {
+   "s": "faz",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "8216e81fcd13476d": {
+   "s": "spiegel",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "3f943a218e570083": {
+   "s": "netzpolitik",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "2f6ba7112f578166": {
+   "s": "netzpolitik",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "7a2f9fbfd4d11cbd": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "b5f5d2eae97f0ac7": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "a14cc0755fde6a84": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "23551f7d5893f282": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "fe31d03c57291f0c": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "26cc3b0d0e6b9de7": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "deda12119d036977": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "95950a5751292452": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "8b74e122b5c6b7d1": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "52eb88f0a71d2d15": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "508bb95abbcb0daf": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "d16fdd68ff888aae": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "b7b421e1ff4d714b": {
+   "s": "heise",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "e0ef8df45bb12b8e": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "2be2ede0f62e8025": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "aac4d159daddf89b": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "b8f7f56c8379b93e": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": true
+  },
+  "4465d42381ba8e39": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "2ed931a18f95b93a": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": false
+  },
+  "004b05fe855667e7": {
+   "s": "t3n",
+   "d": "2026-12-30",
+   "ai": true
   }
  },
- "hits": {}
+ "hits": {
+  "63a22b3cf46b1066": {
+   "s": "guardian",
+   "d": "2026-12-30",
+   "t": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "u": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "losing control",
+      "loss of control"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The text centres on Suleyman's warning that AI capabilities are outpacing humans' ability to contain them, which takes up whether the made agent can be controlled."
+    }
+   }
+  },
+  "2f6ba7112f578166": {
+   "s": "netzpolitik",
+   "d": "2026-12-30",
+   "t": "Betriebsräte: Wie Angestellte KI-Bullshit am Arbeitsplatz stoppen können",
+   "u": "https://netzpolitik.org/2026/betriebsraete-wie-angestellte-ki-bullshit-am-arbeitsplatz-stoppen-koennen/",
+   "l": "de",
+   "m": {
+    "coherence": {
+     "theme": [
+      "Bullshit"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "unrelated",
+     "w": "'KI-Bullshit' is a pejorative for workplace surveillance and replacement tools, not a claim about fluent output passing for knowledge."
+    }
+   }
+  }
+ }
 }
