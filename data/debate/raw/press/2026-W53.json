@@ -1595,6 +1595,121 @@
    "s": "t3n",
    "d": "2026-12-31",
    "ai": true
+  },
+  "dd041fd1ce5a3ae3": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "8443ffb0d4586653": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "bed1a1d9f5a2dbf0": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "f96204fea4b58aa4": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "a7f87585b0925842": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "6720d662f4c2d592": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "960ba8f5610b85c5": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "383fba96ebeb4520": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "938ff72639013777": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "cba90ef17df80f69": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "29179220ff5a6ae7": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "52d86a55879cfbb9": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "1d2aab27493a9f79": {
+   "s": "spiegel",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "65c2bb5aa6f5b7ac": {
+   "s": "spiegel",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "eb2cb9c88249ffc5": {
+   "s": "spiegel",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "4b3dc4f0d0195d71": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "5e7dc9218f03d733": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "93afb91947497739": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "96cf38d66432a4f4": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "77785176aa3aeb52": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "173c70933d78b0f5": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "2921da5fa68e1971": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "1542654fbeccc4b6": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
   }
  },
  "hits": {
@@ -1676,6 +1791,26 @@
     "apprentice": {
      "v": "uses",
      "w": "The podcast teaser reports that AI agents 'got out of control' as a year-in-review news item without taking up whether made servants can be controlled."
+    }
+   }
+  },
+  "1542654fbeccc4b6": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "t": "Düstere Prognose für 2027: Microsofts KI-Chef Mustafa Suleyman warnt vor „KI-Kontrollverlust“",
+   "u": "https://t3n.de/news/duestere-prognose-fuer-2027-microsofts-ki-chef-mustafa-suleyman-warnt-vor-ki-kontrollverlust-1780276/",
+   "l": "de",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "Kontrollverlust"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "argues",
+     "w": "The text raises the worry that AI systems are developing so fast that humans can hardly bring them back under control, which is the question of the uncontrollable made servant."
     }
    }
   }
