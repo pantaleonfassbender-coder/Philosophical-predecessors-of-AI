@@ -2,10 +2,10 @@
  "week": "2026-W52",
  "from": "2026-12-21",
  "to": "2026-12-27",
- "fetched": "2026-12-30T12:55:35+00:00",
- "final": false,
- "total": 1641,
- "api_total": 1641,
+ "fetched": "2026-12-31T13:13:58+00:00",
+ "final": true,
+ "total": 1647,
+ "api_total": 1647,
  "codebook": "1.2",
  "hits": [
   {
@@ -178,6 +178,24 @@
     "originate": {
      "v": "uses",
      "w": "LLM creativity is measured as benchmark accuracy under constraints, without asking whether machines originate anything."
+    }
+   }
+  },
+  {
+   "id": "2612.35269",
+   "t": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+   "d": "2026-12-21",
+   "m": {
+    "coherence": {
+     "theme": [
+      "…often returns to its commanded pose while missing its rendered view, hallucinating a new scene or snapping across one frame at the 4x-causal-VAE seam (1…"
+     ]
+    }
+   },
+   "k": {
+    "coherence": {
+     "v": "uses",
+     "w": "Hallucinating a new scene is treated as a technical failure of video world models to be fixed by retrieval and attention methods, without asking whether fluent output amounts to knowledge."
     }
    }
   },

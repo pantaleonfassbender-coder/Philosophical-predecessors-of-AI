@@ -1425,6 +1425,176 @@
    "s": "nyt",
    "d": "2026-12-31",
    "ai": false
+  },
+  "5cfc569d352c029b": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "4443a102516a7f0b": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "a4fc558a2eb0090a": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "07f34b85bdd79e34": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "b30eb3cd1ad42611": {
+   "s": "guardian",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "d7cb393fc2177e98": {
+   "s": "wired",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "0ed5fc9d3d29c4eb": {
+   "s": "wired",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "c6effd7a310eec97": {
+   "s": "verge",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "ab14cceb81fc0ff1": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "95b6d91cb5c38f67": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "edf825439e4e6721": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "781d4abd45bcc909": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "00227f8e562f5790": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "8e94992dbb6590a7": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "713d75378b0d3ba3": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "ac1c6b6e538f8989": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "45fb8c8b4ae0197d": {
+   "s": "faz",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "c1b4da8ec4381208": {
+   "s": "spiegel",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "86bde81075d357b4": {
+   "s": "spiegel",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "ae92af39495a454e": {
+   "s": "netzpolitik",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "4fbe0749137e0a11": {
+   "s": "netzpolitik",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "ee4ac39e879c69cd": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "e73a59db2c69e2c9": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "32b14698adb5b00b": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "664c4f77a9ad0974": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "674e258a86d79433": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "083f066436195e57": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "a56a8a12b1a9a0ef": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "93ee6780fa55af75": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "1c41b36f75a96655": {
+   "s": "heise",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "4d00111e631b9b9f": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": false
+  },
+  "c31615baa8aafe96": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "34263935420f528c": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
+  },
+  "5d85d6bed0c50445": {
+   "s": "t3n",
+   "d": "2026-12-31",
+   "ai": true
   }
  },
  "hits": {
@@ -1486,6 +1656,26 @@
     "evolution": {
      "v": "uses",
      "w": "The teaser reports a leaked remark about superintelligence and job loss as a news item without itself taking up whether machines are overtaking or succeeding humans."
+    }
+   }
+  },
+  "ab14cceb81fc0ff1": {
+   "s": "zeit",
+   "d": "2026-12-31",
+   "t": "Jahresrückblick: Das Jahr, in dem KI die Regeln brach",
+   "u": "https://www.zeit.de/digital/2026-12/jahresrueckblick-kuenstliche-intelligenz-gta-6-digitalpodcast",
+   "l": "de",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "außer Kontrolle"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "The podcast teaser reports that AI agents 'got out of control' as a year-in-review news item without taking up whether made servants can be controlled."
     }
    }
   }
