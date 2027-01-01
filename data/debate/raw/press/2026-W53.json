@@ -1875,6 +1875,96 @@
    "s": "t3n",
    "d": "2027-01-01",
    "ai": false
+  },
+  "d78118109f334a6e": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "23ef53cfceac2b75": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "a757624a711ab849": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "7c73aa7fe5f43715": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "47de9aa4f1d56a45": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "9b29e9cfd2be5db6": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "953292800cf8febc": {
+   "s": "verge",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "0670ae443e164d12": {
+   "s": "zeit",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "93b048aeec385b9b": {
+   "s": "faz",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "f5e51e8e7e8b3c91": {
+   "s": "faz",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "e888bcff8997dbb6": {
+   "s": "faz",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "d0023bd39ae02d71": {
+   "s": "faz",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "d06dd1f0ca81e4e6": {
+   "s": "heise",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "d2d66814b33ad089": {
+   "s": "heise",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "ea72651601381bb9": {
+   "s": "heise",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "a57f909df9656050": {
+   "s": "t3n",
+   "d": "2027-01-01",
+   "ai": false
+  },
+  "4dfe0b19994ab8fa": {
+   "s": "t3n",
+   "d": "2027-01-01",
+   "ai": true
+  },
+  "b307abfaae5ab892": {
+   "s": "t3n",
+   "d": "2027-01-01",
+   "ai": true
   }
  },
  "hits": {
@@ -1976,6 +2066,26 @@
     "apprentice": {
      "v": "argues",
      "w": "The text raises the worry that AI systems are developing so fast that humans can hardly bring them back under control, which is the question of the uncontrollable made servant."
+    }
+   }
+  },
+  "47de9aa4f1d56a45": {
+   "s": "guardian",
+   "d": "2027-01-01",
+   "t": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "u": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "l": "en",
+   "m": {
+    "apprentice": {
+     "theme": [
+      "runaway AI"
+     ]
+    }
+   },
+   "k": {
+    "apprentice": {
+     "v": "uses",
+     "w": "It reports draft legislation on AI models escaping human control as a policy news item, without asking whether a made servant can in principle be controlled."
     }
    }
   }
